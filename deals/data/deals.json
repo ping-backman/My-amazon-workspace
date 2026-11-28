@@ -1,1 +1,38 @@
-
+{
+  "generated_at": "2026-11-28T13:53:29.682425+00:00",
+  "count": 2,
+  "deals": [
+    {
+      "deal_key": "asin:B0HKRZ881X",
+      "asin": "B0HKRZ881X",
+      "title": "STILL LIVE: Anker official Black Friday deals up to 50% off: Nano chargers, Qi2.2 power banks, more from just $8",
+      "category": "Tech Accessories",
+      "source_feed": "9to5Toys Tech Deals",
+      "source_url": "https://9to5toys.com/2026/11/28/anker-official-black-friday-deals-now-live-at-up-to-50-off/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B0HKRZ881X",
+      "image_url": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Anker-Mega-Black-Friday-deals.jpg?quality=82&strip=all&w=1600",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 7.99,
+      "discount_pct": 50.0,
+      "published_at": "2026-11-28T08:02:00+00:00",
+      "deal_score": 74.0
+    },
+    {
+      "deal_key": "asin:B09YSV95P9",
+      "asin": "B09YSV95P9",
+      "title": "Touchland Hand Sanitizer 3-Pack Just $19.95 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-touchland/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B09YSV95P9",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B09YSV95P9.01._SL500_.jpg",
+      "promo_code": null,
+      "was_price": 30.0,
+      "now_price": 19.95,
+      "discount_pct": 33.5,
+      "published_at": "2026-11-28T13:45:00+00:00",
+      "deal_score": 70.1
+    }
+  ]
+}
