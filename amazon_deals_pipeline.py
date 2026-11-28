@@ -189,6 +189,14 @@ def init_cache(db_path: str = CACHE_DB_PATH) -> sqlite3.Connection:
         )
         """
     )
+    cols = {row[1] for row in conn.execute("PRAGMA table_info(url_cache)").fetchall()}
+    if "resolved_url" not in cols:
+        conn.execute("ALTER TABLE url_cache ADD COLUMN resolved_url TEXT")
+    if "asin" not in cols:
+        conn.execute("ALTER TABLE url_cache ADD COLUMN asin TEXT")
+    if "updated_at" not in cols:
+        conn.execute("ALTER TABLE url_cache ADD COLUMN updated_at INTEGER NOT NULL DEFAULT 0")
+
     conn.execute(
         """
         CREATE TABLE IF NOT EXISTS seen_deals (
