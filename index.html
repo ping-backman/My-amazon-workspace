@@ -237,7 +237,7 @@
     async function init() {
       renderFilters();
       try {
-        const res = await fetch("./deals.json", { cache: "no-store" });
+        const res = await fetch("deals/data/deals.json", { cache: "no-store" });
         const data = await res.json();
         allDeals = Array.isArray(data.deals) ? data.deals : [];
         const ts = data.generated_at ? new Date(data.generated_at).toLocaleString() : "recently";
