@@ -6,6 +6,8 @@ Everyday Essentials, Beauty, Tech Accessories), resolves direct Amazon ASINs,
 caches redirects/ASINs in SQLite (deals_cache.db), and exports deals.json.
 """
 
+from __future__ import annotations
+
 import hashlib
 import html
 import json
@@ -46,8 +48,9 @@ MAX_PAGE_FETCHES_PER_FEED = 6
 MAX_REDIRECT_LOOKUPS_PER_FEED = 20
 PAGE_FETCH_DELAY_SEC = 0.2
 REQUEST_TIMEOUT_SEC = 5.0
-MAX_PIPELINE_RUNTIME_SEC = 90
+MAX_PIPELINE_RUNTIME_SEC = 240          # headroom for 7 feeds with page fetches + redirect lookups
 MAX_HTML_BYTES = 1_000_000
+CACHE_TTL_SECONDS = 7 * 24 * 3600       # re-resolve cached URLs after a week
 
 REDIRECT_PARAM_NAMES = {
     "url", "u2", "u", "dest", "target", "r", "out",
@@ -302,7 +305,7 @@ def extract_asin_from_url(url: str) -> str | None:
     for key in ("asin", "ASIN", "pd_rd_i"):
         for val in qs.get(key, []):
             cand = val.strip().upper()
-            if re.fullmatch(r"[B0][A-Z0-9]{9}", cand) and len(set(cand)) >= 3:
+            if re.fullmatch(r"[A-Z0-9]{10}", cand) and len(set(cand)) >= 3:
                 return cand
     return None
 
@@ -345,10 +348,14 @@ def resolve_redirect_and_asin(
 
     try:
         cached = cache_conn.execute(
-            "SELECT resolved_url, asin FROM url_cache WHERE raw_url = ?",
+            "SELECT resolved_url, asin, updated_at FROM url_cache WHERE raw_url = ?",
             (cleaned_raw,),
         ).fetchone()
-        if cached is not None:
+        # Cache hit only counts when it holds a REAL resolution and is fresh.
+        # Never serve stale negative results: a transient timeout must not
+        # permanently blacklist a URL (previous behavior poisoned the cache).
+        if (cached is not None and cached[0]
+                and (int(time.time()) - (cached[2] or 0)) < CACHE_TTL_SECONDS):
             return cached[0], cached[1]
     except sqlite3.Error:
         pass
@@ -375,17 +382,20 @@ def resolve_redirect_and_asin(
             resolved_asin = None
 
     canon_url = canonical_amazon_url_from_asin(resolved_asin)
-    try:
-        cache_conn.execute(
-            """
-            INSERT OR REPLACE INTO url_cache (raw_url, resolved_url, asin, updated_at)
-            VALUES (?, ?, ?, ?)
-            """,
-            (cleaned_raw, canon_url, resolved_asin, int(time.time())),
-        )
-        cache_conn.commit()
-    except sqlite3.Error:
-        pass
+    # Only successful resolutions are cached. Failed lookups are retried
+    # on the next run instead of being frozen into the DB as NULLs.
+    if canon_url and resolved_asin:
+        try:
+            cache_conn.execute(
+                """
+                INSERT OR REPLACE INTO url_cache (raw_url, resolved_url, asin, updated_at)
+                VALUES (?, ?, ?, ?)
+                """,
+                (cleaned_raw, canon_url, resolved_asin, int(time.time())),
+            )
+            cache_conn.commit()
+        except sqlite3.Error:
+            pass
     return canon_url, resolved_asin
 
 
@@ -436,6 +446,33 @@ class BudgetedPageFetcher:
             return ""
 
 
+def _in_bad_link_neighborhood(a_tag) -> bool:
+    """True when the link sits in a 'related/sponsored' block. Two signals:
+    1) class/id/aria-label of the enclosing block(s) — 'sponsored', 'carousel'...
+    2) label text immediately preceding the link — 'Customers also viewed:'...
+    (The old check scanned the whole parent text, so one sponsored item in a
+    shared container poisoned every link in it.)"""
+    for anc in list(a_tag.parents)[:3]:
+        if anc.name in ("body", "html", "[document]"):
+            break
+        blob = " ".join(str(anc.get(k) or "") for k in ("class", "id", "aria-label"))
+        if BAD_LINK_NEIGHBORHOOD_RE.search(blob):
+            return True
+    prev_parts: list[str] = []
+    sib = a_tag.previous_sibling
+    steps = 0
+    while sib is not None and steps < 4:
+        if getattr(sib, "name", None) == "a":
+            break  # local context ends at the previous link
+        if isinstance(sib, str):
+            prev_parts.append(sib)
+        elif getattr(sib, "get_text", None):
+            prev_parts.append(sib.get_text(" ", strip=True))
+        sib = sib.previous_sibling
+        steps += 1
+    return bool(BAD_LINK_NEIGHBORHOOD_RE.search(" ".join(prev_parts)))
+
+
 def find_amazon_links_in_html(html_str: str, title: str) -> list[str]:
     if not html_str:
         return []
@@ -447,8 +484,7 @@ def find_amazon_links_in_html(html_str: str, title: str) -> list[str]:
         href = clean_url_string(a_tag.get("href"))
         if not href:
             continue
-        parent_text = a_tag.parent.get_text(" ", strip=True) if a_tag.parent else ""
-        if BAD_LINK_NEIGHBORHOOD_RE.search(parent_text):
+        if _in_bad_link_neighborhood(a_tag):
             continue
         unwrapped = decode_wrapped_url(href)
         asin = extract_asin_from_url(unwrapped)
@@ -609,9 +645,10 @@ def classify_category(title: str, clean_text: str) -> str | None:
     if EXCLUDED_PRODUCT_RE.search(t_low):
         return None
 
-    kw_map = dict(CATEGORY_KEYWORDS)
-    for cat_name in ("Beauty", "Tech Accessories", "Everyday Essentials", "Home & Kitchen"):
-        if any(kw in t_low for kw in kw_map[cat_name]):
+    # Title matches use the same CATEGORY_KEYWORDS order as text matches,
+    # so the same deal classifies identically regardless of where the keyword lands.
+    for cat_name, kws in CATEGORY_KEYWORDS:
+        if any(kw in t_low for kw in kws):
             return cat_name
 
     for cat_name, kws in CATEGORY_KEYWORDS:
@@ -627,6 +664,9 @@ def classify_category(title: str, clean_text: str) -> str | None:
 
 def normalize_title_for_dedup(title: str) -> str:
     t = (title or "").lower()
+    # strip trailing source-site attribution ("- amazon.com", "at amazon") so it
+    # can't inflate token distance between two titles for the same product
+    t = re.sub(r"\s*(?:[-–—|]\s*)?(?:at\s+)?amazon(?:\.?\s*com)?\.?\s*$", " ", t)
     t = re.sub(r"\$\s*[0-9]+(?:\.[0-9]+)?", " ", t)
     t = re.sub(r"[^a-z0-9\s]", " ", t)
     return re.sub(r"\s+", " ", t).strip()
@@ -772,10 +812,11 @@ def run_pipeline() -> dict[str, Any]:
                                 break
 
                 if not asin:
-                    if NON_AMAZON_RE.search(combined_text) and "amazon" not in combined_text.lower():
-                        continue
-                    if NON_AMAZON_RE.search(raw_title) and "amazon" not in raw_title.lower():
-                        continue
+                    # Hard gate: this pipeline only publishes deals resolved to an
+                    # Amazon product page. Previously, entries that merely MENTIONED
+                    # "Amazon" while linking elsewhere (Walmart, Target...) passed all
+                    # gates and were exported with canonical_amazon_url: null.
+                    continue
 
                 was_price, now_price, discount_pct = extract_prices_and_discount(raw_title, clean_text)
 
@@ -873,4 +914,4 @@ def run_pipeline() -> dict[str, Any]:
 
 
 if __name__ == "__main__":
-    run_pipeline()v
+    run_pipeline()
