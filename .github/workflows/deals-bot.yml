@@ -15,6 +15,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Ensure requirements.txt exists for pip cache
+        run: |
+          if [ ! -f requirements.txt ] && [ ! -f pyproject.toml ]; then
+            cat <<'EOF' > requirements.txt
+          feedparser==6.0.11
+          requests==2.32.3
+          beautifulsoup4==4.12.3
+          EOF
+          fi
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -23,11 +33,12 @@ jobs:
       - name: Install dependencies
         run: |
           pip install --upgrade pip
-          pip install feedparser==6.0.11 requests==2.32.3 beautifulsoup4==4.12.3
+          pip install -r requirements.txt
 
       - name: Run deal pipeline
-        run: python amazon_deals_pipeline.py
+        run: python -u amazon_deals_pipeline.py
         env:
+          PYTHONUNBUFFERED: "1"
           DEALS_JSON_PATH: deals/data/deals.json
           DEALS_CACHE_DB: deals/data/deals_cache.db
 
@@ -40,5 +51,6 @@ jobs:
             echo "No deal changes to commit."
           else
             git commit -m "chore: refresh deals [skip ci]"
+            git pull --rebase --autostash
             git push
           fi
