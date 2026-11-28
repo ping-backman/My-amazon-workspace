@@ -42,16 +42,23 @@ CACHE_DB_PATH = os.getenv("DEALS_CACHE_DB", "deals_cache.db")
 JSON_OUTPUT_PATH = os.getenv("DEALS_JSON_PATH", "deals.json")
 
 FETCH_SOURCE_PAGES = True
-MAX_PAGE_FETCHES_PER_FEED = 10
-PAGE_FETCH_DELAY_SEC = 0.4
-REQUEST_TIMEOUT_SEC = 12
-MAX_HTML_BYTES = 1_500_000
+MAX_PAGE_FETCHES_PER_FEED = 6
+MAX_REDIRECT_LOOKUPS_PER_FEED = 20
+PAGE_FETCH_DELAY_SEC = 0.2
+REQUEST_TIMEOUT_SEC = 5.0
+MAX_PIPELINE_RUNTIME_SEC = 90
+MAX_HTML_BYTES = 1_000_000
 
 REDIRECT_PARAM_NAMES = {
     "url", "u2", "u", "dest", "target", "r", "out",
     "go", "redirect", "link", "href", "to",
 }
 REDIRECT_DECODE_DEPTH = 3
+
+REDIRECT_HOST_HINTS = (
+    "amzn.to", "skimresources.com", "go.skimresources.com",
+    "howl.me", "redirect", "aff.", "track.", "clk.", "click.",
+)
 
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
@@ -269,7 +276,14 @@ def is_amazon_host(url: str) -> bool:
         host = (urllib.parse.urlparse(url).hostname or "").lower().rstrip(".")
     except ValueError:
         return False
-    return host == "amazon.com" or host.endswith(".amazon.com") or host == "amzn.to"
+    return host == "amazon.com" or host.endswith(".amazon.com")
+
+
+def should_follow_redirect(url: str) -> bool:
+    if not url.startswith(("http://", "https://")) or is_amazon_host(url):
+        return False
+    low = url.lower()
+    return any(hint in low for hint in REDIRECT_HOST_HINTS)
 
 
 def extract_asin_from_url(url: str) -> str | None:
@@ -320,6 +334,8 @@ def resolve_redirect_and_asin(
     raw_url: str,
     session: requests.Session,
     cache_conn: sqlite3.Connection,
+    redirect_budget: list[int],
+    deadline_ts: float,
 ) -> tuple[str | None, str | None]:
     cleaned_raw = clean_url_string(raw_url)
     unwrapped = decode_wrapped_url(cleaned_raw)
@@ -338,10 +354,12 @@ def resolve_redirect_and_asin(
         pass
 
     resolved_asin: str | None = None
-    if unwrapped.startswith(("http://", "https://")) and (
-        is_amazon_host(unwrapped)
-        or any(k in unwrapped.lower() for k in ("amzn.to", "amazon", "skimresources", "howl.me", "redirect", "go."))
+    if (
+        time.monotonic() < deadline_ts
+        and redirect_budget[0] > 0
+        and should_follow_redirect(unwrapped)
     ):
+        redirect_budget[0] -= 1
         try:
             resp = session.get(
                 unwrapped,
@@ -372,14 +390,24 @@ def resolve_redirect_and_asin(
 
 
 class BudgetedPageFetcher:
-    def __init__(self, session: requests.Session, max_fetches: int = MAX_PAGE_FETCHES_PER_FEED):
+    def __init__(
+        self,
+        session: requests.Session,
+        deadline_ts: float,
+        max_fetches: int = MAX_PAGE_FETCHES_PER_FEED,
+    ):
         self.session = session
+        self.deadline_ts = deadline_ts
         self.max_fetches = max_fetches
         self.count = 0
 
     def fetch_html(self, url: str) -> str:
         u = clean_url_string(url)
-        if not u.startswith(("http://", "https://")) or self.count >= self.max_fetches:
+        if (
+            not u.startswith(("http://", "https://"))
+            or self.count >= self.max_fetches
+            or time.monotonic() >= self.deadline_ts
+        ):
             return ""
         try:
             resp = self.session.get(u, timeout=REQUEST_TIMEOUT_SEC, stream=True)
@@ -393,7 +421,7 @@ class BudgetedPageFetcher:
             chunks: list[bytes] = []
             total = 0
             for chunk in resp.iter_content(chunk_size=16384):
-                if not chunk:
+                if not chunk or time.monotonic() >= self.deadline_ts:
                     break
                 chunks.append(chunk)
                 total += len(chunk)
@@ -401,7 +429,8 @@ class BudgetedPageFetcher:
                     break
             resp.close()
             self.count += 1
-            time.sleep(PAGE_FETCH_DELAY_SEC)
+            if PAGE_FETCH_DELAY_SEC > 0 and time.monotonic() < self.deadline_ts:
+                time.sleep(PAGE_FETCH_DELAY_SEC)
             return b"".join(chunks).decode("utf-8", errors="replace")
         except Exception:
             return ""
@@ -658,6 +687,7 @@ def parse_published_timestamp(entry: Any, fallback_ts: int) -> tuple[int, str]:
 
 def run_pipeline() -> dict[str, Any]:
     now_ts = int(time.time())
+    deadline_ts = time.monotonic() + MAX_PIPELINE_RUNTIME_SEC
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.9"})
     cache_conn = init_cache(CACHE_DB_PATH)
@@ -665,10 +695,15 @@ def run_pipeline() -> dict[str, Any]:
     raw_candidates: list[dict[str, Any]] = []
 
     for feed_cfg in RSS_FEEDS:
+        if time.monotonic() >= deadline_ts:
+            print("[INFO] Reached runtime budget; finishing with collected deals.")
+            break
+
         feed_name = feed_cfg["name"]
         feed_url = feed_cfg["url"]
         priority = int(feed_cfg.get("priority", 5))
-        fetcher = BudgetedPageFetcher(session, max_fetches=MAX_PAGE_FETCHES_PER_FEED)
+        fetcher = BudgetedPageFetcher(session, deadline_ts=deadline_ts, max_fetches=MAX_PAGE_FETCHES_PER_FEED)
+        redirect_budget = [MAX_REDIRECT_LOOKUPS_PER_FEED]
         feed_matched = 0
 
         try:
@@ -680,6 +715,8 @@ def run_pipeline() -> dict[str, Any]:
             continue
 
         for entry in parsed_feed.entries or []:
+            if time.monotonic() >= deadline_ts:
+                break
             try:
                 raw_title = re.sub(r"\s+", " ", html.unescape(entry.get("title") or "")).strip()
                 source_url = clean_url_string(entry.get("link"))
@@ -714,7 +751,9 @@ def run_pipeline() -> dict[str, Any]:
                 for href in entry_links:
                     if not href:
                         continue
-                    cand_url, cand_asin = resolve_redirect_and_asin(href, session, cache_conn)
+                    cand_url, cand_asin = resolve_redirect_and_asin(
+                        href, session, cache_conn, redirect_budget, deadline_ts
+                    )
                     if cand_asin:
                         amazon_url = cand_url
                         asin = cand_asin
@@ -724,7 +763,9 @@ def run_pipeline() -> dict[str, Any]:
                     page_html = fetcher.fetch_html(source_url)
                     if page_html:
                         for p_url in find_amazon_links_in_html(page_html, raw_title):
-                            cand_url, cand_asin = resolve_redirect_and_asin(p_url, session, cache_conn)
+                            cand_url, cand_asin = resolve_redirect_and_asin(
+                                p_url, session, cache_conn, redirect_budget, deadline_ts
+                            )
                             if cand_asin:
                                 amazon_url = cand_url
                                 asin = cand_asin
@@ -789,7 +830,10 @@ def run_pipeline() -> dict[str, Any]:
                 print(f"[WARN] Skipping malformed entry in {feed_name}: {item_exc}")
                 continue
 
-        print(f"[INFO] {feed_name}: {feed_matched} matching deals ({fetcher.count} page fetches)")
+        print(
+            f"[INFO] {feed_name}: {feed_matched} matching deals "
+            f"({fetcher.count} page fetches, {MAX_REDIRECT_LOOKUPS_PER_FEED - redirect_budget[0]} redirects)"
+        )
 
     raw_candidates.sort(key=lambda x: (x["deal_score"], x["_published_ts"]), reverse=True)
 
@@ -829,4 +873,4 @@ def run_pipeline() -> dict[str, Any]:
 
 
 if __name__ == "__main__":
-    run_pipeline()
+    run_pipeline()v
