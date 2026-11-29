@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-11-28T23:45:13.745914+00:00",
-  "count": 41,
+  "generated_at": "2026-11-29T07:40:03.176141+00:00",
+  "count": 46,
   "deals": [
+    {
+      "deal_key": "title:fa9bc76b0f837df1",
+      "asin": null,
+      "title": "Dual-Sided Stainless Steel Cutting Board Only $11.87 on Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/stainless-steel-cutting-board/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "M7ZTSPIO",
+      "was_price": 39.99,
+      "now_price": 11.87,
+      "discount_pct": 70.3,
+      "published_at": "2026-11-29T03:10:00+00:00",
+      "deal_score": 101.6
+    },
+    {
+      "deal_key": "title:1ae2f53ab14058ab",
+      "asin": null,
+      "title": "Shop JCPenney Black Friday Deals Now | $2.99 Towels, $19.99 Comforters, & More!",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/jcpenney-black-friday/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 19.99,
+      "now_price": 2.99,
+      "discount_pct": 85.0,
+      "published_at": "2026-11-29T03:00:00+00:00",
+      "deal_score": 92.4
+    },
     {
       "deal_key": "title:a222523c214e644a",
       "asin": null,
@@ -16,7 +48,7 @@
       "now_price": 4.0,
       "discount_pct": 55.5,
       "published_at": "2026-11-28T22:00:00+00:00",
-      "deal_score": 93.7
+      "deal_score": 90.9
     },
     {
       "deal_key": "title:8d7c8ce63cbdbbd8",
@@ -32,7 +64,7 @@
       "now_price": 4.95,
       "discount_pct": 72.4,
       "published_at": "2026-11-28T21:45:23+00:00",
-      "deal_score": 88.7
+      "deal_score": 86.0
     },
     {
       "deal_key": "title:270592bc4fbd66f1",
@@ -48,7 +80,7 @@
       "now_price": 2.0,
       "discount_pct": 80.0,
       "published_at": "2026-11-28T13:25:04+00:00",
-      "deal_score": 86.4
+      "deal_score": 83.6
     },
     {
       "deal_key": "title:a0e29ceb376d4f62",
@@ -64,7 +96,7 @@
       "now_price": 3.0,
       "discount_pct": 80.8,
       "published_at": "2026-11-28T21:31:47+00:00",
-      "deal_score": 85.2
+      "deal_score": 82.5
     },
     {
       "deal_key": "title:743005765f059008",
@@ -80,7 +112,7 @@
       "now_price": 18.58,
       "discount_pct": 66.8,
       "published_at": "2026-11-28T18:59:07+00:00",
-      "deal_score": 84.4
+      "deal_score": 81.6
     },
     {
       "deal_key": "title:cd32a6691cc43289",
@@ -96,7 +128,7 @@
       "now_price": 6.0,
       "discount_pct": 86.4,
       "published_at": "2026-11-27T19:02:59+00:00",
-      "deal_score": 84.0
+      "deal_score": 81.2
     },
     {
       "deal_key": "title:fabf31ca243bb11b",
@@ -112,7 +144,7 @@
       "now_price": 0.9,
       "discount_pct": 80.0,
       "published_at": "2026-11-27T22:04:00+00:00",
-      "deal_score": 81.0
+      "deal_score": 78.2
     },
     {
       "deal_key": "title:5b3c3a99df77cd10",
@@ -128,7 +160,7 @@
       "now_price": 19.0,
       "discount_pct": 80.0,
       "published_at": "2026-11-27T21:13:31+00:00",
-      "deal_score": 80.7
+      "deal_score": 77.9
     },
     {
       "deal_key": "title:6810323a82ec12be",
@@ -144,7 +176,7 @@
       "now_price": 17.99,
       "discount_pct": 74.3,
       "published_at": "2026-11-28T05:22:32+00:00",
-      "deal_score": 80.1
+      "deal_score": 77.4
     },
     {
       "deal_key": "title:45adca4b265764c5",
@@ -160,7 +192,7 @@
       "now_price": 40.0,
       "discount_pct": 73.0,
       "published_at": "2026-11-28T21:03:41+00:00",
-      "deal_score": 78.9
+      "deal_score": 76.1
     },
     {
       "deal_key": "title:e34c7169b5d8ba90",
@@ -176,7 +208,7 @@
       "now_price": 23.74,
       "discount_pct": 34.0,
       "published_at": "2026-11-28T14:09:00+00:00",
-      "deal_score": 78.0
+      "deal_score": 75.3
     },
     {
       "deal_key": "title:be4cbc3bad04dc0e",
@@ -192,7 +224,23 @@
       "now_price": 2.39,
       "discount_pct": 70.1,
       "published_at": "2026-11-28T02:55:30+00:00",
-      "deal_score": 76.8
+      "deal_score": 74.0
+    },
+    {
+      "deal_key": "asin:B0HF6FY9H6",
+      "asin": "B0HF6FY9H6",
+      "title": "Sony Headphones from $34 Shipped (Reg. $70) + Save 50% Off Portable Speaker!",
+      "category": "Tech Accessories",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/sony-headphones/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B0HF6FY9H6",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0HF6FY9H6.01._SL500_.jpg",
+      "promo_code": null,
+      "was_price": 70.0,
+      "now_price": 34.0,
+      "discount_pct": 51.4,
+      "published_at": "2026-11-29T05:00:00+00:00",
+      "deal_score": 73.9
     },
     {
       "deal_key": "title:bb130814e407413b",
@@ -208,7 +256,7 @@
       "now_price": 29.97,
       "discount_pct": 65.0,
       "published_at": "2026-11-28T14:21:00+00:00",
-      "deal_score": 75.7
+      "deal_score": 72.9
     },
     {
       "deal_key": "title:e52be1144a8a0f9d",
@@ -224,7 +272,7 @@
       "now_price": 36.0,
       "discount_pct": 79.8,
       "published_at": "2026-11-27T22:58:04+00:00",
-      "deal_score": 75.2
+      "deal_score": 72.4
     },
     {
       "deal_key": "title:2d19f7fc781cd230",
@@ -240,7 +288,7 @@
       "now_price": 3.0,
       "discount_pct": 66.6,
       "published_at": "2026-11-28T15:36:43+00:00",
-      "deal_score": 75.1
+      "deal_score": 72.3
     },
     {
       "deal_key": "title:75e6a18e133c3dcd",
@@ -256,7 +304,39 @@
       "now_price": 30.37,
       "discount_pct": 70.0,
       "published_at": "2026-11-28T15:06:00+00:00",
-      "deal_score": 75.0
+      "deal_score": 72.2
+    },
+    {
+      "deal_key": "title:54e8f19c3a533841",
+      "asin": null,
+      "title": "Kitsch Hair Perfume Just $10.49 Shipped on Amazon (Reg. $20)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/kitsch-hair-perfume/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 20.0,
+      "now_price": 10.49,
+      "discount_pct": 47.5,
+      "published_at": "2026-11-29T00:30:00+00:00",
+      "deal_score": 72.0
+    },
+    {
+      "deal_key": "title:e4e0a4ecd5eb2292",
+      "asin": null,
+      "title": "Dove Deodorant Just 77¢ After Amazon Credit",
+      "category": "Everyday Essentials",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/dove-deodorant/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/05/Dove-Invisible-Deodorant-840x630.png",
+      "promo_code": null,
+      "was_price": 8.0,
+      "now_price": 3.77,
+      "discount_pct": 52.9,
+      "published_at": "2026-11-29T01:38:55+00:00",
+      "deal_score": 71.6
     },
     {
       "deal_key": "title:9d88bc73bd46e209",
@@ -272,7 +352,7 @@
       "now_price": 5.0,
       "discount_pct": 50.0,
       "published_at": "2026-11-28T16:13:00+00:00",
-      "deal_score": 73.4
+      "deal_score": 70.6
     },
     {
       "deal_key": "title:a87f9bfbf8ac6504",
@@ -288,7 +368,7 @@
       "now_price": 18.0,
       "discount_pct": 67.3,
       "published_at": "2026-11-27T21:59:00+00:00",
-      "deal_score": 73.4
+      "deal_score": 70.6
     },
     {
       "deal_key": "title:576d5a965156196b",
@@ -304,7 +384,7 @@
       "now_price": 11.9,
       "discount_pct": 60.3,
       "published_at": "2026-11-28T21:02:47+00:00",
-      "deal_score": 73.2
+      "deal_score": 70.5
     },
     {
       "deal_key": "title:e03a6f1f44d73aba",
@@ -320,7 +400,7 @@
       "now_price": 4.97,
       "discount_pct": 50.3,
       "published_at": "2026-11-28T15:14:00+00:00",
-      "deal_score": 73.2
+      "deal_score": 70.4
     },
     {
       "deal_key": "title:9132e477d1770072",
@@ -336,7 +416,7 @@
       "now_price": 12.0,
       "discount_pct": 50.0,
       "published_at": "2026-11-28T21:38:18+00:00",
-      "deal_score": 71.3
+      "deal_score": 68.5
     },
     {
       "deal_key": "title:5aaf39b519f2ef50",
@@ -352,7 +432,7 @@
       "now_price": 29.99,
       "discount_pct": 70.0,
       "published_at": "2026-11-28T14:06:31+00:00",
-      "deal_score": 70.6
+      "deal_score": 67.9
     },
     {
       "deal_key": "title:da2e381724ee40a1",
@@ -368,7 +448,7 @@
       "now_price": 7.99,
       "discount_pct": 50.0,
       "published_at": "2026-11-28T08:02:00+00:00",
-      "deal_score": 70.5
+      "deal_score": 67.7
     },
     {
       "deal_key": "title:23bfef19ab13fca7",
@@ -384,23 +464,7 @@
       "now_price": 12.0,
       "discount_pct": 50.0,
       "published_at": "2026-11-28T17:28:23+00:00",
-      "deal_score": 69.8
-    },
-    {
-      "deal_key": "title:5116bebf38b81d6d",
-      "asin": null,
-      "title": "Sony Headphones from $34 Shipped (Reg. $70) + Save 50% Off Portable Speaker!",
-      "category": "Tech Accessories",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/sony-headphones/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 70.0,
-      "now_price": 34.0,
-      "discount_pct": 51.4,
-      "published_at": "2026-11-28T16:33:00+00:00",
-      "deal_score": 68.3
+      "deal_score": 67.0
     },
     {
       "deal_key": "title:751673357f4fe2df",
@@ -416,7 +480,23 @@
       "now_price": 17.1,
       "discount_pct": 55.0,
       "published_at": "2026-11-28T15:22:31+00:00",
-      "deal_score": 68.1
+      "deal_score": 65.3
+    },
+    {
+      "deal_key": "title:2b4c80017ea06298",
+      "asin": null,
+      "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/scott-toilet-paper/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 16.99,
+      "now_price": 11.0,
+      "discount_pct": 35.3,
+      "published_at": "2026-11-29T01:30:00+00:00",
+      "deal_score": 65.0
     },
     {
       "deal_key": "title:761b851efe057565",
@@ -432,7 +512,23 @@
       "now_price": 9.0,
       "discount_pct": 47.1,
       "published_at": "2026-11-28T15:05:02+00:00",
-      "deal_score": 67.2
+      "deal_score": 64.5
+    },
+    {
+      "deal_key": "title:286d4e5859116e12",
+      "asin": null,
+      "title": "Secret Women’s Deodorant from $4.25! (Reg $8)",
+      "category": "Everyday Essentials",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/secret-deodorant-coupons/",
+      "canonical_amazon_url": null,
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/02/Secret-Antiperspirant-Deodorant-150x150.jpg",
+      "promo_code": null,
+      "was_price": 8.0,
+      "now_price": 4.25,
+      "discount_pct": 46.9,
+      "published_at": "2026-11-29T02:05:07+00:00",
+      "deal_score": 64.2
     },
     {
       "deal_key": "title:1e854495dd32d98d",
@@ -448,7 +544,7 @@
       "now_price": 19.95,
       "discount_pct": 33.5,
       "published_at": "2026-11-28T21:40:00+00:00",
-      "deal_score": 65.4
+      "deal_score": 62.6
     },
     {
       "deal_key": "title:d2f76d20b0db4aa9",
@@ -464,23 +560,7 @@
       "now_price": 12.95,
       "discount_pct": 48.2,
       "published_at": "2026-11-28T14:09:48+00:00",
-      "deal_score": 63.6
-    },
-    {
-      "deal_key": "title:a55e4fc48a6335d3",
-      "asin": null,
-      "title": "Sports Research Collagen Peptides only $15.81 (Reg. $33!)",
-      "category": "Beauty",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/sports-research-collagen-peptides-deal/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/04/Sports-Research-Collagen-Peptides-.jpg",
-      "promo_code": null,
-      "was_price": 33.0,
-      "now_price": 15.81,
-      "discount_pct": 52.1,
-      "published_at": "2026-11-27T19:52:23+00:00",
-      "deal_score": 63.5
+      "deal_score": 60.8
     },
     {
       "deal_key": "title:a369a0bbd1518056",
@@ -496,7 +576,23 @@
       "now_price": 3.85,
       "discount_pct": 45.0,
       "published_at": "2026-11-28T19:15:08+00:00",
-      "deal_score": 63.4
+      "deal_score": 60.7
+    },
+    {
+      "deal_key": "title:a55e4fc48a6335d3",
+      "asin": null,
+      "title": "Sports Research Collagen Peptides only $15.81 (Reg. $33!)",
+      "category": "Beauty",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/sports-research-collagen-peptides-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/04/Sports-Research-Collagen-Peptides-.jpg",
+      "promo_code": null,
+      "was_price": 33.0,
+      "now_price": 15.81,
+      "discount_pct": 52.1,
+      "published_at": "2026-11-27T19:52:23+00:00",
+      "deal_score": 60.7
     },
     {
       "deal_key": "title:32706b6609bd04dc",
@@ -512,7 +608,7 @@
       "now_price": 13.21,
       "discount_pct": 40.0,
       "published_at": "2026-11-28T14:14:00+00:00",
-      "deal_score": 62.7
+      "deal_score": 59.9
     },
     {
       "deal_key": "title:5e806096b2078e57",
@@ -528,7 +624,7 @@
       "now_price": 14.4,
       "discount_pct": 28.0,
       "published_at": "2026-11-28T16:48:56+00:00",
-      "deal_score": 60.4
+      "deal_score": 57.6
     },
     {
       "deal_key": "title:d2f5ee4c32601b83",
@@ -544,23 +640,7 @@
       "now_price": 2.97,
       "discount_pct": 25.0,
       "published_at": "2026-11-28T20:25:18+00:00",
-      "deal_score": 59.8
-    },
-    {
-      "deal_key": "title:ac78039708e3b7cc",
-      "asin": null,
-      "title": "Le Monde Gourmand Perfume $16 (Sol de Janeiro Mist $15!)",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/le-monde-gourmand-perfume15/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/06/Le-Monde-Gourmand-Rose-Chocolat-Eau-De-Parfum-Fragrance.jpg",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 15.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-11-27T21:57:17+00:00",
-      "deal_score": 57.0
+      "deal_score": 57.1
     },
     {
       "deal_key": "title:3250b3e3ab5689cb",
@@ -576,7 +656,7 @@
       "now_price": 6.0,
       "discount_pct": 20.0,
       "published_at": "2026-11-28T19:50:00+00:00",
-      "deal_score": 56.6
+      "deal_score": 53.9
     },
     {
       "deal_key": "title:043bf7c7217d3111",
@@ -592,7 +672,7 @@
       "now_price": 11.0,
       "discount_pct": 33.0,
       "published_at": "2026-11-27T20:05:14+00:00",
-      "deal_score": 56.1
+      "deal_score": 53.3
     },
     {
       "deal_key": "title:5320a3509eed5f24",
@@ -608,7 +688,7 @@
       "now_price": 39.0,
       "discount_pct": 35.0,
       "published_at": "2026-11-28T16:23:31+00:00",
-      "deal_score": 54.4
+      "deal_score": 51.7
     },
     {
       "deal_key": "title:561f66dba690d423",
@@ -624,7 +704,7 @@
       "now_price": 11.0,
       "discount_pct": 29.0,
       "published_at": "2026-11-27T17:59:48+00:00",
-      "deal_score": 53.0
+      "deal_score": 50.2
     },
     {
       "deal_key": "title:5e6c963a6d4eac25",
@@ -640,7 +720,7 @@
       "now_price": 10.0,
       "discount_pct": 28.6,
       "published_at": "2026-11-27T16:26:55+00:00",
-      "deal_score": 52.2
+      "deal_score": 49.4
     },
     {
       "deal_key": "title:8d323f799320322b",
@@ -656,7 +736,7 @@
       "now_price": 40.0,
       "discount_pct": 40.0,
       "published_at": "2026-11-27T23:23:24+00:00",
-      "deal_score": 51.5
+      "deal_score": 48.7
     }
   ]
 }
