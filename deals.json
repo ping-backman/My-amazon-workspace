@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-11-29T01:06:46.036833+00:00",
-  "count": 42,
+  "generated_at": "2026-11-29T13:06:17.142702+00:00",
+  "count": 43,
   "deals": [
+    {
+      "deal_key": "title:fa9bc76b0f837df1",
+      "asin": null,
+      "title": "Dual-Sided Stainless Steel Cutting Board Only $11.87 on Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/stainless-steel-cutting-board/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "M7ZTSPIO",
+      "was_price": 39.99,
+      "now_price": 11.87,
+      "discount_pct": 70.3,
+      "published_at": "2026-11-29T03:10:00+00:00",
+      "deal_score": 99.7
+    },
+    {
+      "deal_key": "title:035e11e1a495f212",
+      "asin": null,
+      "title": "Score the LOWEST Price We’ve Ever Seen on Minky Couture Luxury Blankets",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/minky-couture-blankets/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "BF55",
+      "was_price": 199.0,
+      "now_price": 2.98,
+      "discount_pct": 55.0,
+      "published_at": "2026-11-29T11:46:00+00:00",
+      "deal_score": 93.5
+    },
+    {
+      "deal_key": "title:1ae2f53ab14058ab",
+      "asin": null,
+      "title": "Shop JCPenney Black Friday Deals Now | $2.99 Towels, $19.99 Comforters, & More!",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/jcpenney-black-friday/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 19.99,
+      "now_price": 2.99,
+      "discount_pct": 85.0,
+      "published_at": "2026-11-29T03:00:00+00:00",
+      "deal_score": 90.5
+    },
+    {
+      "deal_key": "title:3152beb943c443a6",
+      "asin": null,
+      "title": "Shower Steamers Gift Set 8-Pack Only $2.xx on Amazon (Reg. $10)",
+      "category": "Everyday Essentials",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/rusemle-shower-steamers/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/RUSEMLE-Shower-Steamers-840x630.png",
+      "promo_code": null,
+      "was_price": 10.0,
+      "now_price": 2.0,
+      "discount_pct": 80.0,
+      "published_at": "2026-11-29T12:18:09+00:00",
+      "deal_score": 89.7
+    },
+    {
+      "deal_key": "title:491d088b4cbaf7e2",
+      "asin": null,
+      "title": "Bath & Body Works Body Mists & Creams ONLY $4.95 (Reg. $18)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/bath-body-works-body-care/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 18.0,
+      "now_price": 4.95,
+      "discount_pct": 72.5,
+      "published_at": "2026-11-29T12:52:00+00:00",
+      "deal_score": 89.4
+    },
     {
       "deal_key": "title:a222523c214e644a",
       "asin": null,
@@ -16,7 +96,23 @@
       "now_price": 4.0,
       "discount_pct": 55.5,
       "published_at": "2026-11-28T22:00:00+00:00",
-      "deal_score": 93.2
+      "deal_score": 89.0
+    },
+    {
+      "deal_key": "title:0af4b8a6ce550ac6",
+      "asin": null,
+      "title": "*HOT* $56 Worth of Sol de Janeiro UNDER $19 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/sol-de-janeiro-sets/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 56.0,
+      "now_price": 18.58,
+      "discount_pct": 66.8,
+      "published_at": "2026-11-29T11:43:07+00:00",
+      "deal_score": 85.6
     },
     {
       "deal_key": "title:8d7c8ce63cbdbbd8",
@@ -32,23 +128,23 @@
       "now_price": 4.95,
       "discount_pct": 72.4,
       "published_at": "2026-11-28T21:45:23+00:00",
-      "deal_score": 88.3
+      "deal_score": 84.1
     },
     {
-      "deal_key": "title:270592bc4fbd66f1",
+      "deal_key": "title:6ecd92f0c40b29b0",
       "asin": null,
-      "title": "Shower Steamers Aromatherapy 8-Pack Only $2.xx on Amazon (Reg $10)",
-      "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/bodyrefresh-shower-steamers-aromatherapy/",
+      "title": "Bath & Body Works Wallflowers Refills Only $2.95 – Today ONLY",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/bath-body-works-wallflowers/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Shower-Steamers-Aromatherapy-840x630.png",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 10.0,
-      "now_price": 2.0,
-      "discount_pct": 80.0,
-      "published_at": "2026-11-28T13:25:04+00:00",
-      "deal_score": 85.9
+      "was_price": 7.95,
+      "now_price": 2.95,
+      "discount_pct": 62.9,
+      "published_at": "2026-11-29T12:15:00+00:00",
+      "deal_score": 83.4
     },
     {
       "deal_key": "title:a0e29ceb376d4f62",
@@ -64,23 +160,7 @@
       "now_price": 3.0,
       "discount_pct": 80.8,
       "published_at": "2026-11-28T21:31:47+00:00",
-      "deal_score": 84.7
-    },
-    {
-      "deal_key": "title:743005765f059008",
-      "asin": null,
-      "title": "*HOT* Get $56 of Sol de Janeiro for UNDER $19 Shipped (Including a Free Lotion!)",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/sol-de-janeiro-sets/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 56.0,
-      "now_price": 18.58,
-      "discount_pct": 66.8,
-      "published_at": "2026-11-28T18:59:07+00:00",
-      "deal_score": 83.9
+      "deal_score": 80.6
     },
     {
       "deal_key": "title:cd32a6691cc43289",
@@ -96,7 +176,7 @@
       "now_price": 6.0,
       "discount_pct": 86.4,
       "published_at": "2026-11-27T19:02:59+00:00",
-      "deal_score": 83.5
+      "deal_score": 79.3
     },
     {
       "deal_key": "asin:B00MDRTV8A",
@@ -112,7 +192,7 @@
       "now_price": 0.9,
       "discount_pct": 80.0,
       "published_at": "2026-11-27T22:04:00+00:00",
-      "deal_score": 80.5
+      "deal_score": 76.3
     },
     {
       "deal_key": "title:5b3c3a99df77cd10",
@@ -128,23 +208,23 @@
       "now_price": 19.0,
       "discount_pct": 80.0,
       "published_at": "2026-11-27T21:13:31+00:00",
-      "deal_score": 80.2
+      "deal_score": 76.0
     },
     {
-      "deal_key": "title:6810323a82ec12be",
+      "deal_key": "title:2de54187fdb4e274",
       "asin": null,
-      "title": "Electric Cordless Spin Scrubber $17.99 (Reg $70) at Macy’s",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/electric-cordless-spin-scrubber-19-reg-70-at-macys/",
+      "title": "$65 Worth of Touchland Sprays Just $25.80 Shipped on Amazon – Lightning Deal!",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-touchland/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/10/A-Person-Holding-Tzumi-Evo-Scrub-It-Electric-Cordless-Spin-Scrubber.jpg",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 70.0,
-      "now_price": 17.99,
-      "discount_pct": 74.3,
-      "published_at": "2026-11-28T05:22:32+00:00",
-      "deal_score": 79.7
+      "was_price": 65.0,
+      "now_price": 25.8,
+      "discount_pct": 60.3,
+      "published_at": "2026-11-29T11:37:00+00:00",
+      "deal_score": 75.7
     },
     {
       "deal_key": "title:45adca4b265764c5",
@@ -160,87 +240,23 @@
       "now_price": 40.0,
       "discount_pct": 73.0,
       "published_at": "2026-11-28T21:03:41+00:00",
-      "deal_score": 78.4
+      "deal_score": 74.2
     },
     {
-      "deal_key": "asin:B0DXWP12C8",
-      "asin": "B0DXWP12C8",
-      "title": "Kitsch Hair Perfume Just $10.49 Shipped on Amazon (Reg. $20)",
-      "category": "Beauty",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/kitsch-hair-perfume/",
-      "canonical_amazon_url": "https://www.amazon.com/dp/B0DXWP12C8",
-      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0DXWP12C8.01._SL500_.jpg",
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 10.49,
-      "discount_pct": 47.5,
-      "published_at": "2026-11-29T00:30:00+00:00",
-      "deal_score": 78.3
-    },
-    {
-      "deal_key": "title:e34c7169b5d8ba90",
+      "deal_key": "title:b25da35d987bae7f",
       "asin": null,
-      "title": "Wearable Blanket Hoodies from $16 Shipped for Amazon Prime Members",
+      "title": "Rare Savings on Corkcicle Tumblers, Mugs & More",
       "category": "Home & Kitchen",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/bedsure-blanket-hoodie/",
+      "source_url": "https://hip2save.com/deals/corkcicle/",
       "canonical_amazon_url": null,
       "image_url": null,
-      "promo_code": "Y4O0BMRJ",
-      "was_price": 35.99,
-      "now_price": 23.74,
-      "discount_pct": 34.0,
-      "published_at": "2026-11-28T14:09:00+00:00",
-      "deal_score": 77.6
-    },
-    {
-      "deal_key": "title:be4cbc3bad04dc0e",
-      "asin": null,
-      "title": "Best Black Friday Home Deals 🏡 ($2.39 Towels, $7.99 Throws!)",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/best-black-friday-home-deals/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2025/06/The-Big-One-Throw-Blankets-1.jpg",
-      "promo_code": null,
-      "was_price": 7.99,
-      "now_price": 2.39,
-      "discount_pct": 70.1,
-      "published_at": "2026-11-28T02:55:30+00:00",
-      "deal_score": 76.3
-    },
-    {
-      "deal_key": "title:bb130814e407413b",
-      "asin": null,
-      "title": "Up to 65% Off Power Tools on HomeDepot.com + FREE Delivery",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/home-depot-power-tools/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
+      "promo_code": "BFSALE30",
       "was_price": null,
-      "now_price": 29.97,
-      "discount_pct": 65.0,
-      "published_at": "2026-11-28T14:21:00+00:00",
-      "deal_score": 75.2
-    },
-    {
-      "deal_key": "title:e52be1144a8a0f9d",
-      "asin": null,
-      "title": "Michael Kors Wristlet $36 Shipped (Reg $178)",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/michael-kors-convertible-wristlet-39-shipped-reg-228/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/11/Michael-Kors-Jet-Set-Travel-Woven-Houndstooth-Convertible-Wristlet.jpg",
-      "promo_code": null,
-      "was_price": 178.0,
-      "now_price": 36.0,
-      "discount_pct": 79.8,
-      "published_at": "2026-11-27T22:58:04+00:00",
-      "deal_score": 74.7
+      "now_price": 30.0,
+      "discount_pct": 30.0,
+      "published_at": "2026-11-29T11:34:00+00:00",
+      "deal_score": 72.5
     },
     {
       "deal_key": "title:2d19f7fc781cd230",
@@ -256,7 +272,7 @@
       "now_price": 3.0,
       "discount_pct": 66.6,
       "published_at": "2026-11-28T15:36:43+00:00",
-      "deal_score": 74.6
+      "deal_score": 70.4
     },
     {
       "deal_key": "title:75e6a18e133c3dcd",
@@ -272,23 +288,39 @@
       "now_price": 30.37,
       "discount_pct": 70.0,
       "published_at": "2026-11-28T15:06:00+00:00",
-      "deal_score": 74.5
+      "deal_score": 70.3
     },
     {
-      "deal_key": "title:9d88bc73bd46e209",
+      "deal_key": "title:54e8f19c3a533841",
       "asin": null,
-      "title": "Walgreens Black Friday Sale | $5 Throw Blankets, 50% Off Gift Sets & More (LAST CHANCE!)",
-      "category": "Home & Kitchen",
+      "title": "Kitsch Hair Perfume Just $10.49 Shipped on Amazon (Reg. $20)",
+      "category": "Beauty",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/walgreens-black-friday/",
+      "source_url": "https://hip2save.com/deals/kitsch-hair-perfume/",
       "canonical_amazon_url": null,
       "image_url": null,
       "promo_code": null,
-      "was_price": null,
-      "now_price": 5.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-11-28T16:13:00+00:00",
-      "deal_score": 72.9
+      "was_price": 20.0,
+      "now_price": 10.49,
+      "discount_pct": 47.5,
+      "published_at": "2026-11-29T00:30:00+00:00",
+      "deal_score": 70.1
+    },
+    {
+      "deal_key": "title:e4e0a4ecd5eb2292",
+      "asin": null,
+      "title": "Dove Deodorant Just 77¢ After Amazon Credit",
+      "category": "Everyday Essentials",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/dove-deodorant/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/05/Dove-Invisible-Deodorant-840x630.png",
+      "promo_code": null,
+      "was_price": 8.0,
+      "now_price": 3.77,
+      "discount_pct": 52.9,
+      "published_at": "2026-11-29T01:38:55+00:00",
+      "deal_score": 69.7
     },
     {
       "deal_key": "title:a87f9bfbf8ac6504",
@@ -304,7 +336,7 @@
       "now_price": 18.0,
       "discount_pct": 67.3,
       "published_at": "2026-11-27T21:59:00+00:00",
-      "deal_score": 72.9
+      "deal_score": 68.7
     },
     {
       "deal_key": "title:576d5a965156196b",
@@ -320,23 +352,39 @@
       "now_price": 11.9,
       "discount_pct": 60.3,
       "published_at": "2026-11-28T21:02:47+00:00",
-      "deal_score": 72.8
+      "deal_score": 68.6
     },
     {
-      "deal_key": "title:e03a6f1f44d73aba",
+      "deal_key": "title:e957c4164712a078",
       "asin": null,
-      "title": "GO! Grinch Gain Scent Beads Just $4.97 After Walmart Cash (Reg. $10!)",
-      "category": "Everyday Essentials",
+      "title": "Dawn Powerwash Spray w/ 3 Refills Just $10.xx on Amazon (Reg $18)",
+      "category": "Home & Kitchen",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/dawn-powerwash-bundle/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Dawn-PowerWash-Sprays-840x630.png",
+      "promo_code": null,
+      "was_price": 18.0,
+      "now_price": 10.0,
+      "discount_pct": 44.4,
+      "published_at": "2026-11-29T12:28:24+00:00",
+      "deal_score": 68.4
+    },
+    {
+      "deal_key": "title:5116bebf38b81d6d",
+      "asin": null,
+      "title": "Sony Headphones from $34 Shipped (Reg. $70) + Save 50% Off Portable Speaker!",
+      "category": "Tech Accessories",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/grinch-gain/",
+      "source_url": "https://hip2save.com/deals/sony-headphones/",
       "canonical_amazon_url": null,
       "image_url": null,
       "promo_code": null,
-      "was_price": 10.0,
-      "now_price": 4.97,
-      "discount_pct": 50.3,
-      "published_at": "2026-11-28T15:14:00+00:00",
-      "deal_score": 72.7
+      "was_price": 70.0,
+      "now_price": 34.0,
+      "discount_pct": 51.4,
+      "published_at": "2026-11-29T05:00:00+00:00",
+      "deal_score": 68.0
     },
     {
       "deal_key": "title:9132e477d1770072",
@@ -352,7 +400,7 @@
       "now_price": 12.0,
       "discount_pct": 50.0,
       "published_at": "2026-11-28T21:38:18+00:00",
-      "deal_score": 70.8
+      "deal_score": 66.6
     },
     {
       "deal_key": "title:5aaf39b519f2ef50",
@@ -368,7 +416,7 @@
       "now_price": 29.99,
       "discount_pct": 70.0,
       "published_at": "2026-11-28T14:06:31+00:00",
-      "deal_score": 70.2
+      "deal_score": 66.0
     },
     {
       "deal_key": "title:da2e381724ee40a1",
@@ -384,7 +432,7 @@
       "now_price": 7.99,
       "discount_pct": 50.0,
       "published_at": "2026-11-28T08:02:00+00:00",
-      "deal_score": 70.0
+      "deal_score": 65.8
     },
     {
       "deal_key": "title:23bfef19ab13fca7",
@@ -400,23 +448,7 @@
       "now_price": 12.0,
       "discount_pct": 50.0,
       "published_at": "2026-11-28T17:28:23+00:00",
-      "deal_score": 69.3
-    },
-    {
-      "deal_key": "title:5116bebf38b81d6d",
-      "asin": null,
-      "title": "Sony Headphones from $34 Shipped (Reg. $70) + Save 50% Off Portable Speaker!",
-      "category": "Tech Accessories",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/sony-headphones/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 70.0,
-      "now_price": 34.0,
-      "discount_pct": 51.4,
-      "published_at": "2026-11-28T16:33:00+00:00",
-      "deal_score": 67.8
+      "deal_score": 65.1
     },
     {
       "deal_key": "title:751673357f4fe2df",
@@ -432,7 +464,39 @@
       "now_price": 17.1,
       "discount_pct": 55.0,
       "published_at": "2026-11-28T15:22:31+00:00",
-      "deal_score": 67.6
+      "deal_score": 63.4
+    },
+    {
+      "deal_key": "title:2b4c80017ea06298",
+      "asin": null,
+      "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/scott-toilet-paper/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 16.99,
+      "now_price": 11.0,
+      "discount_pct": 35.3,
+      "published_at": "2026-11-29T01:30:00+00:00",
+      "deal_score": 63.1
+    },
+    {
+      "deal_key": "title:fb6cab6d2f5f159d",
+      "asin": null,
+      "title": "Charlotte Tilbury Up to 45% Off at Amazon (from $17!)",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/charlotte-tilbury-sale-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/08/Charlotte-Tilbury-K.I.S.S.I.N.G-Lipsticks.jpg",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 17.0,
+      "discount_pct": 45.0,
+      "published_at": "2026-11-28T19:41:38+00:00",
+      "deal_score": 62.9
     },
     {
       "deal_key": "title:761b851efe057565",
@@ -448,23 +512,23 @@
       "now_price": 9.0,
       "discount_pct": 47.1,
       "published_at": "2026-11-28T15:05:02+00:00",
-      "deal_score": 66.8
+      "deal_score": 62.6
     },
     {
-      "deal_key": "title:1e854495dd32d98d",
+      "deal_key": "title:286d4e5859116e12",
       "asin": null,
-      "title": "Touchland Hand Sanitizer 3-Pack Just $19.95 Shipped on Amazon (Great Stocking Stuffers!)",
+      "title": "Secret Women’s Deodorant from $4.25! (Reg $8)",
       "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/amazon-touchland/",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/secret-deodorant-coupons/",
       "canonical_amazon_url": null,
-      "image_url": null,
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/02/Secret-Antiperspirant-Deodorant-150x150.jpg",
       "promo_code": null,
-      "was_price": 30.0,
-      "now_price": 19.95,
-      "discount_pct": 33.5,
-      "published_at": "2026-11-28T21:40:00+00:00",
-      "deal_score": 64.9
+      "was_price": 8.0,
+      "now_price": 4.25,
+      "discount_pct": 46.9,
+      "published_at": "2026-11-29T02:05:07+00:00",
+      "deal_score": 62.3
     },
     {
       "deal_key": "title:d2f76d20b0db4aa9",
@@ -480,7 +544,7 @@
       "now_price": 12.95,
       "discount_pct": 48.2,
       "published_at": "2026-11-28T14:09:48+00:00",
-      "deal_score": 63.1
+      "deal_score": 58.9
     },
     {
       "deal_key": "title:a369a0bbd1518056",
@@ -496,7 +560,7 @@
       "now_price": 3.85,
       "discount_pct": 45.0,
       "published_at": "2026-11-28T19:15:08+00:00",
-      "deal_score": 63.0
+      "deal_score": 58.8
     },
     {
       "deal_key": "asin:B00XQ2XGAA",
@@ -512,7 +576,7 @@
       "now_price": 15.81,
       "discount_pct": 52.1,
       "published_at": "2026-11-27T19:52:23+00:00",
-      "deal_score": 63.0
+      "deal_score": 58.8
     },
     {
       "deal_key": "title:32706b6609bd04dc",
@@ -528,23 +592,7 @@
       "now_price": 13.21,
       "discount_pct": 40.0,
       "published_at": "2026-11-28T14:14:00+00:00",
-      "deal_score": 62.2
-    },
-    {
-      "deal_key": "title:5e806096b2078e57",
-      "asin": null,
-      "title": "Highly-Rated Salt & Stone Aluminum-Free Deodorant Just $14.40 Shipped on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/salt-stone/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 14.4,
-      "discount_pct": 28.0,
-      "published_at": "2026-11-28T16:48:56+00:00",
-      "deal_score": 59.9
+      "deal_score": 58.0
     },
     {
       "deal_key": "title:d2f5ee4c32601b83",
@@ -560,23 +608,7 @@
       "now_price": 2.97,
       "discount_pct": 25.0,
       "published_at": "2026-11-28T20:25:18+00:00",
-      "deal_score": 59.4
-    },
-    {
-      "deal_key": "title:ac78039708e3b7cc",
-      "asin": null,
-      "title": "Le Monde Gourmand Perfume $16 (Sol de Janeiro Mist $15!)",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/le-monde-gourmand-perfume15/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/06/Le-Monde-Gourmand-Rose-Chocolat-Eau-De-Parfum-Fragrance.jpg",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 15.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-11-27T21:57:17+00:00",
-      "deal_score": 56.5
+      "deal_score": 55.2
     },
     {
       "deal_key": "title:3250b3e3ab5689cb",
@@ -592,7 +624,7 @@
       "now_price": 6.0,
       "discount_pct": 20.0,
       "published_at": "2026-11-28T19:50:00+00:00",
-      "deal_score": 56.2
+      "deal_score": 52.0
     },
     {
       "deal_key": "title:043bf7c7217d3111",
@@ -608,7 +640,7 @@
       "now_price": 11.0,
       "discount_pct": 33.0,
       "published_at": "2026-11-27T20:05:14+00:00",
-      "deal_score": 55.6
+      "deal_score": 51.4
     },
     {
       "deal_key": "title:5320a3509eed5f24",
@@ -624,7 +656,7 @@
       "now_price": 39.0,
       "discount_pct": 35.0,
       "published_at": "2026-11-28T16:23:31+00:00",
-      "deal_score": 54.0
+      "deal_score": 49.8
     },
     {
       "deal_key": "title:561f66dba690d423",
@@ -640,7 +672,7 @@
       "now_price": 11.0,
       "discount_pct": 29.0,
       "published_at": "2026-11-27T17:59:48+00:00",
-      "deal_score": 52.5
+      "deal_score": 48.4
     },
     {
       "deal_key": "title:5e6c963a6d4eac25",
@@ -656,23 +688,7 @@
       "now_price": 10.0,
       "discount_pct": 28.6,
       "published_at": "2026-11-27T16:26:55+00:00",
-      "deal_score": 51.7
-    },
-    {
-      "deal_key": "title:8d323f799320322b",
-      "asin": null,
-      "title": "Stanley Mugs 40% Off – Today Only!",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/stanley-sale/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/11/Stanley-The-Everyday-Suburban-Mug.jpg",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 40.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-11-27T23:23:24+00:00",
-      "deal_score": 51.0
+      "deal_score": 48.2
     }
   ]
 }
