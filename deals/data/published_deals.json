@@ -5,7 +5,7 @@
     "sale_price": 26.49,
     "regular_price": 52.5,
     "promo_code": "",
-    "category": "",
+    "category": "Clothing, Shoes & Jewelry",
     "clip_coupon_text": "clip the $26.01 coupon",
     "expiry_date": "",
     "expiry_hint": "",
@@ -16,7 +16,7 @@
     "saved_amount": 26.01,
     "discount_pct": 50,
     "has_coupon": true,
-    "verified_at": "2026-12-02T17:25:54.094Z"
+    "verified_at": "2026-12-02T17:30:36.450Z"
   },
   {
     "id": "B0C2CLQW34",
