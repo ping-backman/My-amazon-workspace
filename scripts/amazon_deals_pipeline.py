@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
 amazon_deals_pipeline.py
-Aggregates daily Amazon deals (target: under $40, 20%+ off, Home & Kitchen,
-Everyday Essentials, Beauty, Tech Accessories), resolves direct Amazon ASINs,
-caches redirects/ASINs in SQLite (deals_cache.db), and exports deals.json.
+Pulls Amazon deals from RSS blogs, resolves ASINs, caches lookups in SQLite,
+and writes data/deals.json (atomic write). Title-first price extraction.
 """
 
 import hashlib
@@ -15,16 +14,14 @@ import sqlite3
 import time
 import urllib.parse
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any
 
 import feedparser
 import requests
 from bs4 import BeautifulSoup
 
-# ---------------------------------------------------------------------------
-# Configuration
-# ---------------------------------------------------------------------------
-
+# ---------------- config ----------------
 RSS_FEEDS: list[dict[str, Any]] = [
     {"name": "DealNews Amazon", "url": "https://www.dealnews.com/c196/Amazon/?rss=1", "priority": 9},
     {"name": "Hip2Save", "url": "https://hip2save.com/feed/", "priority": 10},
@@ -39,839 +36,461 @@ RSS_FEEDS: list[dict[str, Any]] = [
 MAX_PRICE_USD = 40.0
 MIN_DISCOUNT_PCT = 20.0
 MAX_DEALS_OUTPUT = 120
-CACHE_DB_PATH = os.getenv("DEALS_CACHE_DB", "deals_cache.db")
-JSON_OUTPUT_PATH = os.getenv("DEALS_JSON_PATH", "deals.json")
+CACHE_DB_PATH = Path(os.getenv("DEALS_CACHE_DB", "data/deals_cache.db"))
+JSON_OUTPUT_PATH = Path(os.getenv("DEALS_JSON_PATH", "data/deals.json"))
 
 FETCH_SOURCE_PAGES = True
 MAX_PAGE_FETCHES_PER_FEED = 6
 MAX_REDIRECT_LOOKUPS_PER_FEED = 20
 PAGE_FETCH_DELAY_SEC = 0.2
-REQUEST_TIMEOUT_SEC = 5.0
-MAX_PIPELINE_RUNTIME_SEC = 90
+REQUEST_TIMEOUT_SEC = 10.0
+MAX_PIPELINE_RUNTIME_SEC = 240
 MAX_HTML_BYTES = 1_000_000
+NEGATIVE_CACHE_TTL_SEC = 12 * 3600
 
-REDIRECT_PARAM_NAMES = {
-    "url", "u2", "u", "dest", "target", "r", "out",
-    "go", "redirect", "link", "href", "to",
-}
+REDIRECT_PARAM_NAMES = {"url", "u2", "u", "dest", "target", "r", "out", "go", "redirect", "link", "href", "to"}
 REDIRECT_DECODE_DEPTH = 3
+REDIRECT_HOST_HINTS = ("amzn.to", "skimresources.com", "go.skimresources.com", "howl.me",
+                       "redirect", "aff.", "track.", "clk.", "click.", "href.li")
+USER_AGENT = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
 
-REDIRECT_HOST_HINTS = (
-    "amzn.to", "skimresources.com", "go.skimresources.com",
-    "howl.me", "redirect", "aff.", "track.", "clk.", "click.",
-)
-
-USER_AGENT = (
-    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-)
-
-# ---------------------------------------------------------------------------
-# Regexes & Filtering Rules
-# ---------------------------------------------------------------------------
-
+# ---------------- regexes ----------------
 ASIN_PATH_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?![A-Z0-9])", re.IGNORECASE)
-
 DOLLAR_PRICE_RE = re.compile(r"\$\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{1,2})?)")
 WAS_PRICE_RE = re.compile(
-    r"(?:reg\.?|regular|was|list\s*price|msrp|compare\s*at|before|originally|value)\s*[:\-]?\s*\$?\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{1,2})?)",
-    re.IGNORECASE,
-)
+    r"\b(?:reg\.?|regular|was|list\s*price|msrp|compare\s*at|before|originally|value)\s*[:\-]?\s*\$?\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{1,2})?)",
+    re.IGNORECASE)
 NOW_PRICE_RE = re.compile(
-    r"(?:now|only|just|down\s+to|as\s+low\s+as|for\s+just|for|at|sale|final\s+price)\s*[:\-]?\s*\$?\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{1,2})?)",
-    re.IGNORECASE,
-)
+    r"\b(?:now|only|just|down\s+to|as\s+low\s+as|from|for\s+just|for|at|sale|final\s+price|low)\s*[:\-]?\s*\$\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{1,2})?)",
+    re.IGNORECASE)
 PCT_OFF_RE = re.compile(r"([1-9][0-9]?)\s*%\s*(?:off|savings?|discount)", re.IGNORECASE)
+PER_UNIT_RE = re.compile(r"^\s*(?:each|per\b|/\s*\w+|¢)", re.IGNORECASE)
 
 PROMO_CUE_RE = re.compile(
-    r"(?:promo\s*code|coupon\s*code|discount\s*code|use\s*code|enter\s*code|"
-    r"apply\s*code|with\s*code|code\s*[:#])\s*['\"“”]?\s*([A-Za-z0-9][A-Za-z0-9\-_]{3,15})",
-    re.IGNORECASE,
-)
-
-FALSE_CODE_WORDS = {
-    "EXPIRES", "EXPIRED", "THANKS", "THANKYOU", "COUPON", "CODES", "CODE",
-    "PROMO", "SALE", "TODAY", "ONLY", "SHIPPED", "AMAZON", "PRIME",
-    "BLACK", "FRIDAY", "CYBER", "MONDAY", "DEAL", "DEALS", "EXTRA", "SAVE",
-    "NEEDED", "CLICK", "HERE", "FREE", "OFFER", "DISCOUNT", "APPLY", "CLIP",
-    "CART", "PAGE", "HOT", "NEW", "OFF", "USE", "ENTER", "WITH", "THIS",
-    "THAT", "YOUR", "PRICE", "DROP", "WHILE", "SUPPLIES", "LAST", "CHECKOUT",
-}
+    r"(?:promo\s*code|coupon\s*code|discount\s*code|use\s*code|enter\s*code|apply\s*code|with\s*code|code\s*[:#])\s*['\"“”]?\s*([A-Za-z0-9][A-Za-z0-9\-_]{3,15})",
+    re.IGNORECASE)
+FALSE_CODE_WORDS = {"EXPIRES","EXPIRED","THANKS","THANKYOU","COUPON","CODES","CODE","PROMO","SALE","TODAY",
+    "ONLY","SHIPPED","AMAZON","PRIME","BLACK","FRIDAY","CYBER","MONDAY","DEAL","DEALS","EXTRA","SAVE",
+    "NEEDED","CLICK","HERE","FREE","OFFER","DISCOUNT","APPLY","CLIP","CART","PAGE","HOT","NEW","OFF",
+    "USE","ENTER","WITH","THIS","THAT","YOUR","PRICE","DROP","WHILE","SUPPLIES","LAST","CHECKOUT"}
 
 NON_AMAZON_RE = re.compile(
-    r"\b(?:at\s+walmart|walmart\.com|walmart\s+black\s+friday|at\s+kohls?|kohl'?s|"
-    r"at\s+macy'?s|macy'?s\.com|at\s+ulta|ulta\.com|ulta\s+black\s+friday|"
-    r"wayfair|sam'?s\s+club|sam'?s\s+black\s+friday|at\s+target|target\.com|sephora)\b",
-    re.IGNORECASE,
-)
-
+    r"\b(?:walmart|kohls?|kohl'?s|macy'?s|ulta|wayfair|sam'?s\s+club|target\.com|sephora|lowe'?s|"
+    r"home\s+depot|best\s+buy|groupon|krispy\s+kreme|dave\s+&?\s*buster|cheesecake\s+factory|spafinder)\b",
+    re.IGNORECASE)
+GIFT_CARD_RE = re.compile(r"\bgift\s*cards?\b|\be?gift\b", re.IGNORECASE)
+HEALTH_BLOCK_RE = re.compile(
+    r"\b(?:supplement|vitamin|berberine|gummies|melatonin|ashwagandha|weight\s+loss|detox|fat\s+burn|"
+    r"testosterone|nootropic|probiotic|creatine|protein\s+powder|diet\s+pill|quit\s+smoking|"
+    r"anxiety\s+relief|sleep\s+aid|red\s+light\s+therapy|led\s+mask|light\s+therapy)\b", re.IGNORECASE)
 NON_DEAL_EDITORIAL_RE = re.compile(
-    r"(?:^\s*\d+\s+(?:at-?home\s+)?hobbies\b|\bgift\s+guide\b|\bideas\s+you\s+can\b|"
-    r"\bthings\s+to\s+do\b|\bhow\s+to\s+(?:make|clean|organize)\b|\bsweepstakes\b|\bgiveaway\b)",
-    re.IGNORECASE,
-)
-
+    r"(?:^\s*\d+\s+(?:at-?home\s+)?hobbies\b|\bgift\s+guide\b|\bideas\s+you\s+can\b|\bthings\s+to\s+do\b|"
+    r"\bhow\s+to\s+(?:make|clean|organize)\b|\bsweepstakes\b|\bgiveaway\b)", re.IGNORECASE)
 EXCLUDED_PRODUCT_RE = re.compile(
-    r"\b(?:sofa|couch|sectional|mattress|bed\s*frame|dining\s*table|dresser|bookcase|"
-    r"refrigerator|washing\s*machine|dryer|dishwasher|range\s*hood|"
-    r"t-?shirt|tee|jeans|hoodie|sweater|dress|leggings|socks|underwear|bra|"
-    r"sneakers?|loafers?|boots?|sandals?)\b",
-    re.IGNORECASE,
-)
-
+    r"\b(?:sofa|couch|sectional|mattress|bed\s*frame|dining\s+table|dresser|bookcase|refrigerator|"
+    r"washing\s+machine|dryer|dishwasher|range\s*hood|t-?shirt|tee|jeans|hoodie|sweater|dress|"
+    r"leggings|socks|underwear|bra|sneakers?|loafers?|boots?|sandals?|pants|sweatpants|joggers|shorts|skirt|skort)\b",
+    re.IGNORECASE)
 BAD_IMAGE_RE = re.compile(
-    r"(?:pixel|tracking|spacer|1x1|avatar|gravatar|logo|icon|badge|button|"
-    r"facebook|twitter|pinterest|instagram|tiktok|youtube|feedburner|"
-    r"doubleclick|googlesyndication|amazon-adsystem|s\.w\.org/images/core/emoji|"
-    r"/emoji/|\.gif(?:$|\?))",
-    re.IGNORECASE,
-)
-
+    r"(?:pixel|tracking|spacer|1x1|avatar|gravatar|logo|icon|badge|button|facebook|twitter|pinterest|"
+    r"instagram|tiktok|youtube|feedburner|doubleclick|googlesyndication|amazon-adsystem|"
+    r"s\.w\.org/images/core/emoji|/emoji/|\.gif(?:$|\?))", re.IGNORECASE)
 BAD_LINK_NEIGHBORHOOD_RE = re.compile(
-    r"(?:related|sponsored|advertisement|also\s+(?:bought|viewed)|customers\s+also|"
-    r"carousel|similar|recommended)",
-    re.IGNORECASE,
-)
+    r"(?:related|sponsored|advertisement|also\s+(?:bought|viewed)|customers\s+also|carousel|similar|recommended)",
+    re.IGNORECASE)
 
 CATEGORY_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
-    (
-        "Tech Accessories",
-        (
-            "usb", "usb-c", "charger", "charging", "cable", "cord", "power bank",
-            "magsafe", "earbud", "earbuds", "headphone", "headphones", "webcam",
-            "adapter", "hub", "stand", "mount", "mouse", "keyboard", "airtag",
-            "screen protector", "phone case", "dash cam", "smart plug",
-        ),
-    ),
-    (
-        "Beauty",
-        (
-            "lip tint", "lip gloss", "lip mask", "lip balm", "serum", "moisturizer",
-            "cleanser", "toner", "sunscreen", "spf", "mascara", "eyeliner",
-            "foundation", "concealer", "blush", "makeup", "skincare", "retinol",
-            "hyaluronic", "peptide", "eye patch", "eye patches", "hair mask",
-            "hair oil", "heat protectant", "perfume", "fragrance", "body mist",
-            "nail polish", "cuticle",
-        ),
-    ),
-    (
-        "Home & Kitchen",
-        (
-            "kitchen", "cookware", "pan", "skillet", "pot", "air fryer", "coffee",
-            "mug", "tumbler", "water bottle", "storage container", "food storage",
-            "organizer", "organization", "pantry", "sink", "cutting board",
-            "utensil", "dish", "towel", "bath mat", "shower curtain", "candle",
-            "throw blanket", "blanket", "pillow", "sheet", "rug", "lamp",
-        ),
-    ),
-    (
-        "Everyday Essentials",
-        (
-            "shampoo", "conditioner", "body wash", "soap", "hand soap", "deodorant",
-            "toothpaste", "toothbrush", "floss", "lotion", "body lotion", "scrub",
-            "trash bag", "trash bags", "paper towel", "toilet paper", "tissue",
-            "laundry", "detergent", "dish soap", "sanitizer", "disinfectant",
-            "wipes", "vitamin", "vitamins", "supplement", "supplements",
-            "collagen", "protein shake", "electrolyte", "tea", "snack", "snacks",
-            "dog biscuit", "dog treats", "cat food", "cat treats", "pet",
-        ),
-    ),
+    ("Tech Accessories", ("usb","usb-c","charger","charging","cable","cord","power bank","magsafe","earbud",
+        "earbuds","headphone","headphones","webcam","adapter","hub","stand","mount","mouse","keyboard",
+        "airtag","screen protector","phone case","dash cam","smart plug")),
+    ("Beauty", ("lip tint","lip gloss","lip mask","lip balm","serum","moisturizer","cleanser","toner",
+        "sunscreen","spf","mascara","eyeliner","foundation","concealer","blush","makeup","skincare",
+        "retinol","hyaluronic","peptide","eye patch","eye patches","hair mask","hair oil","heat protectant",
+        "perfume","fragrance","body mist","nail polish","cuticle")),
+    ("Home & Kitchen", ("kitchen","cookware","pan","skillet","pot","air fryer","coffee","mug","tumbler",
+        "water bottle","storage container","food storage","organizer","organization","pantry","sink",
+        "cutting board","utensil","dish","towel","bath mat","shower curtain","candle","throw blanket",
+        "blanket","pillow","sheet","rug","lamp")),
+    ("Everyday Essentials", ("shampoo","conditioner","body wash","soap","hand soap","deodorant","toothpaste",
+        "toothbrush","floss","lotion","body lotion","scrub","trash bag","trash bags","paper towel",
+        "toilet paper","tissue","laundry","detergent","dish soap","sanitizer","disinfectant","wipes",
+        "tea","snack","snacks","dog biscuit","dog treats","cat food","cat treats","pet")),
 ]
 
+# ---------------- atomic json ----------------
+def atomic_write_json(path: Path, obj: Any) -> None:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+        f.flush()
+        os.fsync(f.fileno())
+    if path.exists():
+        try:
+            path.with_name(path.name + ".bak").write_bytes(path.read_bytes())
+        except OSError:
+            pass
+    os.replace(tmp, path)
 
-# ---------------------------------------------------------------------------
-# SQLite Cache (deals_cache.db)
-# ---------------------------------------------------------------------------
-
-def init_cache(db_path: str = CACHE_DB_PATH) -> sqlite3.Connection:
-    parent_dir = os.path.dirname(db_path)
-    if parent_dir:
-        os.makedirs(parent_dir, exist_ok=True)
-
-    conn = sqlite3.connect(db_path)
-    try:
-        conn.execute(
-            """
-            CREATE TABLE IF NOT EXISTS url_cache (
-                raw_url TEXT PRIMARY KEY,
-                resolved_url TEXT,
-                asin TEXT,
-                updated_at INTEGER NOT NULL DEFAULT 0
-            )
-            """
-        )
-        cols = {row[1] for row in conn.execute("PRAGMA table_info(url_cache)").fetchall()}
-        if "raw_url" not in cols:
-            conn.execute("DROP TABLE url_cache")
-            conn.execute(
-                """
-                CREATE TABLE url_cache (
-                    raw_url TEXT PRIMARY KEY,
-                    resolved_url TEXT,
-                    asin TEXT,
-                    updated_at INTEGER NOT NULL DEFAULT 0
-                )
-                """
-            )
-        else:
-            if "resolved_url" not in cols:
-                conn.execute("ALTER TABLE url_cache ADD COLUMN resolved_url TEXT")
-            if "asin" not in cols:
-                conn.execute("ALTER TABLE url_cache ADD COLUMN asin TEXT")
-            if "updated_at" not in cols:
-                conn.execute("ALTER TABLE url_cache ADD COLUMN updated_at INTEGER NOT NULL DEFAULT 0")
-
-        conn.execute(
-            """
-            CREATE TABLE IF NOT EXISTS seen_deals (
-                deal_key TEXT PRIMARY KEY,
-                first_seen_at INTEGER NOT NULL,
-                last_seen_at INTEGER NOT NULL
-            )
-            """
-        )
-        conn.commit()
-    except sqlite3.DatabaseError:
-        conn.close()
-        if os.path.exists(db_path):
-            os.remove(db_path)
-        conn = sqlite3.connect(db_path)
-        conn.execute(
-            """
-            CREATE TABLE url_cache (
-                raw_url TEXT PRIMARY KEY,
-                resolved_url TEXT,
-                asin TEXT,
-                updated_at INTEGER NOT NULL DEFAULT 0
-            )
-            """
-        )
-        conn.execute(
-            """
-            CREATE TABLE seen_deals (
-                deal_key TEXT PRIMARY KEY,
-                first_seen_at INTEGER NOT NULL,
-                last_seen_at INTEGER NOT NULL
-            )
-            """
-        )
-        conn.commit()
+# ---------------- cache ----------------
+def init_cache(db_path: Path) -> sqlite3.Connection:
+    db_path = Path(db_path)
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(str(db_path))
+    conn.execute("""CREATE TABLE IF NOT EXISTS url_cache (
+        raw_url TEXT PRIMARY KEY, resolved_url TEXT, asin TEXT,
+        updated_at INTEGER NOT NULL DEFAULT 0)""")
+    conn.execute("""CREATE TABLE IF NOT EXISTS seen_deals (
+        deal_key TEXT PRIMARY KEY, first_seen_at INTEGER NOT NULL, last_seen_at INTEGER NOT NULL)""")
+    conn.commit()
     return conn
 
-
-# ---------------------------------------------------------------------------
-# URL & ASIN Resolution
-# ---------------------------------------------------------------------------
-
-def clean_url_string(raw: str | None) -> str:
-    if not raw:
-        return ""
+# ---------------- url / asin ----------------
+def clean_url_string(raw):
+    if not raw: return ""
     u = html.unescape(raw).strip()
-    if u.startswith("//"):
-        u = "https:" + u
+    if u.startswith("//"): u = "https:" + u
     return u
 
-
-def is_amazon_host(url: str) -> bool:
-    try:
-        host = (urllib.parse.urlparse(url).hostname or "").lower().rstrip(".")
-    except ValueError:
-        return False
+def is_amazon_host(url):
+    try: host = (urllib.parse.urlparse(url).hostname or "").lower().rstrip(".")
+    except ValueError: return False
     return host == "amazon.com" or host.endswith(".amazon.com")
 
-
-def should_follow_redirect(url: str) -> bool:
-    if not url.startswith(("http://", "https://")) or is_amazon_host(url):
-        return False
+def should_follow_redirect(url):
+    if not url.startswith(("http://", "https://")) or is_amazon_host(url): return False
     low = url.lower()
-    return any(hint in low for hint in REDIRECT_HOST_HINTS)
+    return any(h in low for h in REDIRECT_HOST_HINTS)
 
-
-def extract_asin_from_url(url: str) -> str | None:
-    if not url:
-        return None
-    try:
-        parsed = urllib.parse.urlparse(url)
-    except ValueError:
-        return None
+def extract_asin_from_url(url):
+    if not url: return None
+    try: parsed = urllib.parse.urlparse(url)
+    except ValueError: return None
     m = ASIN_PATH_RE.search(parsed.path or "")
     if m:
-        asin = m.group(1).upper()
-        if len(set(asin)) >= 3:
-            return asin
+        a = m.group(1).upper()
+        if len(set(a)) >= 3: return a
     qs = urllib.parse.parse_qs(parsed.query or "")
     for key in ("asin", "ASIN", "pd_rd_i"):
         for val in qs.get(key, []):
-            cand = val.strip().upper()
-            if re.fullmatch(r"[B0][A-Z0-9]{9}", cand) and len(set(cand)) >= 3:
-                return cand
+            c = val.strip().upper()
+            if re.fullmatch(r"[B0][A-Z0-9]{9}", c) and len(set(c)) >= 3: return c
     return None
 
-
-def decode_wrapped_url(url: str, depth: int = 0) -> str:
+def decode_wrapped_url(url, depth=0):
     u = clean_url_string(url)
-    if not u or depth >= REDIRECT_DECODE_DEPTH:
-        return u
-    try:
-        parsed = urllib.parse.urlparse(u)
-    except ValueError:
-        return u
-    query = urllib.parse.parse_qs(parsed.query or "")
+    if not u or depth >= REDIRECT_DECODE_DEPTH: return u
+    try: parsed = urllib.parse.urlparse(u)
+    except ValueError: return u
+    q = urllib.parse.parse_qs(parsed.query or "")
     for param in REDIRECT_PARAM_NAMES:
-        for val in query.get(param, []):
-            decoded = clean_url_string(urllib.parse.unquote(urllib.parse.unquote(val)))
-            if decoded.startswith(("http://", "https://")):
-                return decode_wrapped_url(decoded, depth + 1)
+        for val in q.get(param, []):
+            d = clean_url_string(urllib.parse.unquote(urllib.parse.unquote(val)))
+            if d.startswith(("http://", "https://")): return decode_wrapped_url(d, depth + 1)
     return u
 
+def canonical_amazon_url_from_asin(asin):
+    return f"https://www.amazon.com/dp/{asin.upper()}" if asin else None
 
-def canonical_amazon_url_from_asin(asin: str | None) -> str | None:
-    if not asin:
-        return None
-    return f"https://www.amazon.com/dp/{asin.upper()}"
-
-
-def resolve_redirect_and_asin(
-    raw_url: str,
-    session: requests.Session,
-    cache_conn: sqlite3.Connection,
-    redirect_budget: list[int],
-    deadline_ts: float,
-) -> tuple[str | None, str | None]:
-    cleaned_raw = clean_url_string(raw_url)
-    unwrapped = decode_wrapped_url(cleaned_raw)
+def resolve_redirect_and_asin(raw_url, session, conn, budget, deadline):
+    cleaned = clean_url_string(raw_url)
+    unwrapped = decode_wrapped_url(cleaned)
     asin = extract_asin_from_url(unwrapped)
-    if asin:
-        return canonical_amazon_url_from_asin(asin), asin
-
+    if asin: return canonical_amazon_url_from_asin(asin), asin
     try:
-        cached = cache_conn.execute(
-            "SELECT resolved_url, asin FROM url_cache WHERE raw_url = ?",
-            (cleaned_raw,),
-        ).fetchone()
-        if cached is not None:
-            return cached[0], cached[1]
+        row = conn.execute("SELECT resolved_url, asin, updated_at FROM url_cache WHERE raw_url=?", (cleaned,)).fetchone()
+        if row is not None:
+            if row[1]: return row[0], row[1]
+            if time.time() - (row[2] or 0) < NEGATIVE_CACHE_TTL_SEC: return None, None
     except sqlite3.Error:
         pass
-
-    resolved_asin: str | None = None
-    if (
-        time.monotonic() < deadline_ts
-        and redirect_budget[0] > 0
-        and should_follow_redirect(unwrapped)
-    ):
-        redirect_budget[0] -= 1
+    resolved = None
+    if time.monotonic() < deadline and budget[0] > 0 and should_follow_redirect(unwrapped):
+        budget[0] -= 1
         try:
-            resp = session.get(
-                unwrapped,
-                timeout=REQUEST_TIMEOUT_SEC,
-                allow_redirects=True,
-                stream=True,
-            )
-            final_url = resp.url or unwrapped
+            resp = session.get(unwrapped, timeout=REQUEST_TIMEOUT_SEC, allow_redirects=True, stream=True)
+            final = resp.url or unwrapped
             resp.close()
-            unwrapped_final = decode_wrapped_url(final_url)
-            resolved_asin = extract_asin_from_url(unwrapped_final)
+            resolved = extract_asin_from_url(decode_wrapped_url(final))
         except Exception:
-            resolved_asin = None
-
-    canon_url = canonical_amazon_url_from_asin(resolved_asin)
+            resolved = None
+    canon = canonical_amazon_url_from_asin(resolved)
     try:
-        cache_conn.execute(
-            """
-            INSERT OR REPLACE INTO url_cache (raw_url, resolved_url, asin, updated_at)
-            VALUES (?, ?, ?, ?)
-            """,
-            (cleaned_raw, canon_url, resolved_asin, int(time.time())),
-        )
-        cache_conn.commit()
+        conn.execute("INSERT OR REPLACE INTO url_cache (raw_url,resolved_url,asin,updated_at) VALUES (?,?,?,?)",
+                     (cleaned, canon, resolved, int(time.time())))
+        conn.commit()
     except sqlite3.Error:
         pass
-    return canon_url, resolved_asin
-
+    return canon, resolved
 
 class BudgetedPageFetcher:
-    def __init__(
-        self,
-        session: requests.Session,
-        deadline_ts: float,
-        max_fetches: int = MAX_PAGE_FETCHES_PER_FEED,
-    ):
-        self.session = session
-        self.deadline_ts = deadline_ts
-        self.max_fetches = max_fetches
-        self.count = 0
-
-    def fetch_html(self, url: str) -> str:
+    def __init__(self, session, deadline, max_fetches=MAX_PAGE_FETCHES_PER_FEED):
+        self.session, self.deadline, self.max_fetches, self.count = session, deadline, max_fetches, 0
+    def fetch_html(self, url):
         u = clean_url_string(url)
-        if (
-            not u.startswith(("http://", "https://"))
-            or self.count >= self.max_fetches
-            or time.monotonic() >= self.deadline_ts
-        ):
+        if not u.startswith(("http://","https://")) or self.count >= self.max_fetches or time.monotonic() >= self.deadline:
             return ""
         try:
             resp = self.session.get(u, timeout=REQUEST_TIMEOUT_SEC, stream=True)
-            if not resp.ok:
-                resp.close()
-                return ""
-            content_type = (resp.headers.get("Content-Type") or "").lower()
-            if "html" not in content_type and "xml" not in content_type:
-                resp.close()
-                return ""
-            chunks: list[bytes] = []
-            total = 0
-            for chunk in resp.iter_content(chunk_size=16384):
-                if not chunk or time.monotonic() >= self.deadline_ts:
-                    break
-                chunks.append(chunk)
-                total += len(chunk)
-                if total >= MAX_HTML_BYTES:
-                    break
-            resp.close()
-            self.count += 1
-            if PAGE_FETCH_DELAY_SEC > 0 and time.monotonic() < self.deadline_ts:
-                time.sleep(PAGE_FETCH_DELAY_SEC)
+            if not resp.ok: resp.close(); return ""
+            ct = (resp.headers.get("Content-Type") or "").lower()
+            if "html" not in ct and "xml" not in ct: resp.close(); return ""
+            chunks, total = [], 0
+            for ch in resp.iter_content(chunk_size=16384):
+                if not ch or time.monotonic() >= self.deadline: break
+                chunks.append(ch); total += len(ch)
+                if total >= MAX_HTML_BYTES: break
+            resp.close(); self.count += 1
+            if PAGE_FETCH_DELAY_SEC > 0 and time.monotonic() < self.deadline: time.sleep(PAGE_FETCH_DELAY_SEC)
             return b"".join(chunks).decode("utf-8", errors="replace")
         except Exception:
             return ""
 
-
-def find_amazon_links_in_html(html_str: str, title: str) -> list[str]:
-    if not html_str:
-        return []
-    title_words = {w for w in re.findall(r"[a-z0-9]{3,}", (title or "").lower())}
+def find_amazon_links_in_html(html_str, title):
+    if not html_str: return []
+    tw = {w for w in re.findall(r"[a-z0-9]{3,}", (title or "").lower())}
     soup = BeautifulSoup(html_str, "html.parser")
-    candidates: list[tuple[int, int, str]] = []
+    cands = []
+    for idx, a in enumerate(soup.find_all("a", href=True)):
+        href = clean_url_string(a.get("href"))
+        if not href: continue
+        pt = a.parent.get_text(" ", strip=True) if a.parent else ""
+        if BAD_LINK_NEIGHBORHOOD_RE.search(pt): continue
+        asin = extract_asin_from_url(decode_wrapped_url(href))
+        if not asin: continue
+        aw = set(re.findall(r"[a-z0-9]{3,}", a.get_text(" ", strip=True).lower()))
+        cands.append((len(tw & aw), -idx, f"https://www.amazon.com/dp/{asin}"))
+    cands.sort(reverse=True)
+    seen, out = set(), []
+    for _, _, c in cands:
+        if c not in seen: seen.add(c); out.append(c)
+    return out
 
-    for idx, a_tag in enumerate(soup.find_all("a", href=True)):
-        href = clean_url_string(a_tag.get("href"))
-        if not href:
-            continue
-        parent_text = a_tag.parent.get_text(" ", strip=True) if a_tag.parent else ""
-        if BAD_LINK_NEIGHBORHOOD_RE.search(parent_text):
-            continue
-        unwrapped = decode_wrapped_url(href)
-        asin = extract_asin_from_url(unwrapped)
-        if not asin:
-            continue
-        anchor_text = a_tag.get_text(" ", strip=True).lower()
-        anchor_words = set(re.findall(r"[a-z0-9]{3,}", anchor_text))
-        overlap = len(title_words & anchor_words)
-        candidates.append((overlap, -idx, f"https://www.amazon.com/dp/{asin}"))
-
-    candidates.sort(reverse=True)
-    seen: set[str] = set()
-    ordered: list[str] = []
-    for _, _, canon in candidates:
-        if canon not in seen:
-            seen.add(canon)
-            ordered.append(canon)
-    return ordered
-
-
-# ---------------------------------------------------------------------------
-# Image, Price, Promo Code & Category Extraction
-# ---------------------------------------------------------------------------
-
-def is_valid_image_url(url: str | None) -> bool:
+# ---------------- image / price / code / category ----------------
+def is_valid_image_url(url):
     u = clean_url_string(url)
-    if not u.startswith(("http://", "https://")):
-        return False
-    if BAD_IMAGE_RE.search(u):
-        return False
-    return True
+    return u.startswith(("http://","https://")) and not BAD_IMAGE_RE.search(u)
 
-
-def extract_image_url(entry: Any, html_blob: str, asin: str | None) -> str | None:
-    for media_key in ("media_content", "media_thumbnail", "enclosures"):
-        items = entry.get(media_key) or []
-        if isinstance(items, list):
-            for m in items:
-                candidate = clean_url_string(m.get("url") or m.get("href"))
-                if is_valid_image_url(candidate):
-                    return candidate
-
+def extract_image_url(entry, html_blob, asin):
+    for k in ("media_content","media_thumbnail","enclosures"):
+        for m in (entry.get(k) or []):
+            if isinstance(m, dict):
+                c = clean_url_string(m.get("url") or m.get("href"))
+                if is_valid_image_url(c): return c
     if html_blob:
-        soup = BeautifulSoup(html_blob, "html.parser")
-        for img in soup.find_all("img"):
-            w_attr = (img.get("width") or "").strip()
-            h_attr = (img.get("height") or "").strip()
-            if w_attr in {"1", "16", "24", "32"} or h_attr in {"1", "16", "24", "32"}:
+        for img in BeautifulSoup(html_blob, "html.parser").find_all("img"):
+            if (img.get("width") or "").strip() in {"1","16","24","32"} or (img.get("height") or "").strip() in {"1","16","24","32"}:
                 continue
-            for attr in ("data-lazy-src", "data-src", "src"):
-                src = clean_url_string(img.get(attr))
-                if is_valid_image_url(src):
-                    return src
-
-    if asin:
-        return f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SL500_.jpg"
-
+            for attr in ("data-lazy-src","data-src","src"):
+                s = clean_url_string(img.get(attr))
+                if is_valid_image_url(s): return s
+    if asin: return f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SL500_.jpg"
     return None
 
+def _pf(raw):
+    try: v = float(raw.replace(",", "").strip())
+    except (ValueError, TypeError): return None
+    return round(v, 2) if 0.50 <= v <= 5000.0 else None
 
-def _parse_float_price(raw: str) -> float | None:
-    try:
-        val = float(raw.replace(",", "").strip())
-    except (ValueError, TypeError):
-        return None
-    if 0.50 <= val <= 5000.0:
-        return round(val, 2)
+def _first_cue_price(text, cue_re):
+    for m in cue_re.finditer(text or ""):
+        tail = (text or "")[m.end():m.end() + 14]
+        if PER_UNIT_RE.search(tail): continue
+        p = _pf(m.group(1))
+        if p is not None: return p
     return None
 
+def extract_prices_and_discount(title, clean_text):
+    body = (clean_text or "")[:400]
+    now = _first_cue_price(title, NOW_PRICE_RE)
+    if now is None:
+        td = [_pf(m.group(1)) for m in DOLLAR_PRICE_RE.finditer(title)]
+        td = [p for p in td if p is not None]
+        if td: now = min(td)
+    if now is None:
+        now = _first_cue_price(body, NOW_PRICE_RE)
+        if now is None:
+            bd = [_pf(m.group(1)) for m in DOLLAR_PRICE_RE.finditer(body)]
+            bd = [p for p in bd if p is not None]
+            if bd: now = min(bd)
 
-def extract_prices_and_discount(title: str, clean_text: str) -> tuple[float | None, float | None, float | None]:
-    combined = f"{title} — {clean_text}"
+    was = None
+    for src in (title, body):
+        vals = [_pf(m.group(1)) for m in WAS_PRICE_RE.finditer(src)]
+        vals = [w for w in vals if w is not None and (now is None or w > now * 1.05)]
+        if vals: was = max(vals); break
+    if was is None and now is not None:
+        for src in (title, body):
+            vals = [_pf(m.group(1)) for m in DOLLAR_PRICE_RE.finditer(src)]
+            vals = [d for d in vals if d is not None and d > now * 1.15]
+            if vals: was = max(vals); break
+    if was is not None and now is not None and was <= now: was = None
 
-    was_vals: list[float] = []
-    for m in WAS_PRICE_RE.finditer(combined):
-        p = _parse_float_price(m.group(1))
-        if p is not None:
-            was_vals.append(p)
+    pct = None
+    if now is not None and was is not None and was > now:
+        r = (was - now) / was * 100.0
+        if 5.0 <= r <= 92.0: pct = round(r, 1)
+    if pct is None:
+        for src in (title, body):
+            ms = [float(m.group(1)) for m in PCT_OFF_RE.finditer(src) if 10.0 <= float(m.group(1)) <= 92.0]
+            if ms: pct = max(ms); break
+    return was, now, pct
 
-    now_vals: list[float] = []
-    for m in NOW_PRICE_RE.finditer(combined):
-        p = _parse_float_price(m.group(1))
-        if p is not None:
-            now_vals.append(p)
-
-    all_dollars: list[float] = []
-    for m in DOLLAR_PRICE_RE.finditer(title):
-        p = _parse_float_price(m.group(1))
-        if p is not None:
-            all_dollars.append(p)
-    if not all_dollars:
-        for m in DOLLAR_PRICE_RE.finditer(clean_text[:400]):
-            p = _parse_float_price(m.group(1))
-            if p is not None:
-                all_dollars.append(p)
-
-    now_price: float | None = None
-    if now_vals:
-        now_price = min(now_vals)
-    elif all_dollars:
-        now_price = min(all_dollars)
-
-    was_price: float | None = None
-    if was_vals:
-        higher_was = [w for w in was_vals if now_price is None or w > now_price * 1.05]
-        if higher_was:
-            was_price = max(higher_was)
-    elif len(all_dollars) >= 2 and now_price is not None:
-        higher_others = [d for d in all_dollars if d > now_price * 1.15]
-        if higher_others:
-            was_price = max(higher_others)
-
-    discount_pct: float | None = None
-    if now_price is not None and was_price is not None and was_price > now_price:
-        ratio_off = ((was_price - now_price) / was_price) * 100.0
-        if 5.0 <= ratio_off <= 92.0:
-            discount_pct = round(ratio_off, 1)
-
-    pct_matches = [
-        float(m.group(1))
-        for m in PCT_OFF_RE.finditer(combined)
-        if 10.0 <= float(m.group(1)) <= 92.0
-    ]
-    if discount_pct is None and pct_matches:
-        discount_pct = max(pct_matches)
-    elif discount_pct is not None and pct_matches:
-        stated = max(pct_matches)
-        if abs(discount_pct - stated) > 25.0:
-            discount_pct = stated
-
-    return was_price, now_price, discount_pct
-
-
-def extract_promo_code(title: str, clean_text: str) -> str | None:
-    title_words = {w.lower() for w in re.findall(r"[A-Za-z]+", title or "")}
-    for source_str in (title, clean_text[:600]):
-        for m in PROMO_CUE_RE.finditer(source_str or ""):
-            candidate = m.group(1).strip().strip(".,!?;:()[]\"'")
-            upper = candidate.upper()
-            if len(upper) < 4 or len(upper) > 15:
-                continue
-            if upper in FALSE_CODE_WORDS:
-                continue
-            if upper.isdigit() or re.fullmatch(r"(19|20)\d\d", upper):
-                continue
-            if not any(ch.isalpha() for ch in upper):
-                continue
-            if upper.isalpha() and upper.lower() in title_words and not candidate.isupper():
-                continue
-            return upper
+def extract_promo_code(title, clean_text):
+    tw = {w.lower() for w in re.findall(r"[A-Za-z]+", title or "")}
+    for src in (title, (clean_text or "")[:600]):
+        for m in PROMO_CUE_RE.finditer(src or ""):
+            c = m.group(1).strip().strip(".,!?;:()[]\"'")
+            u = c.upper()
+            if not (4 <= len(u) <= 15) or u in FALSE_CODE_WORDS: continue
+            if u.isdigit() or re.fullmatch(r"(19|20)\d\d", u): continue
+            if not any(ch.isalpha() for ch in u): continue
+            if u.isalpha() and u.lower() in tw and not c.isupper(): continue
+            return u
     return None
 
-
-def classify_category(title: str, clean_text: str) -> str | None:
-    t_low = (title or "").lower()
-    txt_low = (clean_text or "").lower()
-
-    if EXCLUDED_PRODUCT_RE.search(t_low):
-        return None
-
-    kw_map = dict(CATEGORY_KEYWORDS)
-    for cat_name in ("Beauty", "Tech Accessories", "Everyday Essentials", "Home & Kitchen"):
-        if any(kw in t_low for kw in kw_map[cat_name]):
-            return cat_name
-
-    for cat_name, kws in CATEGORY_KEYWORDS:
-        if any(kw in txt_low[:300] for kw in kws):
-            return cat_name
-
+def classify_category(title, clean_text):
+    t, x = (title or "").lower(), (clean_text or "").lower()
+    if EXCLUDED_PRODUCT_RE.search(t): return None
+    kw = dict(CATEGORY_KEYWORDS)
+    for cat in ("Beauty","Tech Accessories","Everyday Essentials","Home & Kitchen"):
+        if any(k in t for k in kw[cat]): return cat
+    for cat, ks in CATEGORY_KEYWORDS:
+        if any(k in x[:300] for k in ks): return cat
     return None
 
+def skip_entry(title, text):
+    if NON_DEAL_EDITORIAL_RE.search(title): return True
+    if NON_AMAZON_RE.search(title): return True
+    if GIFT_CARD_RE.search(title): return True
+    if HEALTH_BLOCK_RE.search(title): return True
+    if EXCLUDED_PRODUCT_RE.search(title): return True
+    return False
 
-# ---------------------------------------------------------------------------
-# Deduplication, Scoring & Normalization
-# ---------------------------------------------------------------------------
-
-def normalize_title_for_dedup(title: str) -> str:
-    t = (title or "").lower()
+# ---------------- dedup / score ----------------
+def normalize_title_for_dedup(t):
+    t = (t or "").lower()
     t = re.sub(r"\$\s*[0-9]+(?:\.[0-9]+)?", " ", t)
     t = re.sub(r"[^a-z0-9\s]", " ", t)
     return re.sub(r"\s+", " ", t).strip()
 
+def extract_pack_numbers(t): return set(re.findall(r"\b\d+\b", normalize_title_for_dedup(t)))
 
-def extract_pack_numbers(title: str) -> set[str]:
-    return set(re.findall(r"\b\d+\b", normalize_title_for_dedup(title)))
+def is_near_duplicate(a, b):
+    if extract_pack_numbers(a) != extract_pack_numbers(b): return False
+    ta = {t for t in normalize_title_for_dedup(a).split() if len(t) > 2}
+    tb = {t for t in normalize_title_for_dedup(b).split() if len(t) > 2}
+    if not ta or not tb: return False
+    return len(ta & tb) / len(ta | tb) >= 0.75
 
+def compute_deal_score(priority, pct, code, now, has_image, pub_ts, now_ts):
+    s = float(priority) * 4.0
+    if pct is not None: s += min(pct, 80.0) * 0.6
+    if code: s += 15.0
+    if now is not None and now <= 25.0: s += 6.0
+    if has_image: s += 4.0
+    s -= min(max(0.0, (now_ts - pub_ts) / 3600.0) * 0.35, 15.0)
+    return round(s, 1)
 
-def is_near_duplicate(title_a: str, title_b: str) -> bool:
-    if extract_pack_numbers(title_a) != extract_pack_numbers(title_b):
-        return False
-    tokens_a = {tok for tok in normalize_title_for_dedup(title_a).split() if len(tok) > 2}
-    tokens_b = {tok for tok in normalize_title_for_dedup(title_b).split() if len(tok) > 2}
-    if not tokens_a or not tokens_b:
-        return False
-    return (len(tokens_a & tokens_b) / len(tokens_a | tokens_b)) >= 0.75
-
-
-def compute_deal_score(
-    priority: int,
-    discount_pct: float | None,
-    promo_code: str | None,
-    now_price: float | None,
-    has_image: bool,
-    published_ts: int,
-    now_ts: int,
-) -> float:
-    score = float(priority) * 4.0
-    if discount_pct is not None:
-        score += min(discount_pct, 80.0) * 0.6
-    if promo_code:
-        score += 15.0
-    if now_price is not None and now_price <= 25.0:
-        score += 6.0
-    if has_image:
-        score += 4.0
-    age_hours = max(0.0, (now_ts - published_ts) / 3600.0)
-    score -= min(age_hours * 0.35, 15.0)
-    return round(score, 1)
-
-
-def parse_published_timestamp(entry: Any, fallback_ts: int) -> tuple[int, str]:
-    parsed_struct = entry.get("published_parsed") or entry.get("updated_parsed")
-    if parsed_struct:
+def parse_published_timestamp(entry, fallback):
+    st = entry.get("published_parsed") or entry.get("updated_parsed")
+    if st:
         try:
-            dt = datetime(*parsed_struct[:6], tzinfo=timezone.utc)
+            dt = datetime(*st[:6], tzinfo=timezone.utc)
             return int(dt.timestamp()), dt.isoformat()
-        except Exception:
-            pass
-    dt = datetime.fromtimestamp(fallback_ts, tz=timezone.utc)
-    return fallback_ts, dt.isoformat()
+        except Exception: pass
+    return fallback, datetime.fromtimestamp(fallback, tz=timezone.utc).isoformat()
 
-
-# ---------------------------------------------------------------------------
-# Main Pipeline
-# ---------------------------------------------------------------------------
-
-def run_pipeline() -> dict[str, Any]:
+# ---------------- pipeline ----------------
+def run_pipeline():
     now_ts = int(time.time())
-    deadline_ts = time.monotonic() + MAX_PIPELINE_RUNTIME_SEC
+    deadline = time.monotonic() + MAX_PIPELINE_RUNTIME_SEC
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.9"})
-    cache_conn = init_cache(CACHE_DB_PATH)
+    conn = init_cache(CACHE_DB_PATH)
+    raw = []
 
-    raw_candidates: list[dict[str, Any]] = []
-
-    for feed_cfg in RSS_FEEDS:
-        if time.monotonic() >= deadline_ts:
-            print("[INFO] Reached runtime budget; finishing with collected deals.")
-            break
-
-        feed_name = feed_cfg["name"]
-        feed_url = feed_cfg["url"]
-        priority = int(feed_cfg.get("priority", 5))
-        fetcher = BudgetedPageFetcher(session, deadline_ts=deadline_ts, max_fetches=MAX_PAGE_FETCHES_PER_FEED)
-        redirect_budget = [MAX_REDIRECT_LOOKUPS_PER_FEED]
-        feed_matched = 0
-
+    for cfg in RSS_FEEDS:
+        if time.monotonic() >= deadline:
+            print("[INFO] runtime budget reached; finishing."); break
+        name, url, prio = cfg["name"], cfg["url"], int(cfg.get("priority", 5))
+        fetcher = BudgetedPageFetcher(session, deadline)
+        budget = [MAX_REDIRECT_LOOKUPS_PER_FEED]
+        matched = 0
         try:
-            resp = session.get(feed_url, timeout=REQUEST_TIMEOUT_SEC)
+            resp = session.get(url, timeout=REQUEST_TIMEOUT_SEC)
             resp.raise_for_status()
-            parsed_feed = feedparser.parse(resp.content)
-        except Exception as exc:
-            print(f"[WARN] Feed fetch failed for {feed_name}: {exc}")
-            continue
+            feed = feedparser.parse(resp.content)
+        except Exception as e:
+            print(f"[WARN] feed failed {name}: {e}"); continue
 
-        for entry in parsed_feed.entries or []:
-            if time.monotonic() >= deadline_ts:
-                break
+        for entry in feed.entries or []:
+            if time.monotonic() >= deadline: break
             try:
-                raw_title = re.sub(r"\s+", " ", html.unescape(entry.get("title") or "")).strip()
+                title = re.sub(r"\s+", " ", html.unescape(entry.get("title") or "")).strip()
                 source_url = clean_url_string(entry.get("link"))
-                if not raw_title or not source_url:
-                    continue
+                if not title or not source_url or skip_entry(title, ""): continue
 
-                if NON_DEAL_EDITORIAL_RE.search(raw_title):
-                    continue
-
-                html_parts: list[str] = []
-                if entry.get("summary"):
-                    html_parts.append(str(entry["summary"]))
+                parts = []
+                if entry.get("summary"): parts.append(str(entry["summary"]))
                 for c in entry.get("content") or []:
-                    if isinstance(c, dict) and c.get("value"):
-                        html_parts.append(str(c["value"]))
-                html_blob = "\n".join(html_parts)
+                    if isinstance(c, dict) and c.get("value"): parts.append(str(c["value"]))
+                blob = "\n".join(parts)
+                text = re.sub(r"\s+", " ", html.unescape(BeautifulSoup(blob, "html.parser").get_text(" ", strip=True))).strip()
+                if skip_entry(title, text): continue
 
-                soup = BeautifulSoup(html_blob, "html.parser")
-                clean_text = re.sub(r"\s+", " ", html.unescape(soup.get_text(" ", strip=True))).strip()
-                combined_text = f"{raw_title} {clean_text}"
-
-                amazon_url: str | None = None
-                asin: str | None = None
-
-                entry_links: list[str] = []
-                for a_tag in soup.find_all("a", href=True):
-                    entry_links.append(clean_url_string(a_tag.get("href")))
-                for l_obj in entry.get("links") or []:
-                    if isinstance(l_obj, dict) and l_obj.get("href"):
-                        entry_links.append(clean_url_string(l_obj.get("href")))
-
-                for href in entry_links:
-                    if not href:
-                        continue
-                    cand_url, cand_asin = resolve_redirect_and_asin(
-                        href, session, cache_conn, redirect_budget, deadline_ts
-                    )
-                    if cand_asin:
-                        amazon_url = cand_url
-                        asin = cand_asin
-                        break
-
+                amazon_url = asin = None
+                links = [clean_url_string(a.get("href")) for a in BeautifulSoup(blob, "html.parser").find_all("a", href=True)]
+                links += [clean_url_string(l.get("href")) for l in (entry.get("links") or []) if isinstance(l, dict) and l.get("href")]
+                for href in links:
+                    if not href: continue
+                    cu, ca = resolve_redirect_and_asin(href, session, conn, budget, deadline)
+                    if ca: amazon_url, asin = cu, ca; break
                 if not asin and FETCH_SOURCE_PAGES:
-                    page_html = fetcher.fetch_html(source_url)
-                    if page_html:
-                        for p_url in find_amazon_links_in_html(page_html, raw_title):
-                            cand_url, cand_asin = resolve_redirect_and_asin(
-                                p_url, session, cache_conn, redirect_budget, deadline_ts
-                            )
-                            if cand_asin:
-                                amazon_url = cand_url
-                                asin = cand_asin
-                                break
-
+                    ph = fetcher.fetch_html(source_url)
+                    if ph:
+                        for pu in find_amazon_links_in_html(ph, title):
+                            cu, ca = resolve_redirect_and_asin(pu, session, conn, budget, deadline)
+                            if ca: amazon_url, asin = cu, ca; break
                 if not asin:
-                    if NON_AMAZON_RE.search(combined_text) and "amazon" not in combined_text.lower():
-                        continue
-                    if NON_AMAZON_RE.search(raw_title) and "amazon" not in raw_title.lower():
-                        continue
+                    if NON_AMAZON_RE.search(text) and "amazon" not in text.lower(): continue
+                    if NON_AMAZON_RE.search(title) and "amazon" not in title.lower(): continue
 
-                was_price, now_price, discount_pct = extract_prices_and_discount(raw_title, clean_text)
-
-                if now_price is None or now_price > MAX_PRICE_USD:
-                    continue
-                if discount_pct is None or discount_pct < MIN_DISCOUNT_PCT:
-                    continue
-
-                promo_code = extract_promo_code(raw_title, clean_text)
-                category = classify_category(raw_title, clean_text)
-                if not category:
-                    continue
-
-                image_url = extract_image_url(entry, html_blob, asin)
+                was, now, pct = extract_prices_and_discount(title, text)
+                if now is None or now > MAX_PRICE_USD: continue
+                if pct is None or pct < MIN_DISCOUNT_PCT: continue
+                code = extract_promo_code(title, text)
+                cat = classify_category(title, text)
+                if not cat: continue
+                image = extract_image_url(entry, blob, asin)
                 pub_ts, pub_iso = parse_published_timestamp(entry, now_ts)
+                dk = f"asin:{asin}" if asin else "title:" + hashlib.md5(normalize_title_for_dedup(title).encode()).hexdigest()[:16]
+                score = compute_deal_score(prio, pct, code, now, bool(image), pub_ts, now_ts)
+                raw.append({"deal_key": dk, "asin": asin, "title": title, "category": cat,
+                    "source_feed": name, "source_url": source_url, "canonical_amazon_url": amazon_url,
+                    "image_url": image, "promo_code": code, "was_price": was, "now_price": now,
+                    "discount_pct": pct, "published_at": pub_iso, "_ts": pub_ts, "deal_score": score})
+                matched += 1
+            except Exception as e:
+                print(f"[WARN] bad entry in {name}: {e}"); continue
+        print(f"[INFO] {name}: {matched} deals ({fetcher.count} pages, {MAX_REDIRECT_LOOKUPS_PER_FEED - budget[0]} redirects)")
 
-                deal_key = f"asin:{asin}" if asin else "title:" + hashlib.md5(
-                    normalize_title_for_dedup(raw_title).encode("utf-8")
-                ).hexdigest()[:16]
+    raw.sort(key=lambda x: (x["deal_score"], x["_ts"]), reverse=True)
+    deduped, seen = [], set()
+    for it in raw:
+        if it["deal_key"] in seen: continue
+        if any(is_near_duplicate(it["title"], e["title"]) for e in deduped): continue
+        seen.add(it["deal_key"])
+        deduped.append({k: v for k, v in it.items() if not k.startswith("_")})
+        if len(deduped) >= MAX_DEALS_OUTPUT: break
 
-                score = compute_deal_score(
-                    priority=priority,
-                    discount_pct=discount_pct,
-                    promo_code=promo_code,
-                    now_price=now_price,
-                    has_image=bool(image_url),
-                    published_ts=pub_ts,
-                    now_ts=now_ts,
-                )
-
-                raw_candidates.append(
-                    {
-                        "deal_key": deal_key,
-                        "asin": asin,
-                        "title": raw_title,
-                        "category": category,
-                        "source_feed": feed_name,
-                        "source_url": source_url,
-                        "canonical_amazon_url": amazon_url,
-                        "image_url": image_url,
-                        "promo_code": promo_code,
-                        "was_price": was_price,
-                        "now_price": now_price,
-                        "discount_pct": discount_pct,
-                        "published_at": pub_iso,
-                        "_published_ts": pub_ts,
-                        "deal_score": score,
-                    }
-                )
-                feed_matched += 1
-            except Exception as item_exc:
-                print(f"[WARN] Skipping malformed entry in {feed_name}: {item_exc}")
-                continue
-
-        print(
-            f"[INFO] {feed_name}: {feed_matched} matching deals "
-            f"({fetcher.count} page fetches, {MAX_REDIRECT_LOOKUPS_PER_FEED - redirect_budget[0]} redirects)"
-        )
-
-    raw_candidates.sort(key=lambda x: (x["deal_score"], x["_published_ts"]), reverse=True)
-
-    deduped: list[dict[str, Any]] = []
-    seen_keys: set[str] = set()
-
-    for item in raw_candidates:
-        dk = item["deal_key"]
-        if dk in seen_keys:
-            continue
-        if any(is_near_duplicate(item["title"], existing["title"]) for existing in deduped):
-            continue
-        seen_keys.add(dk)
-        cleaned = {k: v for k, v in item.items() if not k.startswith("_")}
-        deduped.append(cleaned)
-        if len(deduped) >= MAX_DEALS_OUTPUT:
-            break
-
-    cache_conn.close()
-    session.close()
-
-    payload = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
-        "count": len(deduped),
-        "deals": deduped,
-    }
-
-    out_dir = os.path.dirname(JSON_OUTPUT_PATH)
-    if out_dir:
-        os.makedirs(out_dir, exist_ok=True)
-
-    with open(JSON_OUTPUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2, ensure_ascii=False)
-
-    print(f"[DONE] Wrote {len(deduped)} deals to {JSON_OUTPUT_PATH}")
+    conn.close(); session.close()
+    payload = {"generated_at": datetime.now(timezone.utc).isoformat(), "count": len(deduped), "deals": deduped}
+    atomic_write_json(JSON_OUTPUT_PATH, payload)
+    print(f"[DONE] wrote {len(deduped)} deals to {JSON_OUTPUT_PATH}")
     return payload
-
 
 if __name__ == "__main__":
     run_pipeline()
