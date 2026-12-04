@@ -3,253 +3,117 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily Amazon Deals & Promo Codes</title>
+  <title>Amazon Deals Workspace</title>
   <style>
-    :root {
-      --bg: #f7f8fa;
-      --card: #ffffff;
-      --text: #14181f;
-      --muted: #5c6573;
-      --accent: #0f766e;
-      --accent-soft: #e6f4f1;
-      --border: #e3e7ed;
-    }
+    :root { --bg: #f7f8fa; --card: #ffffff; --text: #14181f; --muted: #5c6573; --accent: #0f766e; --accent-soft: #e6f4f1; --border: #e3e7ed; }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      padding: 24px 16px 48px;
-    }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 24px 16px 48px; }
     .container { max-width: 1140px; margin: 0 auto; }
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 16px; }
     h1 { margin: 0; font-size: 1.6rem; }
     .meta { color: var(--muted); font-size: 0.9rem; }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-    .filter-btn {
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
-      padding: 8px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      font-size: 0.9rem;
-    }
-    .filter-btn.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 16px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .thumb {
-      width: 100%;
-      height: 160px;
-      object-fit: contain;
-      background: #fafafa;
-      border-radius: 8px;
-      padding: 8px;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 3px 8px;
-      border-radius: 999px;
-    }
-    .title {
-      font-size: 0.98rem;
-      font-weight: 600;
-      line-height: 1.35;
-      margin: 6px 0 0;
-    }
+    .tabs { display: flex; gap: 8px; margin-bottom: 20px; border-bottom: 2px solid var(--border); padding-bottom: 8px; }
+    .tab-btn { border: none; background: transparent; color: var(--muted); padding: 8px 16px; border-radius: 8px 8px 0 0; cursor: pointer; font-size: 1rem; font-weight: 600; }
+    .tab-btn.active { background: var(--accent-soft); color: var(--accent); border-bottom: 2px solid var(--accent); margin-bottom: -10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+    .thumb { width: 100%; height: 160px; object-fit: contain; background: #fafafa; border-radius: 8px; padding: 8px; }
+    .badge { display: inline-block; font-size: 0.75rem; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 3px 8px; border-radius: 999px; margin-right: 4px; }
+    .badge.published { background: #d1fae5; color: #065f46; }
+    .title { font-size: 0.98rem; font-weight: 600; line-height: 1.35; margin: 6px 0 0; }
     .prices { display: flex; align-items: baseline; gap: 8px; margin-top: 6px; }
     .now { font-size: 1.15rem; font-weight: 700; }
     .was { font-size: 0.9rem; color: var(--muted); text-decoration: line-through; }
     .pct { font-size: 0.85rem; font-weight: 700; color: #b45309; }
-    .code-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      background: #f1f5f9;
-      border: 1px dashed #94a3b8;
-      border-radius: 8px;
-      padding: 7px 10px;
-      font-size: 0.85rem;
-    }
+    .code-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #f1f5f9; border: 1px dashed #94a3b8; border-radius: 8px; padding: 7px 10px; font-size: 0.85rem; }
     .code-val { font-family: ui-monospace, monospace; font-weight: 700; }
-    .copy-btn {
-      border: none;
-      background: var(--text);
-      color: #fff;
-      border-radius: 6px;
-      padding: 5px 9px;
-      font-size: 0.78rem;
-      cursor: pointer;
-    }
-    .cta {
-      display: block;
-      text-align: center;
-      text-decoration: none;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 600;
-      padding: 9px 12px;
-      border-radius: 8px;
-      font-size: 0.92rem;
-    }
+    .copy-btn { border: none; background: var(--text); color: #fff; border-radius: 6px; padding: 5px 9px; font-size: 0.78rem; cursor: pointer; }
+    .cta { display: block; text-align: center; text-decoration: none; background: var(--accent); color: #fff; font-weight: 600; padding: 9px 12px; border-radius: 8px; font-size: 0.92rem; }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>Top Amazon Deals & Codes</h1>
-      <div class="meta" id="updated-meta">Loading deals...</div>
+      <h1>Deals Workspace</h1>
+      <div class="meta" id="updated-meta">Loading...</div>
     </header>
-    <div class="filters" id="filters"></div>
+    <div class="tabs" id="tabs">
+      <button class="tab-btn active" data-tab="rss">RSS Staging</button>
+      <button class="tab-btn" data-tab="published">Published</button>
+      <button class="tab-btn" data-tab="dealseek">DealSeek API</button>
+    </div>
     <div class="grid" id="grid"></div>
   </div>
 
   <script>
-    const CATEGORIES = ["All", "Home & Kitchen", "Everyday Essentials", "Beauty", "Tech Accessories"];
-    let allDeals = [];
-    let activeCategory = "All";
+    let activeTab = "rss";
+    let rssDeals = [], publishedDeals = [], dealseekDeals = [];
+    let publishedKeys = new Set();
 
-    function escapeHtml(str) {
-      return String(str ?? "").replace(/[&<>"']/g, (m) => ({
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-      }[m]));
-    }
+    function normalizeTitle(t) { return (t || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim(); }
 
-    function renderFilters() {
-      const wrap = document.getElementById("filters");
-      wrap.innerHTML = CATEGORIES.map((cat) => `
-        <button class="filter-btn ${cat === activeCategory ? "active" : ""}" data-cat="${escapeHtml(cat)}">
-          ${escapeHtml(cat)}
-        </button>
-      `).join("");
+    async function loadData() {
+      try {
+        const [rRes, pRes, dRes] = await Promise.all([
+          fetch("data/deals.json", { cache: "no-store" }),
+          fetch("data/published_deals.json", { cache: "no-store" }),
+          fetch("data/dealseek_deals.json", { cache: "no")
+        ]);
+        rssDeals = (await rRes.json()).deals || [];
+        publishedDeals = (await pRes.json()) || [];
+        dealseekDeals = (await dRes.json()).deals || [];
 
-      wrap.querySelectorAll("button").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          activeCategory = btn.dataset.cat;
-          renderFilters();
-          renderGrid();
+        // Build lookup set for published items
+        publishedDeals.forEach(d => {
+          if (d.asin) publishedKeys.add("asin:" + d.asin);
+          publishedKeys.add("title:" + normalizeTitle(d.title));
         });
-      });
+
+        const ts = new Date().toLocaleString();
+        document.getElementById("updated-meta").textContent = `Loaded ${rssDeals.length} RSS, ${publishedDeals.length} Published, ${dealseekDeals.length} DealSeek · ${ts}`;
+        renderGrid();
+      } catch (err) {
+        document.getElementById("updated-meta").textContent = "Error loading JSON files. Check paths.";
+        console.error(err);
+      }
     }
 
     function renderGrid() {
       const grid = document.getElementById("grid");
-      const filtered = activeCategory === "All"
-        ? allDeals
-        : allDeals.filter((d) => d.category === activeCategory);
-
-      if (!filtered.length) {
-        grid.innerHTML = `<p class="meta">No deals in this category right now.</p>`;
-        return;
+      let dealsToRender = [];
+      
+      if (activeTab === "rss") {
+        dealsToRender = rssDeals.map(d => {
+          let isPublished = false;
+          if (d.asin && publishedKeys.has("asin:" + d.asin)) isPublished = true;
+          else if (publishedKeys.has("title:" + normalizeTitle(d.title))) isPublished = true;
+          return { ...d, _isPublished: isPublished };
+        });
+      } else if (activeTab === "published") {
+        dealsToRender = publishedDeals;
+      } else {
+        dealsToRender = dealseekDeals;
       }
 
-      grid.innerHTML = filtered.map((d, idx) => {
-        const targetUrl = d.canonical_amazon_url || d.source_url || "#";
-        const nowPrice = typeof d.now_price === "number" ? `$${d.now_price.toFixed(2)}` : "";
-        const wasPrice = typeof d.was_price === "number" && d.was_price > (d.now_price ?? 0)
-          ? `$${d.was_price.toFixed(2)}`
-          : "";
-        const pct = typeof d.discount_pct === "number" ? `${Math.round(d.discount_pct)}% OFF` : "";
-        const imgHtml = d.image_url
-          ? `<img class="thumb" src="${escapeHtml(d.image_url)}" alt="${escapeHtml(d.title)}" loading="lazy" />`
-          : "";
-        const codeHtml = d.promo_code
-          ? `
-            <div class="code-row">
-              <span>Code: <span class="code-val">${escapeHtml(d.promo_code)}</span></span>
-              <button class="copy-btn" data-code="${escapeHtml(d.promo_code)}" data-idx="${idx}">Copy</button>
-            </div>
-          `
-          : "";
-
-        return `
-          <article class="card">
-            <div>
-              ${imgHtml}
-              <span class="badge">${escapeHtml(d.category)}</span>
-              <h2 class="title">${escapeHtml(d.title)}</h2>
-              <div class="prices">
-                ${nowPrice ? `<span class="now">${nowPrice}</span>` : ""}
-                ${wasPrice ? `<span class="was">${wasPrice}</span>` : ""}
-                ${pct ? `<span class="pct">${pct}</span>` : ""}
-              </div>
-            </div>
-            <div>
-              ${codeHtml}
-              <a class="cta" href="${escapeHtml(targetUrl)}" target="_blank" rel="nofollow sponsored noopener">
-                View Deal
-              </a>
-            </div>
-          </article>
-        `;
-      }).join("");
-
-      grid.querySelectorAll(".copy-btn").forEach((btn) => {
-        btn.addEventListener("click", async () => {
-          const code = btn.dataset.code;
-          try {
-            await navigator.clipboard.writeText(code);
-            const prev = btn.textContent;
-            btn.textContent = "Copied";
-            setTimeout(() => { btn.textContent = prev; }, 1500);
-          } catch {
-            btn.textContent = "Select code";
-          }
+      if (!dealsToRender.length) {
+        grid.innerHTML = `<p class="meta">No deals in this view.</p>`;
+        return;
+ this.textContent = prev; }, 1500);
+          } catch { this.textContent = "Select"; }
         });
       });
     }
 
-    async function init() {
-      renderFilters();
-      try {
-        const res = await fetch("deals/data/deals.json", { cache: "no-store" });
-        const data = await res.json();
-        allDeals = Array.isArray(data.deals) ? data.deals : [];
-        const ts = data.generated_at ? new Date(data.generated_at).toLocaleString() : "recently";
-        document.getElementById("updated-meta").textContent =
-          `${allDeals.length} active deals · Updated ${ts}`;
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeTab = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
         renderGrid();
-      } catch (err) {
-        document.getElementById("updated-meta").textContent = "Could not load deals.json";
-      }
-    }
+      });
+    });
 
-    init();
+    loadData();
   </script>
 </body>
 </html>
