@@ -1,0 +1,25 @@
+name: Sync deals
+on:
+  schedule: [{ cron: "*/30 * * * *" }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: sync-deals, cancel-in-progress: false }
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests ftfy
+      - run: python scripts/dealseek_sync.py
+        env:
+          BOT_CONTACT: ${{ secrets.BOT_CONTACT }}
+          AMAZON_TAG: ${{ vars.AMAZON_TAG }}
+      - name: Commit catalog
+        run: |
+          git config user.name "deals-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "sync deals [skip ci]"
+          git push
