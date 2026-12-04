@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""DealSeek -> filtered, scored, cumulative catalog with auto-expiry. Atomic writes."""
+"""DealSeek -> filtered, scored, cumulative catalog with auto-expiry.
+
+Policy (agreed):
+  * Hard velocity floor: >=2000 bought/month for ANY deal type,
+    or >=1000 if the deal is visible on the product page
+    (price drop / coupon / extra discount / Subscribe & Save), regardless of %.
+  * Amazon's Choice and review counts are ranking boosts, NOT gate bypasses.
+  * Codes additionally need a fresh last_verified_promo (<=24h) and >=20% off.
+  * Drop: sponsored, affiliate_promo, lightning, supplements/health claims,
+    zero-review items, grey-market high-ticket items.
+  * Fetch uses the site's own sort (lgbm_b) and paginates deep (dedup makes it safe).
+"""
 import json, os, time, math, logging
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -14,22 +25,28 @@ except Exception:
 HOSTS = ["https://newestdealflow.dealseek.com", "https://api.dealseek.com"]  # base origins only
 FEED = {
     "store": "amazon", "condition": "new", "marketOrder": "1",
-    "percentOff": "0", "minRating": "0", "minRatingsCount": "0",   # gates run client-side (see accept)
+    "percentOff": "0", "minRating": "0", "minRatingsCount": "0",   # gates run client-side
     "hasCoupon": "true", "hasPromoCode": "true", "hasPriceDrop": "true",
     "hasLightningDeal": "true", "hasSubscribeAndSave": "true",
     "hasBrandDeal": "false", "hasCommissionDeal": "false",
     "hasCreatorConnectionDeal": "false", "hasWalmartCash": "false",
     "excludeSeen": "false", "feedSource": "explore",
     "useStackingDiscount": "true", "showCommissionAndCC": "true",
+    "sortBy": "lgbm_b",          # the site's own ordering: surfaces momentum + big brands
 }
-LIMIT, MAX_PAGES, PAGE_SLEEP = 50, 5, 1.5
-CODE_AGE_H, PRICE_TTL_H, KEEP_DAYS, CAP = 24, 72, 7, 1000
+LIMIT, MAX_PAGES, PAGE_SLEEP = 50, 20, 1.5
+BARREN_STOP = 2                  # stop after 2 pages in a row with no new accepted deals
+RUN_BUDGET_SEC = 240             # global runtime guard for the sweep
+VEL_ANY, VEL_VISIBLE = 2000, 1000
+MIN_REVIEWS, CODE_MIN_PCT, CODE_AGE_H = 25, 20, 24
+PRICE_TTL_H, KEEP_DAYS, CAP = 72, 7, 1000
 MAX_CONFIRM_CALLS = 10
 AMAZON_TAG = os.environ.get("AMAZON_TAG", "")
 CONTACT = os.environ.get("BOT_CONTACT", "you@example.com")
 UA = f"DealsBot/1.0 (+{CONTACT})"
 OUT, HIST = Path("data/dealseek_deals.json"), Path("data/price_history.json")
 AMZ = "ATVPDKIKX0DER"
+VISIBLE_TYPES = {"price_drop", "coupon", "extra_discount", "subscribe_save"}
 
 BLOCK_SUBCATS = {"vitamins, minerals & supplements"}
 BLOCK_KW = ["berberine","gummies","capsule","tablet supplement","melatonin","ashwagandha","weight loss",
@@ -40,7 +57,7 @@ BULKY_KW = ["walking pad","treadmill","sauna","gaming chair","recliner","mattres
 DOWN_KW = ["red light therapy","led mask","led light therapy","pain relief","arthritis"]
 HERO = {"apple","jbl","ninja","nike","adidas","skechers","under armour","crock-pot","carote","mueller",
     "maybelline","neutrogena","dr.melaxin","stardrops","arm & hammer","baseus","lisen","coslus",
-    "coodoo","kinglucky","soyee"}
+    "coodoo","kinglucky","soyee","bounty","duracell","milk-bone","saucony","lefant"}
 CORE = {"home & kitchen","health & household","beauty & personal care","tools & home improvement",
     "patio, lawn & garden","toys & games"}
 SLUG = {"home & kitchen":"home-kitchen","health & household":"household-essentials",
@@ -96,25 +113,6 @@ def get_json(sess, base, path, params):
         except Exception as e:
             log.warning("fetch %s%s failed: %s", host, path, e)
     return None, None
-
-def fetch_feed(sess):
-    items, seen, pinned = [], set(), None
-    for page in range(1, MAX_PAGES + 1):
-        p = dict(FEED, page=str(page), limit=str(LIMIT))
-        data, host = get_json(sess, pinned, "/deals", p)
-        if data is None: break
-        if pinned is None: pinned = host
-        rows = data if isinstance(data, list) else data.get("deals", [])
-        new = 0
-        for d in rows:
-            k = (d.get("asin"), d.get("merchant_id"))
-            if d.get("asin") and k not in seen:
-                seen.add(k); items.append(d); new += 1
-        log.info("page %d via %s: %d rows (%d new)", page, host, len(rows), new)
-        more = isinstance(data, dict) and data.get("has_more")
-        if len(rows) < LIMIT or new == 0 or (isinstance(data, dict) and not more): break
-        time.sleep(PAGE_SLEEP)
-    return items
 
 def sponsored_asins(sess):
     data, _ = get_json(sess, None, "/collections/carousel/top_50",
@@ -196,7 +194,7 @@ def blurb(r):
 # ---------------- policy ----------------
 def rating_ok(r):
     return r["rating"] >= 4.0 or (r["rating"] >= 3.9 and r["ratings_count"] >= 500) \
-        or (r["rating"] == 0 and r["ratings_count"] >= 1000)
+        or (r["rating"] == 0 and r["ratings_count"] >= 1000)   # 0-star glitch guard
 
 def hard_block(r, sponsored):
     t = (r["title"] + " " + r["subcategory"]).lower()
@@ -209,13 +207,9 @@ def hard_block(r, sponsored):
     if (r["final_price"] or 0) >= 100 and not r["is_fba"] and not r["sold_by_amazon"]: return "grey-market"
     return None
 
-def fast_track(r):
-    if not rating_ok(r): return False
-    if r["is_choice"] and r["ratings_count"] >= 25: return True
-    if r["bought"] >= 2000 and r["ratings_count"] >= 25: return True
-    if r["bought"] >= 5000 and r["ratings_count"] >= 10: return True
-    if r["sns_discount"] and r["category_slug"] in ("household-essentials", "beauty"): return True
-    return False
+def velocity_ok(r):
+    b = r["bought"]
+    return b >= VEL_ANY or (b >= VEL_VISIBLE and r["deal_type"] in VISIBLE_TYPES)
 
 def code_fresh(r):
     lv = pts(r["last_verified_promo"])
@@ -223,33 +217,71 @@ def code_fresh(r):
 
 def accept(r, sponsored):
     if b := hard_block(r, sponsored): return None, b
+    if not velocity_ok(r): return None, "low-velocity"          # hard floor, no bypass
+    if r["ratings_count"] < MIN_REVIEWS or not rating_ok(r): return None, "low-proof"
     if r["deal_type"] == "promo_code":
-        if not code_fresh(r): return None, "code-unverified/stale"
-        if r["ratings_count"] < 25 or r["rating"] < 4.0: return None, "code-low-proof"
-        if r["savings_pct"] >= 30 or fast_track(r): return 2, "code"
-        return None, "code-weak"
-    proof = (r["ratings_count"] >= 100 and rating_ok(r)) or \
-            (r["sold_by_amazon"] and r["ratings_count"] >= 25 and rating_ok(r))
-    deal = r["savings_pct"] >= 20 or (r["low3m"] and r["savings_pct"] >= 15)
-    if fast_track(r) or (proof and deal): return 1, "primary"
-    return None, "below-gates"
+        if not code_fresh(r): return None, "code-stale"
+        if r["savings_pct"] < CODE_MIN_PCT: return None, "code-weak"
+        return 2, "code"
+    return 1, "primary"   # visible-on-page deal with >=1000 bought: accept regardless of %
 
 def score(r, tier):
     t = r["title"].lower()
-    s = 2 * math.log10(r["bought"] + 1) + 1.5 * math.log10(r["ratings_count"] + 1)
-    s += r["savings_pct"] / 25
-    s += 2 * r["is_choice"] + 1.5 * r["low3m"]
+    s = 3.0 * math.log10(r["bought"] + 1)          # momentum dominates
+    if r["deal_type"] in VISIBLE_TYPES: s += 3     # S&S / drops / coupons first
+    s += 1.0 * r["is_choice"]                      # Choice = boost, not bypass
+    s += 1.5 * r["low3m"]
     s += 2 if (r["brand"].lower() in HERO or r["sold_by_amazon"]) else 0
     s += 1 if (r["coupon_value"] or r["sns_discount"]) else 0
     s += 1.5 if 8 <= (r["final_price"] or 0) <= 35 else 0
     s += 1 if r["category"].lower() in CORE else 0
-    s += 0.5 if tier == 1 else 0
+    s += 0.5 if tier == 1 else -0.5                # codes rank last
     if any(k in t for k in BULKY_KW): s -= 2
     if (r["final_price"] or 0) > 80 and r["brand"].lower() not in HERO: s -= 1.5
     if r["num_variations"] > 50: s -= 1
     if any(k in t for k in DOWN_KW): s -= 1
     if r["requires_paid_shipping"]: s -= 0.5
     return round(s, 2)
+
+# ---------------- sweep (deep pagination) ----------------
+def sweep(sess, sponsored, deadline):
+    accepted, reasons = [], {}
+    seen_raw, seen_acc, raw_keys = set(), set(), set()
+    raw_count, barren, pinned = 0, 0, None
+    for page in range(1, MAX_PAGES + 1):
+        if time.monotonic() > deadline:
+            log.info("runtime budget reached at page %d", page); break
+        p = dict(FEED, page=str(page), limit=str(LIMIT))
+        data, host = get_json(sess, pinned, "/deals", p)
+        if data is None: break
+        if pinned is None: pinned = host
+        rows = data if isinstance(data, list) else data.get("deals", [])
+        raw_count += len(rows)
+        new_acc = 0
+        for d in rows:
+            if not d.get("asin"): continue
+            rk = (d.get("asin"), d.get("merchant_id"))
+            if rk in seen_raw: continue
+            seen_raw.add(rk)
+            r = normalize(d)
+            raw_keys.add(key(r))
+            tier, why = accept(r, sponsored)
+            if tier:
+                ak = key(r)
+                if ak not in seen_acc:
+                    seen_acc.add(ak)
+                    accepted.append((r, tier, score(r, tier)))
+                    new_acc += 1
+            else:
+                reasons[why] = reasons.get(why, 0) + 1
+        log.info("page %d via %s: %d rows, %d new accepted", page, host, len(rows), new_acc)
+        more = isinstance(data, dict) and data.get("has_more")
+        if len(rows) < LIMIT or (isinstance(data, dict) and not more): break
+        barren = barren + 1 if new_acc == 0 else 0
+        if barren >= BARREN_STOP:
+            log.info("stopping: %d barren pages in a row", barren); break
+        time.sleep(PAGE_SLEEP)
+    return accepted, reasons, raw_keys, raw_count
 
 # ---------------- catalog / lifecycle ----------------
 def key(r): return f'{r.get("asin")}|{r.get("merchant_id")}'
@@ -261,10 +293,10 @@ def load(p):
     except Exception:
         return {}
 
-def merge(catalog, hist, accepted, sponsored, sess):
-    t = iso(now()); fetched = set(); attempts = 0
+def merge(catalog, hist, accepted, raw_keys, sponsored, sess):
+    t = iso(now()); acc_keys = set(); attempts = 0
     for r, tier, sc in accepted:
-        k = key(r); fetched.add(k)
+        k = key(r); acc_keys.add(k)
         r.update(blurb=blurb(r), score=sc, tier=tier)
         old = catalog.get(k)
         if old:
@@ -274,27 +306,35 @@ def merge(catalog, hist, accepted, sponsored, sess):
             r["baseline_coupon"] = base_coupon
             rose = r["final_price"] and base_price and r["final_price"] > base_price * 1.02
             lost_coupon = base_coupon and not r["coupon_value"]
-            r.update(first_seen=old.get("first_seen", t), missed_cycles=0, last_confirmed=t, expired_since=None)
+            r.update(first_seen=old.get("first_seen", t), missed_cycles=0, gate_miss=0,
+                     last_confirmed=t, expired_since=None)
             r["status"], r["cta_enabled"] = ("price_changed", False) if (rose or lost_coupon) else ("live", True)
         else:
             r.update(deal_price=r["final_price"], baseline_coupon=bool(r["coupon_value"]),
-                     first_seen=t, last_confirmed=t, missed_cycles=0,
+                     first_seen=t, last_confirmed=t, missed_cycles=0, gate_miss=0,
                      status="live", cta_enabled=True, expired_since=None)
         catalog[k] = r
         h = hist.setdefault(k, []); h.append({"t": t, "p": r["final_price"]}); hist[k] = h[-30:]
 
     for k, rec in catalog.items():
-        if k in fetched or rec.get("status") != "live": continue
-        rec["missed_cycles"] = rec.get("missed_cycles", 0) + 1
-        if rec["missed_cycles"] >= 2:
-            alive = False
-            if attempts < MAX_CONFIRM_CALLS:
-                attempts += 1
-                alive = confirm_alive(sess, rec.get("asin"))
-            if alive:
-                rec["missed_cycles"] = 0; rec["last_confirmed"] = t
-            else:
+        if k in acc_keys or rec.get("status") != "live": continue
+        if k in raw_keys:
+            # still in feed but no longer passes gates (e.g. code went stale, momentum dropped)
+            rec["gate_miss"] = rec.get("gate_miss", 0) + 1
+            if rec["gate_miss"] >= 2:
                 rec.update(status="expired", cta_enabled=False, expired_since=t)
+        else:
+            # absent from the whole sweep -> confirm once, then expire
+            rec["missed_cycles"] = rec.get("missed_cycles", 0) + 1
+            if rec["missed_cycles"] >= 2:
+                alive = False
+                if attempts < MAX_CONFIRM_CALLS:
+                    attempts += 1
+                    alive = confirm_alive(sess, rec.get("asin"))
+                if alive:
+                    rec["missed_cycles"] = 0; rec["last_confirmed"] = t
+                else:
+                    rec.update(status="expired", cta_enabled=False, expired_since=t)
 
     for k, rec in catalog.items():
         if rec.get("status") != "live": continue
@@ -320,34 +360,29 @@ def merge(catalog, hist, accepted, sponsored, sess):
     return keep, hist
 
 def main():
+    start = time.monotonic()
     sess = requests.Session()
-    raw = fetch_feed(sess)
+    sponsored = sponsored_asins(sess)
+    accepted, reasons, raw_keys, raw_count = sweep(sess, sponsored, start + RUN_BUDGET_SEC)
+
     catalog_raw, hist = load(OUT), load(HIST)
     deals_list = catalog_raw.get("deals", []) if isinstance(catalog_raw, dict) else catalog_raw
     catalog = {key(r): r for r in deals_list if r.get("asin")}
     hist = hist if isinstance(hist, dict) else {}
 
-    if not raw:
-        log.warning("empty fetch (API down or blocked) — keeping catalog unchanged, skipping expiry this cycle")
+    if raw_count == 0:
+        log.warning("empty fetch (API down or blocked) - keeping catalog unchanged, skipping expiry")
         deals = sorted(catalog.values(), key=lambda x: (x.get("status") != "live", -(x.get("score") or 0)))
         atomic_write_json(OUT, {"updated_at": iso(now()), "count": len(deals), "deals": deals})
         return
 
-    sponsored = sponsored_asins(sess)
-    accepted, reasons = [], {}
-    for d in raw:
-        if not d.get("asin"): continue
-        r = normalize(d)
-        tier, why = accept(r, sponsored)
-        if tier: accepted.append((r, tier, score(r, tier)))
-        else: reasons[why] = reasons.get(why, 0) + 1
-
-    catalog, hist = merge(catalog, hist, accepted, sponsored, sess)
+    catalog, hist = merge(catalog, hist, accepted, raw_keys, sponsored, sess)
     deals = sorted(catalog.values(), key=lambda x: (x.get("status") != "live", -(x.get("score") or 0)))
     atomic_write_json(OUT, {"updated_at": iso(now()), "count": len(deals), "deals": deals})
     atomic_write_json(HIST, hist)
     live = sum(1 for d in deals if d.get("status") == "live")
-    log.info("fetched=%d accepted=%d live=%d total=%d dropped=%s", len(raw), len(accepted), live, len(deals), reasons)
+    log.info("raw=%d accepted=%d live=%d total=%d dropped=%s",
+             raw_count, len(accepted), live, len(deals), reasons)
 
 if __name__ == "__main__":
     main()
