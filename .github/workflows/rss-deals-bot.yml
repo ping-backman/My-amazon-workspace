@@ -39,14 +39,14 @@ jobs:
         run: python -u amazon_deals_pipeline.py
         env:
           PYTHONUNBUFFERED: "1"
-          DEALS_JSON_PATH: deals/data/deals.json
-          DEALS_CACHE_DB: deals/data/deals_cache.db
+          DEALS_JSON_PATH: data/deals.json
+          DEALS_CACHE_DB: data/deals_cache.db
 
       - name: Commit refreshed deals
         run: |
           git config user.name "deals-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add deals/data/deals.json deals/data/deals_cache.db
+          git add data/deals.json data/deals_cache.db
           if git diff --cached --quiet; then
             echo "No deal changes to commit."
           else
