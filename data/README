@@ -1,0 +1,13 @@
+# data/
+
+- deals.json — RSS bot output. The staging list you pick deals from.
+- dealseek_deals.json — DealSeek bot output. Cumulative catalog; each deal
+  has a status: live, price_changed, or expired.
+- published_deals.json — deals you already posted. The page shows a green
+  "Published" badge when a deal matches this list.
+- price_history.json — price snapshots the bots use to detect price
+  changes and expiry.
+- deals_cache.db — remembers link → ASIN lookups so the RSS bot doesn't
+  redo them every run.
+
+.tmp and .bak files are temporary working files and are ignored by git.
