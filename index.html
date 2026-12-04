@@ -5,30 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Amazon Deals Workspace</title>
   <style>
-    :root { --bg: #f7f8fa; --card: #ffffff; --text: #14181f; --muted: #5c6573; --accent: #0f766e; --accent-soft: #e6f4f1; --border: #e3e7ed; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 24px 16px 48px; }
-    .container { max-width: 1140px; margin: 0 auto; }
-    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 16px; }
-    h1 { margin: 0; font-size: 1.6rem; }
-    .meta { color: var(--muted); font-size: 0.9rem; }
-    .tabs { display: flex; gap: 8px; margin-bottom: 20px; border-bottom: 2px solid var(--border); padding-bottom: 8px; }
-    .tab-btn { border: none; background: transparent; color: var(--muted); padding: 8px 16px; border-radius: 8px 8px 0 0; cursor: pointer; font-size: 1rem; font-weight: 600; }
-    .tab-btn.active { background: var(--accent-soft); color: var(--accent); border-bottom: 2px solid var(--accent); margin-bottom: -10px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
-    .thumb { width: 100%; height: 160px; object-fit: contain; background: #fafafa; border-radius: 8px; padding: 8px; }
-    .badge { display: inline-block; font-size: 0.75rem; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 3px 8px; border-radius: 999px; margin-right: 4px; }
-    .badge.published { background: #d1fae5; color: #065f46; }
-    .title { font-size: 0.98rem; font-weight: 600; line-height: 1.35; margin: 6px 0 0; }
-    .prices { display: flex; align-items: baseline; gap: 8px; margin-top: 6px; }
-    .now { font-size: 1.15rem; font-weight: 700; }
-    .was { font-size: 0.9rem; color: var(--muted); text-decoration: line-through; }
-    .pct { font-size: 0.85rem; font-weight: 700; color: #b45309; }
-    .code-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #f1f5f9; border: 1px dashed #94a3b8; border-radius: 8px; padding: 7px 10px; font-size: 0.85rem; }
-    .code-val { font-family: ui-monospace, monospace; font-weight: 700; }
-    .copy-btn { border: none; background: var(--text); color: #fff; border-radius: 6px; padding: 5px 9px; font-size: 0.78rem; cursor: pointer; }
-    .cta { display: block; text-align: center; text-decoration: none; background: var(--accent); color: #fff; font-weight: 600; padding: 9px 12px; border-radius: 8px; font-size: 0.92rem; }
+    :root { --bg:#f7f8fa; --card:#fff; --text:#14181f; --muted:#5c6573; --accent:#0f766e; --accent-soft:#e6f4f1; --border:#e3e7ed; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); padding:24px 16px 48px; }
+    .container { max-width:1140px; margin:0 auto; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:16px; }
+    h1 { margin:0; font-size:1.6rem; }
+    .meta { color:var(--muted); font-size:.9rem; }
+    .tabs { display:flex; gap:8px; margin-bottom:20px; border-bottom:2px solid var(--border); padding-bottom:8px; flex-wrap:wrap; }
+    .tab-btn { border:none; background:transparent; color:var(--muted); padding:8px 16px; border-radius:8px 8px 0 0; cursor:pointer; font-size:1rem; font-weight:600; }
+    .tab-btn.active { background:var(--accent-soft); color:var(--accent); border-bottom:2px solid var(--accent); margin-bottom:-10px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:10px; }
+    .card.dead { opacity:.72; }
+    .thumb { width:100%; height:160px; object-fit:contain; background:#fafafa; border-radius:8px; padding:8px; }
+    .badges { display:flex; flex-wrap:wrap; gap:4px; }
+    .badge { display:inline-block; font-size:.72rem; font-weight:600; color:var(--accent); background:var(--accent-soft); padding:3px 8px; border-radius:999px; }
+    .badge.published { background:#d1fae5; color:#065f46; }
+    .badge.type { background:#eef2ff; color:#3730a3; }
+    .badge.live { background:#d1fae5; color:#065f46; }
+    .badge.expired { background:#fee2e2; color:#991b1b; }
+    .badge.changed { background:#fef3c7; color:#92400e; }
+    .title { font-size:.98rem; font-weight:600; line-height:1.35; margin:0; }
+    .prices { display:flex; align-items:baseline; gap:8px; }
+    .now { font-size:1.15rem; font-weight:700; }
+    .was { font-size:.9rem; color:var(--muted); text-decoration:line-through; }
+    .pct { font-size:.85rem; font-weight:700; color:#b45309; }
+    .code-row { display:flex; align-items:center; justify-content:space-between; gap:8px; background:#f1f5f9; border:1px dashed #94a3b8; border-radius:8px; padding:7px 10px; font-size:.85rem; }
+    .code-val { font-family:ui-monospace,monospace; font-weight:700; }
+    .copy-btn { border:none; background:var(--text); color:#fff; border-radius:6px; padding:5px 9px; font-size:.78rem; cursor:pointer; }
+    .cta { display:block; text-align:center; text-decoration:none; background:var(--accent); color:#fff; font-weight:600; padding:9px 12px; border-radius:8px; font-size:.92rem; }
+    .cta.disabled { background:#cbd5e1; color:#475569; cursor:not-allowed; }
+    .src { font-size:.75rem; color:var(--muted); text-decoration:none; }
+    .src:hover { text-decoration:underline; }
   </style>
 </head>
 <body>
@@ -38,9 +47,9 @@
       <div class="meta" id="updated-meta">Loading...</div>
     </header>
     <div class="tabs" id="tabs">
-      <button class="tab-btn active" data-tab="rss">RSS Staging</button>
-      <button class="tab-btn" data-tab="published">Published</button>
-      <button class="tab-btn" data-tab="dealseek">DealSeek API</button>
+      <button class="tab-btn active" data-tab="rss">RSS Staging (<span id="cnt-rss">0</span>)</button>
+      <button class="tab-btn" data-tab="published">Published (<span id="cnt-pub">0</span>)</button>
+      <button class="tab-btn" data-tab="dealseek">DealSeek API (<span id="cnt-ds">0</span>)</button>
     </div>
     <div class="grid" id="grid"></div>
   </div>
@@ -48,61 +57,164 @@
   <script>
     let activeTab = "rss";
     let rssDeals = [], publishedDeals = [], dealseekDeals = [];
-    let publishedKeys = new Set();
+    const pubKeys = { asin: new Set(), title: new Set(), url: new Set() };
 
-    function normalizeTitle(t) { return (t || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim(); }
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+    function normTitle(t) {
+      return String(t || "").toLowerCase()
+        .replace(/\$\s*\d+(?:\.\d+)?/g, " ")      // drop prices so re-priced items still match
+        .replace(/[^a-z0-9\s]/g, " ")
+        .replace(/\s+/g, " ").trim();
+    }
+    function normUrl(u) {
+      if (!u) return "";
+      try { const x = new URL(u); return (x.origin + x.pathname).replace(/\/+$/, "").toLowerCase(); }
+      catch { return String(u).split("?")[0].split("#")[0].replace(/\/+$/, "").toLowerCase(); }
+    }
+    function asinFrom(u) {
+      const m = String(u || "").match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})(?![A-Z0-9])/i);
+      return m ? m[1].toUpperCase() : "";
+    }
+
+    async function loadJson(paths, fallback) {
+      for (const p of paths) {
+        try {
+          const res = await fetch(p, { cache: "no-store" });
+          if (!res.ok) continue;
+          const text = await res.text();
+          if (!text.trim()) return fallback;
+          return JSON.parse(text);
+        } catch (e) { /* try next path */ }
+      }
+      return fallback;
+    }
+    const asDeals = d => Array.isArray(d) ? d : (d && Array.isArray(d.deals) ? d.deals : []);
 
     async function loadData() {
-      try {
-        const [rRes, pRes, dRes] = await Promise.all([
-          fetch("data/deals.json", { cache: "no-store" }),
-          fetch("data/published_deals.json", { cache: "no-store" }),
-          fetch("data/dealseek_deals.json", { cache: "no")
-        ]);
-        rssDeals = (await rRes.json()).deals || [];
-        publishedDeals = (await pRes.json()) || [];
-        dealseekDeals = (await dRes.json()).deals || [];
+      const [r, p, d] = await Promise.all([
+        loadJson(["data/deals.json", "Data/deals.json"], {}),
+        loadJson(["data/published_deals.json", "Data/published_deals.json"], []),
+        loadJson(["data/dealseek_deals.json", "Data/dealseek_deals.json"], {})
+      ]);
+      rssDeals = asDeals(r);
+      publishedDeals = asDeals(p);
+      dealseekDeals = asDeals(d);
 
-        // Build lookup set for published items
-        publishedDeals.forEach(d => {
-          if (d.asin) publishedKeys.add("asin:" + d.asin);
-          publishedKeys.add("title:" + normalizeTitle(d.title));
-        });
+      publishedDeals.forEach(it => {
+        const a = (it.asin || asinFrom(it.clean_amazon_url) || asinFrom(it.source_url) || "").toUpperCase();
+        if (a) pubKeys.asin.add(a);
+        const t = normTitle(it.title); if (t) pubKeys.title.add(t);
+        [it.source_url, it.clean_amazon_url].forEach(u => { const n = normUrl(u); if (n) pubKeys.url.add(n); });
+      });
 
-        const ts = new Date().toLocaleString();
-        document.getElementById("updated-meta").textContent = `Loaded ${rssDeals.length} RSS, ${publishedDeals.length} Published, ${dealseekDeals.length} DealSeek · ${ts}`;
-        renderGrid();
-      } catch (err) {
-        document.getElementById("updated-meta").textContent = "Error loading JSON files. Check paths.";
-        console.error(err);
+      document.getElementById("cnt-rss").textContent = rssDeals.length;
+      document.getElementById("cnt-pub").textContent = publishedDeals.length;
+      document.getElementById("cnt-ds").textContent = dealseekDeals.length;
+      const stamp = (d && d.updated_at) || (r && r.generated_at) || "";
+      document.getElementById("updated-meta").textContent =
+        `${rssDeals.length} RSS · ${publishedDeals.length} Published · ${dealseekDeals.length} DealSeek` +
+        (stamp ? ` · data from ${new Date(stamp).toLocaleString()}` : "");
+      renderGrid();
+    }
+
+    function isPublished(d) {
+      const a = (d.asin || asinFrom(d.canonical_amazon_url) || asinFrom(d.amazon_url) || asinFrom(d.dealseek_url) || "").toUpperCase();
+      if (a && pubKeys.asin.has(a)) return true;
+      const t = normTitle(d.title); if (t && pubKeys.title.has(t)) return true;
+      for (const u of [d.source_url, d.canonical_amazon_url, d.amazon_url, d.dealseek_url]) {
+        const n = normUrl(u); if (n && pubKeys.url.has(n)) return true;
       }
+      return false;
+    }
+
+    function money(v) { return (v === null || v === undefined || v === "") ? "" : "$" + Number(v).toFixed(2); }
+
+    function cardHtml(d, kind) {
+      const published = (kind !== "published") && isPublished(d);
+      let img = d.image_url || d.image || "";
+      const fallbacks = (d.image_urls || []).filter(Boolean);
+      let title = d.title || "(no title)";
+      let was, now, pct, code, ctaUrl, ctaLabel = "View deal", disabled = false, statusBadge = "", typeBadge = "", src = "";
+
+      if (kind === "rss") {
+        was = d.was_price; now = d.now_price; pct = d.discount_pct; code = d.promo_code;
+        ctaUrl = d.canonical_amazon_url || d.source_url; src = d.source_url;
+        typeBadge = d.category || "";
+      } else if (kind === "published") {
+        was = d.regular_price; now = d.sale_price; pct = d.discount_pct; code = d.promo_code;
+        ctaUrl = d.clean_amazon_url || d.source_url; src = d.source_url;
+        typeBadge = d.category || "";
+        if (d.is_dead) statusBadge = '<span class="badge expired">Expired</span>';
+      } else {
+        was = d.original_price; now = d.final_price; pct = d.savings_pct; code = d.promo_code;
+        ctaUrl = d.amazon_url; src = d.dealseek_url;
+        typeBadge = d.category || d.category_slug || "";
+        const st = d.status || "live";
+        if (st === "expired") { statusBadge = '<span class="badge expired">Expired</span>'; disabled = true; ctaLabel = "Deal ended"; }
+        else if (st === "price_changed") { statusBadge = '<span class="badge changed">Price changed</span>'; disabled = true; ctaLabel = "Price changed"; }
+        else statusBadge = '<span class="badge live">Live</span>';
+        if (d.deal_type) typeBadge = (d.deal_type === "promo_code" ? "Code" : d.deal_type === "coupon" ? "Coupon" : d.deal_type === "subscribe_save" ? "S&S" : d.deal_type === "price_drop" ? "Price drop" : d.deal_type);
+        if (!img && fallbacks.length) img = fallbacks[0];
+      }
+
+      const badges = [];
+      if (published) badges.push('<span class="badge published">✅ Published</span>');
+      if (typeBadge) badges.push(`<span class="badge type">${esc(typeBadge)}</span>`);
+      if (statusBadge) badges.push(statusBadge);
+
+      const fb = fallbacks.map(esc).join(",");
+      const imgTag = img
+        ? `<img class="thumb" loading="lazy" referrerpolicy="no-referrer" src="${esc(img)}" data-fb="${fb}" alt="" onerror="imgFail(this)">`
+        : `<div class="thumb" style="display:flex;align-items:center;justify-content:center;color:#9aa4b2">no image</div>`;
+
+      const priceRow = (now !== "" && now !== null && now !== undefined)
+        ? `<div class="prices"><span class="now">${money(now)}</span>${was ? `<span class="was">${money(was)}</span>` : ""}${pct ? `<span class="pct">-${Math.round(pct)}%</span>` : ""}</div>` : "";
+
+      const codeRow = code
+        ? `<div class="code-row"><span>Code: <span class="code-val">${esc(code)}</span></span><button class="copy-btn" data-code="${esc(code)}">Copy</button></div>` : "";
+
+      const cta = disabled
+        ? `<span class="cta disabled">${esc(ctaLabel)}</span>`
+        : (ctaUrl ? `<a class="cta" href="${esc(ctaUrl)}" target="_blank" rel="noopener noreferrer">${esc(ctaLabel)}</a>` : "");
+
+      const srcLink = src ? `<a class="src" href="${esc(src)}" target="_blank" rel="noopener noreferrer">source ↗</a>` : "";
+
+      return `<div class="card ${disabled ? "dead" : ""}">
+        ${imgTag}
+        <div class="badges">${badges.join("")}</div>
+        <p class="title">${esc(title)}</p>
+        ${priceRow}${codeRow}${cta}${srcLink}
+      </div>`;
+    }
+
+    function imgFail(el) {
+      const list = (el.dataset.fb || "").split(",").filter(Boolean);
+      const next = list.find(u => u !== el.src);
+      if (next) { el.dataset.fb = list.filter(u => u !== next).join(","); el.src = next; }
+      else { el.onerror = null; el.style.visibility = "hidden"; }
     }
 
     function renderGrid() {
       const grid = document.getElementById("grid");
-      let dealsToRender = [];
-      
-      if (activeTab === "rss") {
-        dealsToRender = rssDeals.map(d => {
-          let isPublished = false;
-          if (d.asin && publishedKeys.has("asin:" + d.asin)) isPublished = true;
-          else if (publishedKeys.has("title:" + normalizeTitle(d.title))) isPublished = true;
-          return { ...d, _isPublished: isPublished };
-        });
-      } else if (activeTab === "published") {
-        dealsToRender = publishedDeals;
-      } else {
-        dealsToRender = dealseekDeals;
-      }
-
-      if (!dealsToRender.length) {
-        grid.innerHTML = `<p class="meta">No deals in this view.</p>`;
-        return;
- this.textContent = prev; }, 1500);
-          } catch { this.textContent = "Select"; }
-        });
-      });
+      let list, kind;
+      if (activeTab === "rss") { list = rssDeals; kind = "rss"; }
+      else if (activeTab === "published") { list = publishedDeals; kind = "published"; }
+      else { list = dealseekDeals; kind = "dealseek"; }
+      grid.innerHTML = list.length ? list.map(d => cardHtml(d, kind)).join("") : '<p class="meta">No deals in this view.</p>';
     }
+
+    document.getElementById("grid").addEventListener("click", async e => {
+      const btn = e.target.closest(".copy-btn"); if (!btn) return;
+      const code = btn.dataset.code || "";
+      try { await navigator.clipboard.writeText(code); }
+      catch {
+        const ta = document.createElement("textarea"); ta.value = code; document.body.appendChild(ta);
+        ta.select(); try { document.execCommand("copy"); } catch {} ta.remove();
+      }
+      const prev = btn.textContent; btn.textContent = "Copied!";
+      setTimeout(() => { btn.textContent = prev; }, 1500);
+    });
 
     document.querySelectorAll(".tab-btn").forEach(btn => {
       btn.addEventListener("click", () => {
