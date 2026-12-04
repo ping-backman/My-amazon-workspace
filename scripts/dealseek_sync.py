@@ -1,0 +1,323 @@
+#!/usr/bin/env python3
+"""DealSeek -> filtered, scored, cumulative deal catalog with auto-expiry."""
+import json, os, re, time, math, logging
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+import requests
+
+try:
+    from ftfy import fix_text as _ftfy
+except Exception:
+    _ftfy = None
+
+# ---------------- config ----------------
+HOSTS = ["https://newestdealflow.dealseek.com", "https://api.dealseek.com/deals"]
+FEED = {
+    "store": "amazon", "condition": "new", "marketOrder": "1",
+    "percentOff": "20", "minRating": "0", "minRatingsCount": "100",
+    "hasCoupon": "true", "hasPromoCode": "true", "hasPriceDrop": "true",
+    "hasLightningDeal": "true", "hasSubscribeAndSave": "true",
+    "hasBrandDeal": "false", "hasCommissionDeal": "false",
+    "hasCreatorConnectionDeal": "false", "hasWalmartCash": "false",
+    "excludeSeen": "false", "feedSource": "explore",
+    "useStackingDiscount": "true", "showCommissionAndCC": "true",
+}
+LIMIT, MAX_PAGES, PAGE_SLEEP = 50, 5, 1.5
+CODE_AGE_H, PRICE_TTL_H, KEEP_DAYS, CAP = 24, 72, 7, 1000
+AMAZON_TAG = os.environ.get("AMAZON_TAG", "")          # empty until you join Associates
+CONTACT = os.environ.get("BOT_CONTACT", "you@example.com")
+UA = f"DealsBot/1.0 (+{CONTACT})"
+OUT, HIST = Path("data/dealseek_deals.json"), Path("data/price_history.json")
+AMZ = "ATVPDKIKX0DER"
+
+BLOCK_SUBCATS = {"vitamins, minerals & supplements"}
+BLOCK_KW = ["berberine", "gummies", "capsule", "tablet supplement", "melatonin", "ashwagandha",
+            "weight loss", "detox", "fat burn", "testosterone", "nootropic", "probiotic",
+            "creatine", "protein powder", "diet pill", "quit smoking", "anxiety relief",
+            "magnesium citrate", "sleep aid", "appetite"]
+BULKY_KW = ["walking pad", "treadmill", "sauna", "gaming chair", "recliner", "mattress",
+            "air compression recovery", "leg massager", "vibration plate"]
+DOWN_KW = ["red light therapy", "led mask", "led light therapy", "pain relief", "arthritis"]
+HERO = {"apple", "jbl", "ninja", "nike", "adidas", "skechers", "under armour", "crock-pot",
+        "carote", "mueller", "maybelline", "neutrogena", "dr.melaxin", "stardrops",
+        "arm & hammer", "baseus", "lisen", "coslus", "coodoo", "kinglucky", "soyee"}
+CORE = {"home & kitchen", "health & household", "beauty & personal care",
+        "tools & home improvement", "patio, lawn & garden", "toys & games"}
+SLUG = {"home & kitchen": "home-kitchen", "health & household": "household-essentials",
+        "beauty & personal care": "beauty", "electronics": "tech",
+        "cell phones & accessories": "tech", "apple products": "tech",
+        "tools & home improvement": "home-improvement", "patio, lawn & garden": "garden",
+        "toys & games": "toys", "clothing, shoes & jewelry": "apparel",
+        "sports & outdoors": "sports", "arts, crafts & sewing": "crafts",
+        "automotive": "automotive", "industrial & scientific": "industrial"}
+
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+log = logging.getLogger("sync")
+now = lambda: datetime.now(timezone.utc)
+iso = lambda t: t.isoformat()
+
+def pts(s):
+    if not s: return None
+    try:
+        d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+def clean(s):
+    s = str(s or "")
+    if _ftfy: return _ftfy(s)
+    try: return s.encode("latin1").decode("utf8")
+    except Exception: return s
+
+def sold_note(n):
+    n = max(0, int(n or 0))
+    for cut, lab in [(100000,"100k+"),(50000,"50k+"),(10000,"10k+"),(5000,"5k+"),
+                     (1000,"1k+"),(500,"500+"),(100,"100+")]:
+        if n >= cut: return f"{lab} bought last month"
+    return None
+
+# ---------------- fetch ----------------
+def get_json(sess, base, path, params):
+    for host in HOSTS if base is None else [base]:
+        try:
+            r = sess.get(host + path, params=params, timeout=15,
+                         headers={"User-Agent": UA, "Accept": "application/json"})
+            if r.status_code != 200: continue
+            return r.json(), host
+        except Exception as e:
+            log.warning("fetch %s%s failed: %s", host, path, e)
+    return None, None
+
+def fetch_feed(sess):
+    items, seen = [], set()
+    for page in range(1, MAX_PAGES + 1):
+        p = dict(FEED, page=str(page), limit=str(LIMIT))
+        data, host = get_json(sess, None, "/deals", p)
+        if data is None: break
+        rows = data if isinstance(data, list) else data.get("deals", [])
+        new = 0
+        for d in rows:
+            k = (d.get("asin"), d.get("merchant_id"))
+            if d.get("asin") and k not in seen:
+                seen.add(k); items.append(d); new += 1
+        log.info("page %d via %s: %d rows (%d new)", page, host, len(rows), new)
+        more = isinstance(data, dict) and data.get("has_more")
+        if len(rows) < LIMIT or new == 0 or (isinstance(data, dict) and not more): break
+        time.sleep(PAGE_SLEEP)
+    return items
+
+def sponsored_asins(sess):
+    data, _ = get_json(sess, HOSTS[0], "/collections/carousel/top_50",
+                       {"page": "1", "limit": "50", "top50Refresh": "fast"})
+    out = set()
+    for d in (data or {}).get("deals", []):
+        if d.get("is_sponsored") and d.get("asin"): out.add(d["asin"])
+    log.info("sponsored blocklist: %d ASINs", len(out))
+    return out
+
+def confirm_alive(sess, asin):
+    data, _ = get_json(sess, HOSTS[1], "/deals", {"query": asin, "limit": "5"})
+    rows = data if isinstance(data, list) else (data or {}).get("deals", [])
+    return any(d.get("asin") == asin for d in rows)
+
+# ---------------- normalize ----------------
+def normalize(d):
+    price = float(d.get("price") or 0); disc = float(d.get("discounted_price") or 0)
+    lst = float(d.get("list_price") or 0)
+    if disc and price and disc < price: original, final = price, disc
+    elif lst and lst > (disc or price): original, final = lst, (disc or price)
+    else: original, final = None, (disc or price)
+    pct = round((1 - final / original) * 100) if original else round(float(d.get("discount_percentage") or 0))
+    disc_types = d.get("discounts") or []
+    if "affiliate_promo" in disc_types: dtype = "affiliate_promo"
+    elif d.get("promo_code"): dtype = "promo_code"
+    elif d.get("coupon_value"): dtype = "coupon"
+    elif d.get("extra_discount_amount"): dtype = "extra_discount"
+    elif d.get("sns_base_discount") or d.get("sns_coupon_value"): dtype = "subscribe_save"
+    else: dtype = "price_drop"
+    exp = pts(d.get("expired_at")); exp = None if (exp and exp.year <= 1970) else exp
+    ids = d.get("image_ids") or []
+    img_urls = [f"https://m.media-amazon.com/images/I/{i}._AC_SL1500_.jpg" for i in ids]
+    asin = d["asin"]
+    amz_url = f"https://www.amazon.com/dp/{asin}" + (f"?tag={AMAZON_TAG}" if AMAZON_TAG else "")
+    cat = clean(d.get("category")).lower()
+    return {
+        "asin": asin, "parent_asin": d.get("parent_asin"),
+        "merchant_id": d.get("merchant_id"), "merchant": clean(d.get("merchant_name")),
+        "sold_by_amazon": d.get("merchant_id") == AMZ,
+        "title": clean(d.get("title")), "brand": clean(d.get("brand_name")),
+        "category": clean(d.get("category")), "category_slug": SLUG.get(cat, "other"),
+        "subcategory": clean(d.get("subcategory")),
+        "deal_type": dtype, "original_price": original, "final_price": final,
+        "savings_pct": pct, "list_price": lst,
+        "promo_code": d.get("promo_code") or "", "coupon_value": d.get("coupon_value") or "",
+        "extra_discount": d.get("extra_discount_amount") or "",
+        "sns_discount": d.get("sns_base_discount") or "",
+        "rating": float(d.get("avg_rating") or 0), "ratings_count": int(d.get("ratings_count") or 0),
+        "bought": max(0, int(d.get("bought_past_month") or 0)),
+        "is_choice": bool(d.get("is_amazon_choice")), "low3m": bool(d.get("lowest_price_3_months")),
+        "is_fba": bool(d.get("is_fba")), "num_variations": int(d.get("num_variations") or 0),
+        "last_verified_promo": d.get("last_verified_promo") or "",
+        "expires_at": iso(exp) if exp else None,
+        "image": d.get("image"), "image_ids": ids, "image_urls": img_urls,
+        "amazon_url": amz_url, "dealseek_url": f"https://dealseek.com/dp/{asin}",
+    }
+
+def blurb(r):
+    p = [f'{r["savings_pct"]}% off']
+    if r["rating"] > 0: p.append(f'{r["rating"]}★ ({r["ratings_count"]:,})')
+    elif r["ratings_count"] >= 1000: p.append(f'{r["ratings_count"]:,} ratings')
+    if s := sold_note(r["bought"]): p.append(s)
+    if r["is_choice"]: p.append("Amazon's Choice")
+    if r["low3m"]: p.append("3-month low")
+    if r["coupon_value"]: p.append(f'Clip {r["coupon_value"]} coupon')
+    elif r["promo_code"]: p.append(f'Code {r["promo_code"]}')
+    if r["sns_discount"]: p.append(f'S&S {r["sns_discount"]}')
+    if r["expires_at"]: p.append("Ends " + pts(r["expires_at"]).strftime("%b %d"))
+    return " • ".join(p)
+
+# ---------------- policy ----------------
+def rating_ok(r):
+    return r["rating"] >= 4.0 or (r["rating"] >= 3.9 and r["ratings_count"] >= 500) \
+        or (r["rating"] == 0 and r["ratings_count"] >= 1000)
+
+def hard_block(r, sponsored):
+    t = (r["title"] + " " + r["subcategory"]).lower()
+    if r["asin"] in sponsored: return "sponsored"
+    if r["deal_type"] == "affiliate_promo": return "affiliate_promo"
+    if r["subcategory"].lower() in BLOCK_SUBCATS: return "supplement"
+    if any(k in t for k in BLOCK_KW): return "health-claim/ingestible"
+    if r["ratings_count"] == 0: return "zero-reviews"
+    if r["is_choice"] and r["ratings_count"] == 0: return "choice-data-error"
+    if (r["final_price"] or 0) >= 100 and not r["is_fba"] and not r["sold_by_amazon"]:
+        return "grey-market"
+    return None
+
+def fast_track(r):
+    if not rating_ok(r): return False
+    if r["is_choice"] and r["ratings_count"] >= 25: return True
+    if r["bought"] >= 2000 and r["ratings_count"] >= 25: return True
+    if r["bought"] >= 5000 and r["ratings_count"] >= 10: return True
+    if r["sns_discount"] and r["category_slug"] in ("household-essentials", "beauty"): return True
+    return False
+
+def code_fresh(r):
+    lv = pts(r["last_verified_promo"])
+    return bool(lv) and (now() - lv) <= timedelta(hours=CODE_AGE_H)
+
+def accept(r, sponsored):
+    if b := hard_block(r, sponsored): return None, b
+    if r["deal_type"] == "promo_code":
+        if not code_fresh(r): return None, "code-unverified/stale"
+        if r["ratings_count"] < 25 or r["rating"] < 4.0: return None, "code-low-proof"
+        if r["savings_pct"] >= 30 or fast_track(r): return 2, "code"
+        return None, "code-weak"
+    proof = (r["ratings_count"] >= 100 and rating_ok(r)) or \
+            (r["sold_by_amazon"] and r["ratings_count"] >= 25 and rating_ok(r))
+    deal = r["savings_pct"] >= 20 or (r["low3m"] and r["savings_pct"] >= 15)
+    if fast_track(r) or (proof and deal): return 1, "primary"
+    return None, "below-gates"
+
+def score(r, tier):
+    t = r["title"].lower()
+    s = 2 * math.log10(r["bought"] + 1) + 1.5 * math.log10(r["ratings_count"] + 1)
+    s += r["savings_pct"] / 25
+    s += 2 * r["is_choice"] + 1.5 * r["low3m"]
+    s += 2 if (r["brand"].lower() in HERO or r["sold_by_amazon"]) else 0
+    s += 1 if (r["coupon_value"] or r["sns_discount"]) else 0
+    s += 1.5 if 8 <= (r["final_price"] or 0) <= 35 else 0
+    s += 1 if r["category"].lower() in CORE else 0
+    s += 0.5 if tier == 1 else 0
+    if any(k in t for k in BULKY_KW): s -= 2
+    if (r["final_price"] or 0) > 80 and r["brand"].lower() not in HERO: s -= 1.5
+    if r["num_variations"] > 50: s -= 1
+    if any(k in t for k in DOWN_KW): s -= 1
+    return round(s, 2)
+
+# ---------------- catalog / lifecycle ----------------
+key = lambda r: f'{r["asin"]}|{r["merchant_id"]}'
+
+def load(p):
+    try: return json.loads(Path(p).read_text())
+    except Exception: return {}
+
+def atomic_write(p, obj):
+    p = Path(p); p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_suffix(".tmp"); tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1))
+    if p.exists(): p.with_suffix(".bak").write_text(p.read_text())
+    os.replace(tmp, p)
+
+def merge(catalog, hist, accepted, sponsored, sess):
+    t = iso(now()); fetched = set(); confirms = 0
+    for r, tier, sc in accepted:
+        k = key(r); fetched.add(k)
+        r.update(blurb=blurb(r), score=sc, tier=tier)
+        if k in catalog:
+            old = catalog[k]
+            rose = old.get("final_price") and r["final_price"] > old["final_price"] * 1.02
+            lost_coupon = old.get("coupon_value") and not r["coupon_value"]
+            r.update(first_seen=old.get("first_seen", t), missed_cycles=0,
+                     last_confirmed=t, expired_since=None)
+            r["status"], r["cta_enabled"] = ("price_changed", False) if (rose or lost_coupon) else ("live", True)
+        else:
+            r.update(first_seen=t, last_confirmed=t, missed_cycles=0,
+                     status="live", cta_enabled=True, expired_since=None)
+        catalog[k] = r
+        h = hist.setdefault(k, []); h.append({"t": t, "p": r["final_price"]}); hist[k] = h[-30:]
+    # absence -> stale -> expired (with light confirmation)
+    for k, rec in catalog.items():
+        if k in fetched or rec["status"] != "live": continue
+        rec["missed_cycles"] = rec.get("missed_cycles", 0) + 1
+        if rec["missed_cycles"] >= 2:
+            if confirms < 10 and confirm_alive(sess, rec["asin"]):
+                rec["missed_cycles"] = 0; rec["last_confirmed"] = t; confirms += 1
+            else:
+                rec.update(status="expired", cta_enabled=False, expired_since=t)
+    # TTL / policy expiry
+    for k, rec in catalog.items():
+        if rec["status"] != "live": continue
+        exp = pts(rec.get("expires_at"))
+        lv = pts(rec.get("last_verified_promo"))
+        if (exp and now() > exp) or \
+           (rec["deal_type"] == "promo_code" and (not lv or now() - lv > timedelta(hours=CODE_AGE_H))) or \
+           (now() - pts(rec["last_confirmed"]) > timedelta(hours=PRICE_TTL_H)) or \
+           (rec["asin"] in sponsored):
+            rec.update(status="expired", cta_enabled=False, expired_since=t)
+    # prune: keep expired 7 days, cap size
+    keep = {}
+    for k, rec in catalog.items():
+        es = pts(rec.get("expired_since"))
+        if rec["status"] == "live" or not es or now() - es <= timedelta(days=KEEP_DAYS):
+            keep[k] = rec
+    if len(keep) > CAP:
+        live = {k: v for k, v in keep.items() if v["status"] == "live"}
+        dead = sorted((v for v in keep.values() if v["status"] != "live"),
+                      key=lambda x: x.get("expired_since") or "", reverse=True)
+        keep = {key(v): v for v in list(live.values()) + dead[:CAP - len(live)]}
+    return keep, hist
+
+def main():
+    sess = requests.Session()
+    raw = fetch_feed(sess)
+    sponsored = sponsored_asins(sess)
+    accepted, reasons = [], {}
+    for d in raw:
+        if not d.get("asin"): continue
+        r = normalize(d)
+        tier, why = accept(r, sponsored)
+        if tier: accepted.append((r, tier, score(r, tier)))
+        else: reasons[why] = reasons.get(why, 0) + 1
+    catalog, hist = load(OUT), load(HIST)
+    catalog = {key(r): r for r in catalog.get("deals", [])}
+    catalog, hist = merge(catalog, hist, accepted, sponsored, sess)
+    deals = sorted(catalog.values(),
+                   key=lambda x: (x["status"] != "live", -(x.get("score") or 0)))
+    atomic_write(OUT, {"updated_at": iso(now()), "count": len(deals), "deals": deals})
+    atomic_write(HIST, hist)
+    live = sum(1 for d in deals if d["status"] == "live")
+    log.info("fetched=%d accepted=%d live=%d total=%d dropped=%s",
+             len(raw), len(accepted), live, len(deals), reasons)
+
+if __name__ == "__main__":
+    main()
