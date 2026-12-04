@@ -1,4 +1,4 @@
-name: Sync deals
+name: dealseek-api Sync 
 on:
   schedule: [{ cron: "*/30 * * * *" }]
   workflow_dispatch:
