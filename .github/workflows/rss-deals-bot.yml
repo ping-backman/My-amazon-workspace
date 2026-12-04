@@ -1,4 +1,4 @@
-name: rss-deals-bot
+name: rss deals bot
 
 on:
   schedule:
