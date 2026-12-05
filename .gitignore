@@ -1,3 +1,3 @@
-# temporary working files from the bots — never commit these
 *.tmp
 *.bak
+data/price_history.json
