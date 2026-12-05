@@ -17,6 +17,10 @@ jobs:
         env:
           BOT_CONTACT: ${{ secrets.BOT_CONTACT }}
           AMAZON_TAG: ${{ vars.AMAZON_TAG }}
+      - run: python scripts/push_dealseek.py
+        env:
+          INGEST_SECRET: ${{ secrets.INGEST_SECRET }}
+          DEALS_API_URL: ${{ vars.DEALS_API_URL }}
       - name: Commit catalog
         run: |
           git config user.name "deals-bot"
