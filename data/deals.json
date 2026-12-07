@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T20:39:31.522096+00:00",
-  "count": 53,
+  "generated_at": "2026-12-07T08:27:51.940811+00:00",
+  "count": 43,
   "deals": [
     {
       "deal_key": "title:31f224eee265e0e2",
@@ -16,7 +16,7 @@
       "now_price": 4.99,
       "discount_pct": 85.7,
       "published_at": "2026-12-06T20:00:00+00:00",
-      "deal_score": 108.8
+      "deal_score": 104.6
     },
     {
       "deal_key": "title:d4cdc10d46f370e0",
@@ -32,23 +32,23 @@
       "now_price": 2.0,
       "discount_pct": 77.8,
       "published_at": "2026-12-06T16:21:29+00:00",
-      "deal_score": 102.2
+      "deal_score": 98.0
     },
     {
-      "deal_key": "title:effd2ca19e351cc2",
+      "deal_key": "title:02a95d03d11d1e07",
       "asin": null,
-      "title": "Persil Laundry Detergent Only $3 on Walgreens.com (Reg. $9)",
-      "category": "Everyday Essentials",
+      "title": "Bath & Body Works Candle Day Ends TONIGHT (Extra $10 Off $40 Purchase!)",
+      "category": "Home & Kitchen",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/persil-walgreens/",
+      "source_url": "https://hip2save.com/deals/bath-and-body-works-candle-day/",
       "canonical_amazon_url": null,
       "image_url": null,
-      "promo_code": "CYBER20",
-      "was_price": 9.0,
-      "now_price": 3.0,
-      "discount_pct": 66.7,
-      "published_at": "2026-12-05T19:05:06+00:00",
-      "deal_score": 92.1
+      "promo_code": null,
+      "was_price": 40.0,
+      "now_price": 10.0,
+      "discount_pct": 75.0,
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "deal_score": 88.0
     },
     {
       "deal_key": "title:63b592fd02219ee4",
@@ -64,39 +64,7 @@
       "now_price": 9.0,
       "discount_pct": 55.0,
       "published_at": "2026-12-06T12:00:43+00:00",
-      "deal_score": 91.0
-    },
-    {
-      "deal_key": "title:60dbc7d5ff817e82",
-      "asin": null,
-      "title": "Hoshanho Kitchen Knife Deals at Amazon: Up to 56% off + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Hoshanho-Kitchen-Knife-Deals-at-Amazon-Up-to-56-off-free-shipping-w-Prime/22455957.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1796157791-815bei_xfsl-ac_cr0_2c0_2c0_2c0_sx352_sy330.jpg?h=250&w=237",
-      "promo_code": null,
-      "was_price": 220.0,
-      "now_price": 24.0,
-      "discount_pct": 89.1,
-      "published_at": "2026-12-06T11:16:33+00:00",
-      "deal_score": 90.7
-    },
-    {
-      "deal_key": "title:02a95d03d11d1e07",
-      "asin": null,
-      "title": "Bath & Body Works Candle Day Ends TONIGHT (Extra $10 Off $40 Purchase!)",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/bath-and-body-works-candle-day/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 40.0,
-      "now_price": 10.0,
-      "discount_pct": 75.0,
-      "published_at": "2026-12-06T12:44:00+00:00",
-      "deal_score": 88.2
+      "deal_score": 86.8
     },
     {
       "deal_key": "title:dbbb119a29264051",
@@ -112,7 +80,7 @@
       "now_price": 7.95,
       "discount_pct": 80.1,
       "published_at": "2026-12-06T13:34:40+00:00",
-      "deal_score": 87.5
+      "deal_score": 83.4
     },
     {
       "deal_key": "title:60dc64634a58f538",
@@ -128,71 +96,7 @@
       "now_price": 35.0,
       "discount_pct": 85.1,
       "published_at": "2026-12-06T17:53:00+00:00",
-      "deal_score": 87.0
-    },
-    {
-      "deal_key": "title:3c84e34af51b7745",
-      "asin": null,
-      "title": "48x15\" Electric Food Warming Tray for $40 + free shipping",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/48-x15-Electric-Food-Warming-Tray-for-40-free-shipping/22464952.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1796397184-draftworks_img_1obq099pbvso8cjcech.jpeg?h=250&w=250",
-      "promo_code": "ANHE6F9Y",
-      "was_price": 90.0,
-      "now_price": 40.0,
-      "discount_pct": 55.6,
-      "published_at": "2026-12-06T11:19:24+00:00",
-      "deal_score": 85.1
-    },
-    {
-      "deal_key": "title:3cd693dd56727c62",
-      "asin": null,
-      "title": "National Tree Company 4-Foot Artificial Boxwood Spiral Topiary Tree for $21 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/products/National-Tree-Company/National-Tree-Company-4-Foot-Artificial-Boxwood-Spiral-Topiary-Tree/559860.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1794967401-71y5nu8nntl-ac_sl1500.jpg?h=250&w=95",
-      "promo_code": null,
-      "was_price": 60.0,
-      "now_price": 21.0,
-      "discount_pct": 65.0,
-      "published_at": "2026-12-06T20:07:45+00:00",
-      "deal_score": 84.8
-    },
-    {
-      "deal_key": "title:b39bd9db1436cfb0",
-      "asin": null,
-      "title": "9to5Toys Steals Weekly – Sleek MagSafe car mount $20, convertible coffee table $127.50, iFixit Pro Tech Toolkit $68, more",
-      "category": "Tech Accessories",
-      "source_feed": "9to5Toys Tech Deals",
-      "source_url": "https://9to5toys.com/2026/12/05/steals-weekly-dec-5/",
-      "canonical_amazon_url": null,
-      "image_url": "https://9to5toys.com/wp-content/uploads/sites/5/2024/12/9to5toys-steals-weekly.png?w=1600",
-      "promo_code": null,
-      "was_price": 127.5,
-      "now_price": 20.0,
-      "discount_pct": 84.3,
-      "published_at": "2026-12-05T13:00:00+00:00",
       "deal_score": 82.9
-    },
-    {
-      "deal_key": "title:f7eefa11a385cafa",
-      "asin": null,
-      "title": "Kids Pottery Wheel Activity Set Only $16 on Amazon (Reg. $31)",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/kids-activity-sets/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "02LXEJ4M",
-      "was_price": 31.0,
-      "now_price": 16.0,
-      "discount_pct": 48.4,
-      "published_at": "2026-12-05T19:00:08+00:00",
-      "deal_score": 81.1
     },
     {
       "deal_key": "title:56ded22ec5de4b45",
@@ -211,6 +115,38 @@
       "deal_score": 80.8
     },
     {
+      "deal_key": "title:3cd693dd56727c62",
+      "asin": null,
+      "title": "National Tree Company 4-Foot Artificial Boxwood Spiral Topiary Tree for $21 + free shipping w/ Prime",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/products/National-Tree-Company/National-Tree-Company-4-Foot-Artificial-Boxwood-Spiral-Topiary-Tree/559860.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1794967401-71y5nu8nntl-ac_sl1500.jpg?h=250&w=95",
+      "promo_code": null,
+      "was_price": 60.0,
+      "now_price": 21.0,
+      "discount_pct": 65.0,
+      "published_at": "2026-12-06T20:07:45+00:00",
+      "deal_score": 80.7
+    },
+    {
+      "deal_key": "title:b39bd9db1436cfb0",
+      "asin": null,
+      "title": "9to5Toys Steals Weekly – Sleek MagSafe car mount $20, convertible coffee table $127.50, iFixit Pro Tech Toolkit $68, more",
+      "category": "Tech Accessories",
+      "source_feed": "9to5Toys Tech Deals",
+      "source_url": "https://9to5toys.com/2026/12/05/steals-weekly-dec-5/",
+      "canonical_amazon_url": null,
+      "image_url": "https://9to5toys.com/wp-content/uploads/sites/5/2024/12/9to5toys-steals-weekly.png?w=1600",
+      "promo_code": null,
+      "was_price": 127.5,
+      "now_price": 20.0,
+      "discount_pct": 84.3,
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "deal_score": 79.0
+    },
+    {
       "deal_key": "title:6f77b1af7e9c9338",
       "asin": null,
       "title": "*HOT* Fanatics Team Favorite Blankets, Capes, Water Bottles, and more as low as $1 today!",
@@ -224,7 +160,7 @@
       "now_price": 1.0,
       "discount_pct": 90.0,
       "published_at": "2026-12-05T16:46:58+00:00",
-      "deal_score": 80.2
+      "deal_score": 76.1
     },
     {
       "deal_key": "title:6d604819a3a5fd80",
@@ -240,7 +176,7 @@
       "now_price": 12.0,
       "discount_pct": 70.0,
       "published_at": "2026-12-06T17:15:13+00:00",
-      "deal_score": 78.8
+      "deal_score": 74.7
     },
     {
       "deal_key": "title:a8f8ec5ae4f272cf",
@@ -256,23 +192,7 @@
       "now_price": 3.0,
       "discount_pct": 62.5,
       "published_at": "2026-12-06T12:12:57+00:00",
-      "deal_score": 76.5
-    },
-    {
-      "deal_key": "title:f418e73c6a4f27c7",
-      "asin": null,
-      "title": "HUGE Nexxus Shampoo 1-Liter Bottle Just $9 Shipped on Amazon (Reg. $25)",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/nexxus-shampoo-conditioner/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 25.0,
-      "now_price": 9.0,
-      "discount_pct": 64.0,
-      "published_at": "2026-12-05T19:50:06+00:00",
-      "deal_score": 75.7
+      "deal_score": 72.4
     },
     {
       "deal_key": "title:b991d48bb565fa14",
@@ -288,7 +208,7 @@
       "now_price": 8.99,
       "discount_pct": 40.0,
       "published_at": "2026-12-06T00:47:54+00:00",
-      "deal_score": 74.1
+      "deal_score": 69.9
     },
     {
       "deal_key": "title:c80b6296b95ccccd",
@@ -304,23 +224,39 @@
       "now_price": 9.0,
       "discount_pct": 55.0,
       "published_at": "2026-12-06T17:42:30+00:00",
-      "deal_score": 74.0
+      "deal_score": 69.8
     },
     {
-      "deal_key": "title:2190e82b42ccc25a",
+      "deal_key": "title:aee28f1cc7bc072f",
       "asin": null,
-      "title": "Chaco Men’s Canvas Shoes $19.99 (Reg $90)",
+      "title": "Electric Toothbrush $6.99 at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/electric-toothbrush-6-99-at-amazon-3/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/COSLUS-C30-Electric-Toothbrush.jpg",
+      "promo_code": null,
+      "was_price": 15.99,
+      "now_price": 6.99,
+      "discount_pct": 56.3,
+      "published_at": "2026-12-06T15:29:09+00:00",
+      "deal_score": 69.8
+    },
+    {
+      "deal_key": "title:baf96c6faef67c44",
+      "asin": null,
+      "title": "Candle Warmer Lamp $12 at Amazon",
       "category": "Home & Kitchen",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/chaco-womens-clogs-43-boots-99/",
+      "source_url": "https://www.freestufffinder.com/candle-warmer-lamp-12-at-amazon-4/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/11/Chaco-Mens-Ramble-Rugged-Canvas-Shoes.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/SOKCVSEA-Candle-Warmer-Lamp-with-Timer.jpg",
       "promo_code": null,
-      "was_price": 90.0,
-      "now_price": 19.99,
-      "discount_pct": 77.8,
-      "published_at": "2026-12-04T22:57:15+00:00",
-      "deal_score": 73.7
+      "was_price": 27.99,
+      "now_price": 12.0,
+      "discount_pct": 57.1,
+      "published_at": "2026-12-06T13:41:52+00:00",
+      "deal_score": 69.7
     },
     {
       "deal_key": "title:34d15024df201520",
@@ -336,23 +272,7 @@
       "now_price": 9.0,
       "discount_pct": 63.7,
       "published_at": "2026-12-06T00:29:14+00:00",
-      "deal_score": 73.2
-    },
-    {
-      "deal_key": "title:c25d3137eda97036",
-      "asin": null,
-      "title": "Kitsch Full-Sized Hair Perfume $5 (Reg $20)",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/kitsch-hair-perfume-5-reg-20/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/09/Kitsch-Hair-Perfume.jpg",
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 5.0,
-      "discount_pct": 75.0,
-      "published_at": "2026-12-04T23:26:10+00:00",
-      "deal_score": 72.0
+      "deal_score": 69.0
     },
     {
       "deal_key": "title:92445b95bcd7193e",
@@ -368,7 +288,39 @@
       "now_price": 3.0,
       "discount_pct": 62.5,
       "published_at": "2026-12-05T19:52:37+00:00",
-      "deal_score": 70.8
+      "deal_score": 66.7
+    },
+    {
+      "deal_key": "title:2b4c80017ea06298",
+      "asin": null,
+      "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/scott-toilet-paper/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 16.99,
+      "now_price": 11.0,
+      "discount_pct": 35.3,
+      "published_at": "2026-12-07T02:50:00+00:00",
+      "deal_score": 65.2
+    },
+    {
+      "deal_key": "title:8e1c90ffcf48bd57",
+      "asin": null,
+      "title": "Face Masks 7-Piece Variety Kit $8.99 at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/face-masks-7-piece-variety-kit-8-99-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/ZealSea-Sea-Grape-Hydrating-Sheet-Masks-7-Count.jpg",
+      "promo_code": null,
+      "was_price": 17.99,
+      "now_price": 8.99,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-06T12:44:00+00:00",
+      "deal_score": 65.1
     },
     {
       "deal_key": "title:3878807cc33c6178",
@@ -384,7 +336,7 @@
       "now_price": 10.0,
       "discount_pct": 60.0,
       "published_at": "2026-12-05T19:21:13+00:00",
-      "deal_score": 69.1
+      "deal_score": 65.0
     },
     {
       "deal_key": "title:e2e4d7ec96e9163b",
@@ -400,7 +352,7 @@
       "now_price": 1.4,
       "discount_pct": 57.4,
       "published_at": "2026-12-05T23:09:33+00:00",
-      "deal_score": 68.9
+      "deal_score": 64.8
     },
     {
       "deal_key": "title:501b30259bc0958f",
@@ -416,7 +368,7 @@
       "now_price": 6.36,
       "discount_pct": 48.0,
       "published_at": "2026-12-06T02:30:00+00:00",
-      "deal_score": 68.4
+      "deal_score": 64.3
     },
     {
       "deal_key": "title:48ef81d672c01c33",
@@ -432,55 +384,7 @@
       "now_price": 9.58,
       "discount_pct": 46.8,
       "published_at": "2026-12-06T02:15:00+00:00",
-      "deal_score": 67.6
-    },
-    {
-      "deal_key": "title:c9d3f1ae9655d754",
-      "asin": null,
-      "title": "Clothes Steamer $15.99 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/clothes-steamer-15-99-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/OGHom-Clothes-Steamer.jpg",
-      "promo_code": null,
-      "was_price": 44.44,
-      "now_price": 15.99,
-      "discount_pct": 64.0,
-      "published_at": "2026-12-05T05:28:22+00:00",
-      "deal_score": 66.7
-    },
-    {
-      "deal_key": "title:5b252b253500c24a",
-      "asin": null,
-      "title": "Open-Ear Bone Conduction Headphones $18 at Amazon",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/open-ear-bone-conduction-headphones-18-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Open-Ear-Bone-Conduction-Headphones.jpg",
-      "promo_code": "U6YO7A3F",
-      "was_price": 29.99,
-      "now_price": 18.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-04T23:18:30+00:00",
-      "deal_score": 66.0
-    },
-    {
-      "deal_key": "title:93ac27d85e778317",
-      "asin": null,
-      "title": "Tzumi Cordless Handheld Vacuum $19 at Macy’s (Reg $50)",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/tzumi-cordless-handheld-vacuum-19-reg-50-at-macys/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/11/Hand-Holding-Tzumi-Ion-Vac-Cordless-Handheld-Vacuum-Cleaner-in-Green-Color.jpg",
-      "promo_code": null,
-      "was_price": 50.0,
-      "now_price": 19.0,
-      "discount_pct": 62.0,
-      "published_at": "2026-12-05T04:48:12+00:00",
-      "deal_score": 65.3
+      "deal_score": 63.5
     },
     {
       "deal_key": "title:042996095c8fa6f3",
@@ -496,151 +400,23 @@
       "now_price": 4.44,
       "discount_pct": 50.1,
       "published_at": "2026-12-05T22:47:02+00:00",
-      "deal_score": 64.4
+      "deal_score": 60.3
     },
     {
-      "deal_key": "title:2ac565464b29fd7c",
+      "deal_key": "title:911eaad2456befad",
       "asin": null,
-      "title": "Self-Warming Cat Bed $13 at Amazon",
+      "title": "Degree Women’s Deodorant 2-Pack for $4 at Amazon",
       "category": "Everyday Essentials",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/self-warming-cat-bed-13-at-amazon-2/",
+      "source_url": "https://www.freestufffinder.com/degree-womens-deodorant-2-pack-for-3-55-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Mora-Self-Warming-Cat-Bed.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/11/Degree-Antiperspirant-Dry-Protection-Deodorant.jpg",
       "promo_code": null,
-      "was_price": 22.99,
-      "now_price": 13.0,
-      "discount_pct": 43.5,
-      "published_at": "2026-12-06T03:07:44+00:00",
-      "deal_score": 62.0
-    },
-    {
-      "deal_key": "title:3a7ad64d50fa11e1",
-      "asin": null,
-      "title": "Electric Heated Blanket $23 at Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/electric-heated-blanket-23-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/JoyFlame-Electric-Heated-Blanket.jpg",
-      "promo_code": null,
-      "was_price": 39.99,
-      "now_price": 23.0,
-      "discount_pct": 42.5,
-      "published_at": "2026-12-06T02:48:08+00:00",
-      "deal_score": 61.3
-    },
-    {
-      "deal_key": "title:37d90f5d13fef707",
-      "asin": null,
-      "title": "Pacifica Hair Masks From $6.50 Shipped! (Reg. $18)",
-      "category": "Beauty",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/pacifica-hair-mist/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/01/Pacifica-Vegan-Collagen-Leave-In-Repair-Hair-Mask-–-Leave-In-Conditioner-Treatment2-150x150.jpg",
-      "promo_code": null,
-      "was_price": 18.0,
-      "now_price": 6.5,
-      "discount_pct": 63.9,
-      "published_at": "2026-12-04T21:08:07+00:00",
-      "deal_score": 61.3
-    },
-    {
-      "deal_key": "title:4ca30fd5220f1444",
-      "asin": null,
-      "title": "Bumble Bee Canned Seafood at Amazon: Extra 30% off via Sub & Save + free shipping w/ Prime",
-      "category": "Everyday Essentials",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Bumble-Bee-Canned-Seafood-at-Amazon-Extra-30-off-via-Sub-Save-free-shipping-w-Prime/22458715.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1796211311-51qmcwujzul.jpg?h=250&w=250",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 23.0,
-      "discount_pct": 30.0,
-      "published_at": "2026-12-06T11:20:34+00:00",
-      "deal_score": 60.7
-    },
-    {
-      "deal_key": "title:c97ab774e132ad7f",
-      "asin": null,
-      "title": "Celestial Seasonings Tea 18-Count for $1.71 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/celestial-seasonings-tea-18-count-for-1-71-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Celestial-Seasonings-Fruit-Herbal-Tea-18-Count.jpg",
-      "promo_code": null,
-      "was_price": 3.12,
-      "now_price": 1.71,
-      "discount_pct": 45.2,
-      "published_at": "2026-12-05T19:41:37+00:00",
-      "deal_score": 60.4
-    },
-    {
-      "deal_key": "title:1d2730c313d8e099",
-      "asin": null,
-      "title": "Beef Tallow Honey Balm $4.49 Shipped at Amazon",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/beef-tallow-honey-balm-4-49-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Beef-Tallow-Honey-Moisturizer-Balm.jpg",
-      "promo_code": null,
-      "was_price": 9.99,
-      "now_price": 4.49,
-      "discount_pct": 55.1,
-      "published_at": "2026-12-04T22:12:52+00:00",
-      "deal_score": 60.1
-    },
-    {
-      "deal_key": "title:c767154605416873",
-      "asin": null,
-      "title": "Soft Heated Blanket $30 Shipped at Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/soft-heated-blanket-30-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/LEERUN-Soft-Heated-Blanket.jpg",
-      "promo_code": null,
-      "was_price": 59.99,
-      "now_price": 30.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-06T02:07:24+00:00",
+      "was_price": 6.59,
+      "now_price": 4.0,
+      "discount_pct": 39.3,
+      "published_at": "2026-12-06T15:11:53+00:00",
       "deal_score": 59.5
-    },
-    {
-      "deal_key": "title:06f3e787cfd8875f",
-      "asin": null,
-      "title": "Up to 55% off Holiday Decor at Lowe’s",
-      "category": "Tech Accessories",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/lowes-holiday-decor/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Lowes-Holiday-Decor-2-840x630.png",
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 12.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-06T01:12:19+00:00",
-      "deal_score": 59.2
-    },
-    {
-      "deal_key": "title:5aaf39b519f2ef50",
-      "asin": null,
-      "title": "Portable Car Jump Starter with Power Bank from $30 Shipped (Reg $100)!",
-      "category": "Tech Accessories",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/car-jump-starter-power-bank/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/11/Povasee-Car-Jump-Starter-Michelle-150x150.jpeg",
-      "promo_code": null,
-      "was_price": 100.0,
-      "now_price": 30.0,
-      "discount_pct": 70.0,
-      "published_at": "2026-12-04T21:10:31+00:00",
-      "deal_score": 59.0
     },
     {
       "deal_key": "title:0a64d93e55542353",
@@ -659,36 +435,84 @@
       "deal_score": 58.2
     },
     {
-      "deal_key": "title:09586250313267b2",
+      "deal_key": "title:2ac565464b29fd7c",
       "asin": null,
-      "title": "Ajax Dish Soap $1 Each at CVS",
+      "title": "Self-Warming Cat Bed $13 at Amazon",
       "category": "Everyday Essentials",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/ajax-dish-soap-1-24-each-at-cvs/",
+      "source_url": "https://www.freestufffinder.com/self-warming-cat-bed-13-at-amazon-2/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2025/07/Ajax-Dish-Soaps-on-the-Shelf.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Mora-Self-Warming-Cat-Bed.jpg",
       "promo_code": null,
-      "was_price": null,
-      "now_price": 1.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-05T00:07:26+00:00",
-      "deal_score": 57.0
+      "was_price": 22.99,
+      "now_price": 13.0,
+      "discount_pct": 43.5,
+      "published_at": "2026-12-06T03:07:44+00:00",
+      "deal_score": 57.8
     },
     {
-      "deal_key": "title:a845bc05a67068e8",
+      "deal_key": "title:3a7ad64d50fa11e1",
       "asin": null,
-      "title": "Kettle Potato Chips 20-Count Variety Pack $6 Shipped at Amazon",
+      "title": "Electric Heated Blanket $23 at Amazon",
       "category": "Home & Kitchen",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/kettle-potato-chips-20-count-variety-pack-8-54-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/electric-heated-blanket-23-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/12/a-Box-of-Kettle-Brand-Potato-Chips-20-Count-Variety-Pack.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/JoyFlame-Electric-Heated-Blanket.jpg",
       "promo_code": null,
-      "was_price": 11.99,
-      "now_price": 6.0,
+      "was_price": 39.99,
+      "now_price": 23.0,
+      "discount_pct": 42.5,
+      "published_at": "2026-12-06T02:48:08+00:00",
+      "deal_score": 57.1
+    },
+    {
+      "deal_key": "title:c97ab774e132ad7f",
+      "asin": null,
+      "title": "Celestial Seasonings Tea 18-Count for $1.71 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/celestial-seasonings-tea-18-count-for-1-71-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Celestial-Seasonings-Fruit-Herbal-Tea-18-Count.jpg",
+      "promo_code": null,
+      "was_price": 3.12,
+      "now_price": 1.71,
+      "discount_pct": 45.2,
+      "published_at": "2026-12-05T19:41:37+00:00",
+      "deal_score": 56.3
+    },
+    {
+      "deal_key": "title:c767154605416873",
+      "asin": null,
+      "title": "Soft Heated Blanket $30 Shipped at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/soft-heated-blanket-30-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/LEERUN-Soft-Heated-Blanket.jpg",
+      "promo_code": null,
+      "was_price": 59.99,
+      "now_price": 30.0,
       "discount_pct": 50.0,
-      "published_at": "2026-12-04T23:47:02+00:00",
-      "deal_score": 57.0
+      "published_at": "2026-12-06T02:07:24+00:00",
+      "deal_score": 55.4
+    },
+    {
+      "deal_key": "title:06f3e787cfd8875f",
+      "asin": null,
+      "title": "Up to 55% off Holiday Decor at Lowe’s",
+      "category": "Tech Accessories",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/lowes-holiday-decor/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Lowes-Holiday-Decor-2-840x630.png",
+      "promo_code": null,
+      "was_price": 20.0,
+      "now_price": 12.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-06T01:12:19+00:00",
+      "deal_score": 55.1
     },
     {
       "deal_key": "title:cbb98caa63f712ee",
@@ -703,24 +527,8 @@
       "was_price": 19.99,
       "now_price": 15.99,
       "discount_pct": 20.0,
-      "published_at": "2026-12-06T17:28:18+00:00",
-      "deal_score": 56.9
-    },
-    {
-      "deal_key": "title:e9d16a8b2d4f72f4",
-      "asin": null,
-      "title": "Target 40% off Candles: Prices as low as $1.80!",
-      "category": "Home & Kitchen",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/target-circle-candle-offer/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2024/03/Target-Circle-Candle-Offer.jpg",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 1.8,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-05T13:42:00+00:00",
-      "deal_score": 55.2
+      "published_at": "2026-12-06T22:50:00+00:00",
+      "deal_score": 54.6
     },
     {
       "deal_key": "title:6be7bb30d9e56cac",
@@ -739,6 +547,38 @@
       "deal_score": 53.5
     },
     {
+      "deal_key": "title:7896af99e738ba13",
+      "asin": null,
+      "title": "Full Body Bath Pillow $29 Shipped at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/full-body-bath-pillow-29-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/10/A-Person-Laying-on-the-Full-Body-Bath-Pillow.jpg",
+      "promo_code": null,
+      "was_price": 44.69,
+      "now_price": 29.0,
+      "discount_pct": 35.1,
+      "published_at": "2026-12-06T15:48:09+00:00",
+      "deal_score": 51.2
+    },
+    {
+      "deal_key": "title:e9d16a8b2d4f72f4",
+      "asin": null,
+      "title": "Target 40% off Candles: Prices as low as $1.80!",
+      "category": "Home & Kitchen",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/target-circle-candle-offer/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2024/03/Target-Circle-Candle-Offer.jpg",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 1.8,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-05T13:42:00+00:00",
+      "deal_score": 51.0
+    },
+    {
       "deal_key": "title:03b68cdb10cdc6dd",
       "asin": null,
       "title": "Celestial Seasonings White Chocolate Peppermint Tea (20 ct) just $1.71 shipped, plus more!",
@@ -753,22 +593,6 @@
       "discount_pct": 40.0,
       "published_at": "2026-12-04T13:42:00+00:00",
       "deal_score": 51.0
-    },
-    {
-      "deal_key": "title:3bc0e157f2df19c8",
-      "asin": null,
-      "title": "Neutrogena Retinol Face Oil $13 Shipped at Amazon",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/neutrogena-retinol-face-oil-13-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Neutrogena-Rapid-Wrinkle-Repair-Retinol-Face-Oil.jpg",
-      "promo_code": null,
-      "was_price": 18.67,
-      "now_price": 13.0,
-      "discount_pct": 30.4,
-      "published_at": "2026-12-05T16:09:42+00:00",
-      "deal_score": 50.3
     },
     {
       "deal_key": "title:6ade984d1cdd1a9d",
@@ -787,20 +611,20 @@
       "deal_score": 46.8
     },
     {
-      "deal_key": "title:8f30e05de700e654",
+      "deal_key": "title:3bc0e157f2df19c8",
       "asin": null,
-      "title": "7 for $35 Victoria’s Secret Panties | 2 Days Only",
-      "category": "Home & Kitchen",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/victorias-secret-panties-deal/",
+      "title": "Neutrogena Retinol Face Oil $13 Shipped at Amazon",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/neutrogena-retinol-face-oil-13-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Victorias-Secret-Underwear-Panties-840x630.png",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Neutrogena-Rapid-Wrinkle-Repair-Retinol-Face-Oil.jpg",
       "promo_code": null,
-      "was_price": 50.0,
-      "now_price": 35.0,
-      "discount_pct": 30.0,
-      "published_at": "2026-12-05T19:04:59+00:00",
-      "deal_score": 45.1
+      "was_price": 18.67,
+      "now_price": 13.0,
+      "discount_pct": 30.4,
+      "published_at": "2026-12-05T16:09:42+00:00",
+      "deal_score": 46.1
     },
     {
       "deal_key": "title:7baf9612df24c982",
@@ -833,6 +657,22 @@
       "discount_pct": 23.1,
       "published_at": "2026-12-04T17:04:44+00:00",
       "deal_score": 44.9
+    },
+    {
+      "deal_key": "title:8f30e05de700e654",
+      "asin": null,
+      "title": "7 for $35 Victoria’s Secret Panties | 2 Days Only",
+      "category": "Home & Kitchen",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/victorias-secret-panties-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Victorias-Secret-Underwear-Panties-840x630.png",
+      "promo_code": null,
+      "was_price": 50.0,
+      "now_price": 35.0,
+      "discount_pct": 30.0,
+      "published_at": "2026-12-05T19:04:59+00:00",
+      "deal_score": 40.9
     },
     {
       "deal_key": "title:a6f1ccafe721500e",
