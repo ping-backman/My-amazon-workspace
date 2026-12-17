@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-17T06:02:00.090544+00:00",
-  "count": 39,
+  "generated_at": "2026-12-17T13:20:27.552739+00:00",
+  "count": 43,
   "deals": [
+    {
+      "deal_key": "asin:B0F79LJ3LC",
+      "asin": "B0F79LJ3LC",
+      "title": "OLLY Body Lotion Just $1.96 Shipped on Amazon (Reg. $10)",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/olly-body-lotion/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B0F79LJ3LC",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0F79LJ3LC.01._SL500_.jpg",
+      "promo_code": null,
+      "was_price": 10.0,
+      "now_price": 1.96,
+      "discount_pct": 80.4,
+      "published_at": "2026-12-17T13:06:57+00:00",
+      "deal_score": 97.9
+    },
     {
       "deal_key": "title:eff18a30ef3c59a3",
       "asin": null,
@@ -16,7 +32,7 @@
       "now_price": 12.95,
       "discount_pct": 56.8,
       "published_at": "2026-12-17T00:30:00+00:00",
-      "deal_score": 93.1
+      "deal_score": 90.6
     },
     {
       "deal_key": "title:4ed855a060937642",
@@ -32,7 +48,7 @@
       "now_price": 14.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T02:10:00+00:00",
-      "deal_score": 89.6
+      "deal_score": 87.1
     },
     {
       "deal_key": "title:7642432dd20a0e3a",
@@ -48,7 +64,7 @@
       "now_price": 18.99,
       "discount_pct": 52.5,
       "published_at": "2026-12-16T18:24:52+00:00",
-      "deal_score": 88.4
+      "deal_score": 85.9
     },
     {
       "deal_key": "title:36e679ed5c1ec515",
@@ -64,7 +80,7 @@
       "now_price": 19.0,
       "discount_pct": 81.0,
       "published_at": "2026-12-16T13:52:53+00:00",
-      "deal_score": 88.3
+      "deal_score": 85.8
     },
     {
       "deal_key": "title:19f6a68350c0ad7c",
@@ -80,7 +96,7 @@
       "now_price": 29.99,
       "discount_pct": 57.2,
       "published_at": "2026-12-17T02:20:00+00:00",
-      "deal_score": 88.0
+      "deal_score": 85.5
     },
     {
       "deal_key": "title:dae1cd3bfad7860a",
@@ -96,23 +112,7 @@
       "now_price": 10.0,
       "discount_pct": 60.0,
       "published_at": "2026-12-16T11:29:00+00:00",
-      "deal_score": 86.5
-    },
-    {
-      "deal_key": "title:05e03646c988f408",
-      "asin": null,
-      "title": "ZealSea 7-Variety Sheet Face Masks ONLY $6.xx (Reg. $14)",
-      "category": "Home & Kitchen",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/zealsea-face-masks/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/ZealSea-Face-Masks-Skincare-840x630.png",
-      "promo_code": "5TV2M9E1",
-      "was_price": 14.0,
-      "now_price": 6.0,
-      "discount_pct": 57.1,
-      "published_at": "2026-12-16T14:24:43+00:00",
-      "deal_score": 85.8
+      "deal_score": 84.0
     },
     {
       "deal_key": "title:b1589b6af89d1d1c",
@@ -128,7 +128,23 @@
       "now_price": 2.0,
       "discount_pct": 71.4,
       "published_at": "2026-12-16T20:30:00+00:00",
-      "deal_score": 85.5
+      "deal_score": 82.9
+    },
+    {
+      "deal_key": "title:a3d2f3db1b36f723",
+      "asin": null,
+      "title": "Amazon Haul Holiday Sale – Items for 26¢ Each!",
+      "category": "Tech Accessories",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/amazon-haul/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/kendall-with-amazon-boxes-840x630.png",
+      "promo_code": null,
+      "was_price": 3.0,
+      "now_price": 1.0,
+      "discount_pct": 66.7,
+      "published_at": "2026-12-17T12:54:49+00:00",
+      "deal_score": 81.9
     },
     {
       "deal_key": "title:fefedabbed190605",
@@ -144,7 +160,7 @@
       "now_price": 9.0,
       "discount_pct": 69.0,
       "published_at": "2026-12-16T18:54:56+00:00",
-      "deal_score": 83.5
+      "deal_score": 81.0
     },
     {
       "deal_key": "title:6d2f8aed10c6e0bf",
@@ -160,7 +176,23 @@
       "now_price": 29.99,
       "discount_pct": 76.9,
       "published_at": "2026-12-16T21:47:40+00:00",
-      "deal_score": 83.3
+      "deal_score": 80.7
+    },
+    {
+      "deal_key": "title:cb5cdd47021278fd",
+      "asin": null,
+      "title": "Blink Mini 2K+ Compact Plug-in Security Camera 2-Pack for $20 + free shipping",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/products/Blink/Blink-Mini-2-K-Compact-Plug-in-Security-Camera-2-Pack/518652.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1786677953-draftworks_img_tvm05l040kip7pgihgn.jpeg?h=208&w=250",
+      "promo_code": null,
+      "was_price": 50.0,
+      "now_price": 20.0,
+      "discount_pct": 60.0,
+      "published_at": "2026-12-17T08:15:17+00:00",
+      "deal_score": 80.2
     },
     {
       "deal_key": "title:3d345aa04ff26fa5",
@@ -176,7 +208,7 @@
       "now_price": 16.73,
       "discount_pct": 40.2,
       "published_at": "2026-12-16T23:10:00+00:00",
-      "deal_score": 82.7
+      "deal_score": 80.2
     },
     {
       "deal_key": "title:028410199f6334d1",
@@ -192,7 +224,39 @@
       "now_price": 1.8,
       "discount_pct": 82.0,
       "published_at": "2026-12-16T20:31:32+00:00",
-      "deal_score": 82.7
+      "deal_score": 80.1
+    },
+    {
+      "deal_key": "title:e1003154dca455cb",
+      "asin": null,
+      "title": "Gotta Garden Sale at Woot: Up to 82% off + free shipping w/ Prime",
+      "category": "Tech Accessories",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Gotta-Garden-Sale-at-Woot-Up-to-82-off-free-shipping-w-Prime/22512223.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797507358-product-trimmed.jpg?h=210&w=250",
+      "promo_code": null,
+      "was_price": 79.99,
+      "now_price": 25.99,
+      "discount_pct": 67.5,
+      "published_at": "2026-12-17T11:36:05+00:00",
+      "deal_score": 79.9
+    },
+    {
+      "deal_key": "title:3a7341822fe47b18",
+      "asin": null,
+      "title": "First Aid Facial Cleanser $9 Shipped at Amazon",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/first-aid-facial-cleanser-9-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/First-Aid-Beauty-Brighten-Glow-Exfoliating-Gel-Facial-Cleanser.jpg",
+      "promo_code": null,
+      "was_price": 29.0,
+      "now_price": 9.0,
+      "discount_pct": 69.0,
+      "published_at": "2026-12-17T00:52:25+00:00",
+      "deal_score": 79.0
     },
     {
       "deal_key": "title:9f26533e419b8203",
@@ -208,23 +272,7 @@
       "now_price": 23.0,
       "discount_pct": 62.0,
       "published_at": "2026-12-16T22:57:39+00:00",
-      "deal_score": 80.7
-    },
-    {
-      "deal_key": "title:1c221b62e15334cd",
-      "asin": null,
-      "title": "60% Off Hobby Lobby Christmas Sale | Ornaments, Decor, Tableware & More",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/hobby-lobby-christmas/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 1.99,
-      "discount_pct": 60.0,
-      "published_at": "2026-12-16T20:50:00+00:00",
-      "deal_score": 78.8
+      "deal_score": 78.2
     },
     {
       "deal_key": "title:a9bd70f6353796a3",
@@ -240,23 +288,39 @@
       "now_price": 21.99,
       "discount_pct": 68.6,
       "published_at": "2026-12-16T17:41:00+00:00",
-      "deal_score": 78.8
+      "deal_score": 76.3
     },
     {
-      "deal_key": "title:f8db53d1989d41b1",
+      "deal_key": "title:1c221b62e15334cd",
       "asin": null,
-      "title": "Kids Bluetooth Headphones $19 at Amazon",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/kids-bluetooth-headphones-19-at-amazon/",
+      "title": "60% Off Hobby Lobby Christmas Sale | Ornaments, Decor, Tableware & More",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/hobby-lobby-christmas/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/iClever-BTH13-Kids-Bluetooth-Headphones.jpg",
-      "promo_code": "4EHSQ0YN",
-      "was_price": 39.99,
-      "now_price": 19.0,
-      "discount_pct": 52.5,
-      "published_at": "2026-12-15T20:38:51+00:00",
-      "deal_score": 76.8
+      "image_url": null,
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 1.99,
+      "discount_pct": 60.0,
+      "published_at": "2026-12-16T20:50:00+00:00",
+      "deal_score": 76.2
+    },
+    {
+      "deal_key": "title:e46584e5951b96f8",
+      "asin": null,
+      "title": "*HOT* 40% off Casaluna Sheets, Blankets, and Towels! {Today only}",
+      "category": "Home & Kitchen",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/hot-40-off-casaluna-sheets-blankets-and-towels-today-only/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/Bedding-630x623.jpg",
+      "promo_code": null,
+      "was_price": 42.0,
+      "now_price": 18.0,
+      "discount_pct": 57.1,
+      "published_at": "2026-12-17T12:53:36+00:00",
+      "deal_score": 76.1
     },
     {
       "deal_key": "title:930c6cd270b5b414",
@@ -272,55 +336,55 @@
       "now_price": 12.99,
       "discount_pct": 56.7,
       "published_at": "2026-12-16T19:24:56+00:00",
-      "deal_score": 76.3
+      "deal_score": 73.7
     },
     {
-      "deal_key": "title:27166a377af436f0",
+      "deal_key": "title:410e3579434846a7",
       "asin": null,
-      "title": "Women’s Hair Perfume $6.79 Shipped at Amazon",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/womens-hair-perfume-6-60-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/04/Easywell-Womens-Hair-Perfume.jpg",
-      "promo_code": null,
-      "was_price": 23.99,
-      "now_price": 6.79,
-      "discount_pct": 71.7,
-      "published_at": "2026-12-15T20:29:05+00:00",
-      "deal_score": 73.3
-    },
-    {
-      "deal_key": "title:df904068a0f58bed",
-      "asin": null,
-      "title": "Collagen Hair Mask $5.99 Shipped at Amazon",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/collagen-hair-mask-5-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/10/Fadelo-Collagen-Hair-Mask.jpg",
-      "promo_code": null,
-      "was_price": 19.99,
-      "now_price": 5.99,
-      "discount_pct": 70.0,
-      "published_at": "2026-12-15T23:16:52+00:00",
-      "deal_score": 73.2
-    },
-    {
-      "deal_key": "title:b45799d1faf94036",
-      "asin": null,
-      "title": "Dr Teal’s Epsom Salt Magnesium Soak 3lbs Only $4.xx on Amazon",
+      "title": "Adidas Pet Tees $9.80 Shipped – Limited Stock!",
       "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/dr-teals-epsom-salt-amazon/",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/adidas-pet-tees-12-shipped/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/01/Dr-Teals-Epsom-Salt-Magnesium-Soak-840x630.png",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Adidas-Pet-Cali-Tee-1.jpg",
+      "promo_code": "HOLIDAY",
+      "was_price": null,
+      "now_price": 9.8,
+      "discount_pct": 30.0,
+      "published_at": "2026-12-16T21:22:21+00:00",
+      "deal_score": 69.4
+    },
+    {
+      "deal_key": "title:f2cdf93077f1b3ea",
+      "asin": null,
+      "title": "4-in-1 Kids Bathroom Routine Timer for $15 + free shipping w/ Prime",
+      "category": "Everyday Essentials",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/4-in-1-Kids-Bathroom-Routine-Timer-for-15-free-shipping-w-Prime/22512183.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797505465-61qj0klmfal.jpg?h=250&w=250",
       "promo_code": null,
-      "was_price": 9.0,
-      "now_price": 4.0,
-      "discount_pct": 55.6,
-      "published_at": "2026-12-16T15:10:06+00:00",
-      "deal_score": 70.2
+      "was_price": null,
+      "now_price": 15.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-17T11:04:32+00:00",
+      "deal_score": 69.2
+    },
+    {
+      "deal_key": "title:c2c918e443f12fbc",
+      "asin": null,
+      "title": "L’Oreal Hair Care Products $2.49 Each at CVS",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/loreal-hair-care-products-2-49-each-at-cvs/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/04/CVS-Loreal-Elvive-Dream-Lengths-Shampoo-Conditioner-Cart-1c-2021-10-16-1.jpg",
+      "promo_code": null,
+      "was_price": 5.49,
+      "now_price": 2.49,
+      "discount_pct": 54.6,
+      "published_at": "2026-12-16T18:26:58+00:00",
+      "deal_score": 68.2
     },
     {
       "deal_key": "title:c2d19983e2c56fa7",
@@ -336,7 +400,7 @@
       "now_price": 5.95,
       "discount_pct": 65.0,
       "published_at": "2026-12-15T21:57:00+00:00",
-      "deal_score": 69.8
+      "deal_score": 67.2
     },
     {
       "deal_key": "title:82f044d488dd69c8",
@@ -352,7 +416,55 @@
       "now_price": 18.0,
       "discount_pct": 44.0,
       "published_at": "2026-12-16T21:10:05+00:00",
-      "deal_score": 69.3
+      "deal_score": 66.7
+    },
+    {
+      "deal_key": "title:52f40fcbc850df7f",
+      "asin": null,
+      "title": "Eos 50% Off Body Lotions at Amazon ($6.73 Each Shipped!)",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/eos-50-off-body-lotions-at-amazon-6-73-each-shipped/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Eos-24H-Moisture-Shea-Better-Body-Lotion.jpg",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 6.73,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-16T21:33:42+00:00",
+      "deal_score": 66.5
+    },
+    {
+      "deal_key": "asin:B0FX7W6QNB",
+      "asin": "B0FX7W6QNB",
+      "title": "Score Rare Savings on Our Team-Fave medicube Beauty Picks on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/medicube/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B0FX7W6QNB",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0FX7W6QNB.01._SL500_.jpg",
+      "promo_code": null,
+      "was_price": 21.9,
+      "now_price": 15.9,
+      "discount_pct": 27.4,
+      "published_at": "2026-12-17T13:17:00+00:00",
+      "deal_score": 66.4
+    },
+    {
+      "deal_key": "title:94f785ca92770b4a",
+      "asin": null,
+      "title": "Huggies 704-Count Baby Wipes $9 Shipped at Amazon!",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/amazon-huggies-baby-wipes/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/10/Huggies-Unscented-Baby-Wipes-704-Count-at-Amazon.jpg",
+      "promo_code": null,
+      "was_price": 16.97,
+      "now_price": 9.0,
+      "discount_pct": 47.0,
+      "published_at": "2026-12-16T23:12:33+00:00",
+      "deal_score": 65.3
     },
     {
       "deal_key": "title:808d859c0978c872",
@@ -368,7 +480,7 @@
       "now_price": 5.0,
       "discount_pct": 41.1,
       "published_at": "2026-12-16T22:00:00+00:00",
-      "deal_score": 67.9
+      "deal_score": 65.3
     },
     {
       "deal_key": "title:ba3865dfdb4c425a",
@@ -384,7 +496,7 @@
       "now_price": 14.0,
       "discount_pct": 44.0,
       "published_at": "2026-12-16T22:39:01+00:00",
-      "deal_score": 65.8
+      "deal_score": 63.3
     },
     {
       "deal_key": "title:5e84709543923c80",
@@ -400,7 +512,39 @@
       "now_price": 10.0,
       "discount_pct": 47.4,
       "published_at": "2026-12-16T15:29:29+00:00",
-      "deal_score": 65.4
+      "deal_score": 62.8
+    },
+    {
+      "deal_key": "title:16ad67bde3e3cd23",
+      "asin": null,
+      "title": "SkinnyPop 18-Pack Snacks Mix $5.49 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/skinnypop-18-pack-snacks-mix-9-shipped-at-amazon-2/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2025/07/SkinnyPop-Popcorn-Puffs-Variety-Pack.jpg",
+      "promo_code": null,
+      "was_price": 9.99,
+      "now_price": 5.49,
+      "discount_pct": 45.0,
+      "published_at": "2026-12-16T19:10:55+00:00",
+      "deal_score": 62.6
+    },
+    {
+      "deal_key": "title:2082666e975f1f86",
+      "asin": null,
+      "title": "Reese’s Snack Size 25-Count for $5 Shipped at Amazon!",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/reeses-peanut-butter-cups-25-count-for-4-39/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/12/REESES-Milk-Chocolate-Snack-Size-Peanut-Butter-Cups-25-Count.jpg",
+      "promo_code": null,
+      "was_price": 8.49,
+      "now_price": 5.0,
+      "discount_pct": 41.1,
+      "published_at": "2026-12-16T22:50:12+00:00",
+      "deal_score": 61.6
     },
     {
       "deal_key": "title:b0f9a92e7f117718",
@@ -416,7 +560,7 @@
       "now_price": 3.37,
       "discount_pct": 45.1,
       "published_at": "2026-12-16T14:23:00+00:00",
-      "deal_score": 63.6
+      "deal_score": 61.0
     },
     {
       "deal_key": "title:43d456e01203390b",
@@ -432,7 +576,7 @@
       "now_price": 5.1,
       "discount_pct": 43.2,
       "published_at": "2026-12-16T16:49:19+00:00",
-      "deal_score": 63.3
+      "deal_score": 60.7
     },
     {
       "deal_key": "title:9027ba59d5ffdda5",
@@ -448,39 +592,23 @@
       "now_price": 5.49,
       "discount_pct": 40.0,
       "published_at": "2026-12-16T19:26:03+00:00",
-      "deal_score": 62.3
+      "deal_score": 59.7
     },
     {
-      "deal_key": "title:22ed2110b143d5d4",
+      "deal_key": "title:c2cfa47ff77c8b13",
       "asin": null,
-      "title": "Meatmeet Pro Bluetooth Wireless Meat Thermometer w/ 6 Sensors for $30 + free shipping w/ Prime",
-      "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Meatmeet-Pro-Bluetooth-Wireless-Meat-Thermometer-w-6-Sensors-for-30-free-shipping-w-Prime/22509012.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797452304-61oj1pk2_ml.jpg?h=250&w=250",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 30.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-16T20:18:31+00:00",
-      "deal_score": 60.6
-    },
-    {
-      "deal_key": "title:2aadea2cb36f42de",
-      "asin": null,
-      "title": "Arm & Hammer 105-Loads Detergent $4.54 Shipped at Amazon",
-      "category": "Everyday Essentials",
+      "title": "Comfrt SnugglePuff Pillows $39 (Reg $74)",
+      "category": "Home & Kitchen",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/arm-hammer-105-loads-detergent-5-99-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/comfrt-snugglepuff-pillows-39-reg-74/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/11/Arm-Hammer-Sensitive-Skin-105-Loads-Liquid-Laundry-Detergent.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Comfrt-SnugglePuff-Pillow-in-Frosting.jpg",
       "promo_code": null,
-      "was_price": 8.99,
-      "now_price": 4.54,
-      "discount_pct": 49.5,
-      "published_at": "2026-12-15T21:23:25+00:00",
-      "deal_score": 60.3
+      "was_price": 74.0,
+      "now_price": 39.0,
+      "discount_pct": 47.3,
+      "published_at": "2026-12-16T20:34:18+00:00",
+      "deal_score": 58.5
     },
     {
       "deal_key": "title:7426e8695415fa9a",
@@ -496,71 +624,7 @@
       "now_price": 1.58,
       "discount_pct": 40.0,
       "published_at": "2026-12-16T13:01:08+00:00",
-      "deal_score": 60.0
-    },
-    {
-      "deal_key": "title:a21dead7c418c939",
-      "asin": null,
-      "title": "Nabisco Classic Variety Pack 20-Pack $5.92 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/nabisco-classic-variety-pack-20-pack-5-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/12/Nabisco-Classic-Mix-Variety-Pack-on-the-Table.jpg",
-      "promo_code": null,
-      "was_price": 9.86,
-      "now_price": 5.92,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-16T12:31:02+00:00",
-      "deal_score": 59.9
-    },
-    {
-      "deal_key": "title:328267fb6d795ef4",
-      "asin": null,
-      "title": "Welch’s Fruit Snacks 60-Count Variety Pack $8 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/welchs-fruit-snacks-60-count-variety-pack-7-66-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/09/Welchs-Fruit-Snacks-60-Count-Variety-Pack-on-the-Table.jpg",
-      "promo_code": null,
-      "was_price": 13.94,
-      "now_price": 8.0,
-      "discount_pct": 42.6,
-      "published_at": "2026-12-16T05:51:11+00:00",
-      "deal_score": 59.1
-    },
-    {
-      "deal_key": "title:20f2e8cb6009b1fb",
-      "asin": null,
-      "title": "Frito-Lay Snacks 18-Count Variety Pack $6 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/frito-lay-snacks-18-count-variety-pack-6-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Frito-Lay-Classic-Snack-Variety-Pack-18-Count-on-the-Grass.jpg",
-      "promo_code": null,
-      "was_price": 9.99,
-      "now_price": 6.0,
-      "discount_pct": 39.9,
-      "published_at": "2026-12-16T04:30:11+00:00",
-      "deal_score": 57.0
-    },
-    {
-      "deal_key": "title:ac929a2c528bcfbe",
-      "asin": null,
-      "title": "RORRY CharmGo Portable Charger Only $21.xx on Amazon (Reg. $30)",
-      "category": "Tech Accessories",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/rorry-charmgo-portable-chargers/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/RORRY-CharmGo-Portable-Charger-3-in-1--840x630.png",
-      "promo_code": null,
-      "was_price": 30.0,
-      "now_price": 21.0,
-      "discount_pct": 30.0,
-      "published_at": "2026-12-16T14:51:34+00:00",
-      "deal_score": 54.7
+      "deal_score": 57.5
     },
     {
       "deal_key": "asin:B0DK4FDMRM",
@@ -576,7 +640,7 @@
       "now_price": 2.57,
       "discount_pct": 26.6,
       "published_at": "2026-12-16T16:54:09+00:00",
-      "deal_score": 53.4
+      "deal_score": 50.8
     },
     {
       "deal_key": "asin:B00LW1KAYC",
@@ -592,7 +656,7 @@
       "now_price": 4.11,
       "discount_pct": 25.0,
       "published_at": "2026-12-16T18:06:00+00:00",
-      "deal_score": 52.8
+      "deal_score": 50.3
     },
     {
       "deal_key": "title:53cd6e010c5fdd86",
@@ -608,7 +672,7 @@
       "now_price": 8.0,
       "discount_pct": 20.0,
       "published_at": "2026-12-16T23:50:54+00:00",
-      "deal_score": 51.8
+      "deal_score": 49.3
     },
     {
       "deal_key": "title:ae6fb2befc4dba04",
@@ -624,7 +688,7 @@
       "now_price": 14.39,
       "discount_pct": 20.0,
       "published_at": "2026-12-16T17:26:39+00:00",
-      "deal_score": 49.6
+      "deal_score": 47.0
     }
   ]
 }
