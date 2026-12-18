@@ -1,22 +1,38 @@
 {
-  "generated_at": "2026-12-17T22:13:25.505221+00:00",
-  "count": 48,
+  "generated_at": "2026-12-18T05:32:28.577955+00:00",
+  "count": 55,
   "deals": [
     {
-      "deal_key": "title:8c844cc98e0a8553",
+      "deal_key": "title:4c1290e740b06fbb",
       "asin": null,
-      "title": "AI-Powered iPaint Machine Standard Kit for $40 + $15 shipping",
-      "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/AI-Powered-iPaint-Machine-Standard-Kit-for-40-15-shipping/22512596.html?iref=rss-c196",
+      "title": "Bamboo Cutting Board Only $7.49 on Amazon (Reg. $25)",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-astercook-cutting-board/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797525278-draftworks_img_skroh4fii4knaffekbi.jpeg?h=250&w=250",
-      "promo_code": "PAINT160",
-      "was_price": 206.0,
-      "now_price": 40.0,
-      "discount_pct": 80.6,
-      "published_at": "2026-12-17T16:45:30+00:00",
-      "deal_score": 101.1
+      "image_url": null,
+      "promo_code": "3ZD631EN",
+      "was_price": 25.0,
+      "now_price": 7.49,
+      "discount_pct": 70.0,
+      "published_at": "2026-12-17T22:20:00+00:00",
+      "deal_score": 100.5
+    },
+    {
+      "deal_key": "asin:B01EMYW7BY",
+      "asin": "B01EMYW7BY",
+      "title": "Neutrogena Makeup Remover Wipes 7-Count Only $1 Shipped on Amazon (Easy Stocking Stuffer!)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/neutrogena-makeup-remover/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B01EMYW7BY",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B01EMYW7BY.01._SL500_.jpg",
+      "promo_code": null,
+      "was_price": 3.29,
+      "now_price": 1.0,
+      "discount_pct": 69.6,
+      "published_at": "2026-12-18T04:40:00+00:00",
+      "deal_score": 91.5
     },
     {
       "deal_key": "title:cc5fb1f8db426b38",
@@ -32,23 +48,7 @@
       "now_price": 7.99,
       "discount_pct": 60.1,
       "published_at": "2026-12-17T19:28:00+00:00",
-      "deal_score": 92.1
-    },
-    {
-      "deal_key": "title:a316419dd2ff3f43",
-      "asin": null,
-      "title": "OLLY Body Lotion Just $1.96 Shipped on Amazon (Reg. $10)",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/olly-body-lotion/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 10.0,
-      "now_price": 1.96,
-      "discount_pct": 80.4,
-      "published_at": "2026-12-17T13:06:57+00:00",
-      "deal_score": 90.8
+      "deal_score": 89.5
     },
     {
       "deal_key": "title:8ff30871b856c9c4",
@@ -64,7 +64,7 @@
       "now_price": 21.99,
       "discount_pct": 75.6,
       "published_at": "2026-12-17T18:42:00+00:00",
-      "deal_score": 90.1
+      "deal_score": 87.6
     },
     {
       "deal_key": "title:644953d30c4f26a6",
@@ -80,7 +80,7 @@
       "now_price": 9.0,
       "discount_pct": 82.0,
       "published_at": "2026-12-17T14:09:52+00:00",
-      "deal_score": 87.2
+      "deal_score": 84.6
     },
     {
       "deal_key": "title:8c33021c3bb434ae",
@@ -96,7 +96,7 @@
       "now_price": 10.0,
       "discount_pct": 74.4,
       "published_at": "2026-12-17T21:02:00+00:00",
-      "deal_score": 86.2
+      "deal_score": 83.7
     },
     {
       "deal_key": "title:1f480beddd226e02",
@@ -112,7 +112,23 @@
       "now_price": 3.0,
       "discount_pct": 67.7,
       "published_at": "2026-12-17T20:20:00+00:00",
-      "deal_score": 86.0
+      "deal_score": 83.4
+    },
+    {
+      "deal_key": "title:5fcc5679be21d9d9",
+      "asin": null,
+      "title": "Under Cabinet Motion Lights 6-Pack w/ Charging Station Just $23.99 Shipped on Amazon",
+      "category": "Tech Accessories",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/under-cabinet-lighting/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "JXNAD04C",
+      "was_price": 39.99,
+      "now_price": 23.99,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "deal_score": 82.7
     },
     {
       "deal_key": "title:839a9fe605829b15",
@@ -128,39 +144,23 @@
       "now_price": 28.0,
       "discount_pct": 89.9,
       "published_at": "2026-12-17T19:38:01+00:00",
-      "deal_score": 83.1
+      "deal_score": 80.5
     },
     {
-      "deal_key": "title:343e663754ccb028",
+      "deal_key": "title:ac41e638372972d3",
       "asin": null,
-      "title": "Rechargeable Cordless Water Dental Flosser From $7.99 (Reg $43!)",
-      "category": "Tech Accessories",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/water-flossers/",
+      "title": "Charmin Toilet Paper 18 Mega Rolls $7 at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/charmin-toilet-paper-18-rolls-7-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2025/12/COSLUS-Water-Flosser-150x150.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Charmin-Toilet-Paper-18-Rolls.jpg",
       "promo_code": null,
-      "was_price": 43.0,
-      "now_price": 7.99,
-      "discount_pct": 81.4,
-      "published_at": "2026-12-17T13:29:05+00:00",
-      "deal_score": 82.9
-    },
-    {
-      "deal_key": "title:19f6a68350c0ad7c",
-      "asin": null,
-      "title": "XL Power Tool Organizer Just $29.99 Shipped on Amazon (Reg. $70)",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/wall-mounted-storage-tool-organizer/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "NV4CPARV",
-      "was_price": 70.0,
-      "now_price": 29.99,
-      "discount_pct": 57.2,
-      "published_at": "2026-12-17T02:20:00+00:00",
-      "deal_score": 82.4
+      "was_price": 22.47,
+      "now_price": 7.0,
+      "discount_pct": 68.8,
+      "published_at": "2026-12-17T13:58:58+00:00",
+      "deal_score": 77.8
     },
     {
       "deal_key": "title:248b9faa327fd03b",
@@ -176,23 +176,7 @@
       "now_price": 7.0,
       "discount_pct": 68.2,
       "published_at": "2026-12-17T13:53:37+00:00",
-      "deal_score": 80.0
-    },
-    {
-      "deal_key": "asin:B0FF1LFVVD",
-      "asin": "B0FF1LFVVD",
-      "title": "Cute Animal Magnetic Letters 78-Piece Set Just $6.99 Shipped w/ Amazon Prime",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/jupitearth-animal-magnetic-letters/",
-      "canonical_amazon_url": "https://www.amazon.com/dp/B0FF1LFVVD",
-      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0FF1LFVVD.01._SL500_.jpg",
-      "promo_code": null,
-      "was_price": 13.99,
-      "now_price": 6.99,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-17T21:55:00+00:00",
-      "deal_score": 79.9
+      "deal_score": 77.4
     },
     {
       "deal_key": "title:2aa6851bc926e094",
@@ -208,7 +192,7 @@
       "now_price": 3.0,
       "discount_pct": 66.7,
       "published_at": "2026-12-17T15:44:09+00:00",
-      "deal_score": 79.8
+      "deal_score": 77.2
     },
     {
       "deal_key": "title:c25a1f6fe1e6da71",
@@ -224,7 +208,23 @@
       "now_price": 9.6,
       "discount_pct": 60.0,
       "published_at": "2026-12-17T15:31:01+00:00",
-      "deal_score": 79.7
+      "deal_score": 77.1
+    },
+    {
+      "deal_key": "title:5941b5b1b5581739",
+      "asin": null,
+      "title": "17\" Heavy Duty Roasting Pan with Rack for $36 + free shipping",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/17-Heavy-Duty-Roasting-Pan-with-Rack-for-36-free-shipping/22501040.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797271969-draftworks_img_4afeaa0oon3g9kicbdk.jpeg?h=250&w=250",
+      "promo_code": "XOTXGIK5",
+      "was_price": 60.0,
+      "now_price": 36.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-17T22:58:54+00:00",
+      "deal_score": 76.7
     },
     {
       "deal_key": "title:a3d2f3db1b36f723",
@@ -240,7 +240,7 @@
       "now_price": 1.0,
       "discount_pct": 66.7,
       "published_at": "2026-12-17T12:54:49+00:00",
-      "deal_score": 78.8
+      "deal_score": 76.2
     },
     {
       "deal_key": "title:7a8d438812d7c69f",
@@ -256,7 +256,23 @@
       "now_price": 9.97,
       "discount_pct": 30.0,
       "published_at": "2026-12-17T20:45:00+00:00",
-      "deal_score": 78.5
+      "deal_score": 75.9
+    },
+    {
+      "deal_key": "title:c599f22eba1753e4",
+      "asin": null,
+      "title": "Bosch 1/4-in Cordless Screwdriver just $24.98 shipped (Reg. $60!)",
+      "category": "Tech Accessories",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/bosch-cordless-screwdriver-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/Bosch-4-volt-1_4-in-Cordless-Screwdriver.jpg",
+      "promo_code": null,
+      "was_price": 60.0,
+      "now_price": 24.98,
+      "discount_pct": 58.4,
+      "published_at": "2026-12-17T20:29:56+00:00",
+      "deal_score": 73.9
     },
     {
       "deal_key": "title:45ffd0a88b30ae2f",
@@ -272,7 +288,7 @@
       "now_price": 17.0,
       "discount_pct": 51.4,
       "published_at": "2026-12-17T20:54:26+00:00",
-      "deal_score": 76.4
+      "deal_score": 73.8
     },
     {
       "deal_key": "title:2c73eb9f51b84624",
@@ -288,7 +304,7 @@
       "now_price": 12.0,
       "discount_pct": 53.8,
       "published_at": "2026-12-17T15:52:00+00:00",
-      "deal_score": 76.1
+      "deal_score": 73.5
     },
     {
       "deal_key": "title:3a7341822fe47b18",
@@ -304,7 +320,23 @@
       "now_price": 9.0,
       "discount_pct": 69.0,
       "published_at": "2026-12-17T00:52:25+00:00",
-      "deal_score": 75.9
+      "deal_score": 73.4
+    },
+    {
+      "deal_key": "title:745545780ad0d859",
+      "asin": null,
+      "title": "Cute Animal Magnetic Letters 78-Piece Set Just $6.99 Shipped w/ Amazon Prime",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/jupitearth-animal-magnetic-letters/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 13.99,
+      "now_price": 6.99,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-17T21:55:00+00:00",
+      "deal_score": 73.3
     },
     {
       "deal_key": "title:7cbce908dcdfb709",
@@ -320,7 +352,7 @@
       "now_price": 31.0,
       "discount_pct": 45.6,
       "published_at": "2026-12-17T14:52:54+00:00",
-      "deal_score": 75.8
+      "deal_score": 73.2
     },
     {
       "deal_key": "title:de6671a36233fbac",
@@ -336,23 +368,23 @@
       "now_price": 5.99,
       "discount_pct": 40.0,
       "published_at": "2026-12-17T04:20:04+00:00",
-      "deal_score": 74.7
+      "deal_score": 72.2
     },
     {
-      "deal_key": "title:f3117e883ae6a026",
+      "deal_key": "title:dda955afd3abdc6d",
       "asin": null,
-      "title": "Sol de Janeiro Limited Cheirosa Body Mist Only $11.xx on Amazon (Reg. $26)",
-      "category": "Beauty",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/sol-de-janeiro-amazon/",
+      "title": "Huggies 99% Pure Water Wipes 504-Count Just $12 Shipped on Amazon (Reg. $22)",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-huggies-wipes/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Sol-de-Janeiro-Mist-840x630.png",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 26.0,
-      "now_price": 11.0,
-      "discount_pct": 57.7,
-      "published_at": "2026-12-17T14:21:27+00:00",
-      "deal_score": 73.9
+      "was_price": 22.0,
+      "now_price": 12.0,
+      "discount_pct": 45.5,
+      "published_at": "2026-12-18T01:00:00+00:00",
+      "deal_score": 71.7
     },
     {
       "deal_key": "title:e46584e5951b96f8",
@@ -368,7 +400,23 @@
       "now_price": 18.0,
       "discount_pct": 57.1,
       "published_at": "2026-12-17T15:15:36+00:00",
-      "deal_score": 73.8
+      "deal_score": 71.3
+    },
+    {
+      "deal_key": "title:f3117e883ae6a026",
+      "asin": null,
+      "title": "Sol de Janeiro Limited Cheirosa Body Mist Only $11.xx on Amazon (Reg. $26)",
+      "category": "Beauty",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/sol-de-janeiro-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Sol-de-Janeiro-Mist-840x630.png",
+      "promo_code": null,
+      "was_price": 26.0,
+      "now_price": 11.0,
+      "discount_pct": 57.7,
+      "published_at": "2026-12-17T14:21:27+00:00",
+      "deal_score": 71.3
     },
     {
       "deal_key": "title:3cf966be487340d8",
@@ -384,7 +432,7 @@
       "now_price": 10.0,
       "discount_pct": 61.5,
       "published_at": "2026-12-17T16:02:36+00:00",
-      "deal_score": 72.7
+      "deal_score": 70.2
     },
     {
       "deal_key": "title:d688a4e74ab98669",
@@ -400,7 +448,55 @@
       "now_price": 30.0,
       "discount_pct": 70.0,
       "published_at": "2026-12-17T17:47:36+00:00",
-      "deal_score": 72.5
+      "deal_score": 69.9
+    },
+    {
+      "deal_key": "title:86da4746c4145968",
+      "asin": null,
+      "title": "*HOT* Bath & Body Works: $2 Hand Sanitizers, $3 Mini Body Care, and $4 Lip Care!",
+      "category": "Everyday Essentials",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/bath-body-works-gifts-today/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2025/12/Bath-Body-stocking-stuffers-630x763.jpg",
+      "promo_code": null,
+      "was_price": 4.0,
+      "now_price": 2.0,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-17T21:59:00+00:00",
+      "deal_score": 69.4
+    },
+    {
+      "deal_key": "title:d92912d943f95a84",
+      "asin": null,
+      "title": "TWO Rorry PalmGo Portable Power Banks for just $14.99 each, shipped!",
+      "category": "Tech Accessories",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/rorry-palmgo-portable-power-banks-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/RORRY-PalmGo-Portable-Charger-Power-Bank.jpg",
+      "promo_code": null,
+      "was_price": 29.99,
+      "now_price": 14.99,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-17T21:41:13+00:00",
+      "deal_score": 69.3
+    },
+    {
+      "deal_key": "title:e9dd5d2cdbdf584b",
+      "asin": null,
+      "title": "Oreo Lovers Variety Pack Cookies & Snack Cakes 20-Pack for $5.92 via Sub & Save + free shipping w/ Prime",
+      "category": "Everyday Essentials",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Oreo-Lovers-Variety-Pack-Cookies-Snack-Cakes-20-Pack-for-5-92-via-Sub-Save-free-shipping-w-Prime/22513143.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797557047-81in3isee9l-sl1500.jpg?h=250&w=189",
+      "promo_code": null,
+      "was_price": 10.0,
+      "now_price": 5.92,
+      "discount_pct": 40.8,
+      "published_at": "2026-12-18T01:24:13+00:00",
+      "deal_score": 69.0
     },
     {
       "deal_key": "title:41d0e8a0df22d966",
@@ -416,7 +512,7 @@
       "now_price": 5.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T20:42:58+00:00",
-      "deal_score": 71.5
+      "deal_score": 68.9
     },
     {
       "deal_key": "title:a926455430e9701d",
@@ -432,23 +528,7 @@
       "now_price": 14.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T18:35:59+00:00",
-      "deal_score": 70.7
-    },
-    {
-      "deal_key": "title:d92912d943f95a84",
-      "asin": null,
-      "title": "TWO Rorry PalmGo Portable Power Banks for just $14.99 each, shipped!",
-      "category": "Tech Accessories",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/rorry-palmgo-portable-power-banks-deal/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/RORRY-PalmGo-Portable-Charger-Power-Bank.jpg",
-      "promo_code": null,
-      "was_price": 29.99,
-      "now_price": 14.99,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-17T17:41:13+00:00",
-      "deal_score": 70.4
+      "deal_score": 68.2
     },
     {
       "deal_key": "title:f4d79371f30a9c60",
@@ -464,23 +544,23 @@
       "now_price": 9.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T17:25:46+00:00",
-      "deal_score": 70.3
+      "deal_score": 67.8
     },
     {
-      "deal_key": "title:df0dae479b2b4b9e",
+      "deal_key": "title:f4006c37437ce938",
       "asin": null,
-      "title": "Dreamegg D11 Max Portable White Noise Machine for $19 + free shipping w/ Prime",
-      "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/products/Dreamegg/Dreamegg-D11-Max-Portable-White-Noise-Machine/573558.html?iref=rss-c196",
+      "title": "Degree Women’s Deodorant 4-Pack for $7.94 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/degree-womens-deodorant-4-pack-for-11-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797526409-71il67mwk-l.jpg?h=250&w=250",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/02/Degree-Womens-Deodorant-Sticks-4-Pack-on-a-Table.jpg",
       "promo_code": null,
-      "was_price": 33.0,
-      "now_price": 19.0,
-      "discount_pct": 42.4,
-      "published_at": "2026-12-17T17:13:01+00:00",
-      "deal_score": 69.7
+      "was_price": 15.88,
+      "now_price": 7.94,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-17T16:15:17+00:00",
+      "deal_score": 67.4
     },
     {
       "deal_key": "title:4a122f6676f7361e",
@@ -496,7 +576,7 @@
       "now_price": 10.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T15:24:59+00:00",
-      "deal_score": 69.6
+      "deal_score": 67.1
     },
     {
       "deal_key": "title:f0727be88c6b993d",
@@ -512,23 +592,7 @@
       "now_price": 30.0,
       "discount_pct": 65.1,
       "published_at": "2026-12-17T17:02:52+00:00",
-      "deal_score": 69.3
-    },
-    {
-      "deal_key": "title:86da4746c4145968",
-      "asin": null,
-      "title": "*HOT* Bath & Body Works: $2 Hand Sanitizers, $3 Mini Body Care, and $4 Lip Care!",
-      "category": "Everyday Essentials",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/bath-body-works-gifts-today/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2025/12/Bath-Body-stocking-stuffers-630x763.jpg",
-      "promo_code": null,
-      "was_price": 4.0,
-      "now_price": 2.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-17T14:17:00+00:00",
-      "deal_score": 69.2
+      "deal_score": 66.7
     },
     {
       "deal_key": "title:004a5d39f9b2c846",
@@ -544,7 +608,55 @@
       "now_price": 4.99,
       "discount_pct": 56.0,
       "published_at": "2026-12-17T03:38:15+00:00",
-      "deal_score": 69.1
+      "deal_score": 66.5
+    },
+    {
+      "deal_key": "title:2b4c80017ea06298",
+      "asin": null,
+      "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/scott-toilet-paper/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 16.99,
+      "now_price": 11.0,
+      "discount_pct": 35.3,
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "deal_score": 65.2
+    },
+    {
+      "deal_key": "title:339f2ac495a7d561",
+      "asin": null,
+      "title": "HydroJug x Anthropologie 32-Ounce Water Bottle $27",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/hydrojug-x-anthropologie-32-ounce-water-bottle-27/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/HydroJug-x-Anthropologie-32-Ounce-Traveler-Water-Bottle.jpg",
+      "promo_code": "HOLIDAY",
+      "was_price": 39.99,
+      "now_price": 27.0,
+      "discount_pct": 32.5,
+      "published_at": "2026-12-17T14:12:07+00:00",
+      "deal_score": 65.1
+    },
+    {
+      "deal_key": "title:96485e29b810e36d",
+      "asin": null,
+      "title": "Metal Kitchen Shears 3-Pack Only $9.98 on Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/metal-kitchen-shears/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 14.99,
+      "now_price": 9.98,
+      "discount_pct": 33.4,
+      "published_at": "2026-12-18T02:20:00+00:00",
+      "deal_score": 64.9
     },
     {
       "deal_key": "title:410e3579434846a7",
@@ -560,7 +672,7 @@
       "now_price": 9.8,
       "discount_pct": 30.0,
       "published_at": "2026-12-16T21:22:21+00:00",
-      "deal_score": 66.3
+      "deal_score": 63.7
     },
     {
       "deal_key": "title:f5979973690134b8",
@@ -576,23 +688,7 @@
       "now_price": 3.0,
       "discount_pct": 49.9,
       "published_at": "2026-12-17T03:59:09+00:00",
-      "deal_score": 65.6
-    },
-    {
-      "deal_key": "title:c2c918e443f12fbc",
-      "asin": null,
-      "title": "L’Oreal Hair Care Products $2.49 Each at CVS",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/loreal-hair-care-products-2-49-each-at-cvs/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/04/CVS-Loreal-Elvive-Dream-Lengths-Shampoo-Conditioner-Cart-1c-2021-10-16-1.jpg",
-      "promo_code": null,
-      "was_price": 5.49,
-      "now_price": 2.49,
-      "discount_pct": 54.6,
-      "published_at": "2026-12-16T18:26:58+00:00",
-      "deal_score": 65.0
+      "deal_score": 63.0
     },
     {
       "deal_key": "title:6d8ca7053e2a9300",
@@ -608,7 +704,23 @@
       "now_price": 29.0,
       "discount_pct": 42.0,
       "published_at": "2026-12-17T18:04:49+00:00",
-      "deal_score": 63.8
+      "deal_score": 61.2
+    },
+    {
+      "deal_key": "title:d7924be3104563fe",
+      "asin": null,
+      "title": "Cinnamon Dental Floss Just 95¢ Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/gurunanda-dental-floss/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 1.35,
+      "now_price": 1.0,
+      "discount_pct": 25.9,
+      "published_at": "2026-12-18T04:00:00+00:00",
+      "deal_score": 61.0
     },
     {
       "deal_key": "title:52f40fcbc850df7f",
@@ -624,7 +736,23 @@
       "now_price": 6.73,
       "discount_pct": 50.0,
       "published_at": "2026-12-16T21:33:42+00:00",
-      "deal_score": 63.4
+      "deal_score": 60.8
+    },
+    {
+      "deal_key": "title:692a66c2c02bc9fd",
+      "asin": null,
+      "title": "Quilted Northern Toilet Paper 24 Mega Rolls $15 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/quilted-northern-toilet-paper-24-mega-rolls-15-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Quilted-Northern-Toilet-Paper-24-Mega-Rolls-On-Bathroom-Table.jpg",
+      "promo_code": null,
+      "was_price": 25.42,
+      "now_price": 15.0,
+      "discount_pct": 41.0,
+      "published_at": "2026-12-17T12:32:28+00:00",
+      "deal_score": 60.7
     },
     {
       "deal_key": "title:9026e840a93d10a1",
@@ -640,39 +768,7 @@
       "now_price": 29.95,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T13:57:00+00:00",
-      "deal_score": 63.1
-    },
-    {
-      "deal_key": "title:94f785ca92770b4a",
-      "asin": null,
-      "title": "Huggies 704-Count Baby Wipes $9 Shipped at Amazon!",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/amazon-huggies-baby-wipes/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/10/Huggies-Unscented-Baby-Wipes-704-Count-at-Amazon.jpg",
-      "promo_code": null,
-      "was_price": 16.97,
-      "now_price": 9.0,
-      "discount_pct": 47.0,
-      "published_at": "2026-12-16T23:12:33+00:00",
-      "deal_score": 62.1
-    },
-    {
-      "deal_key": "title:16ad67bde3e3cd23",
-      "asin": null,
-      "title": "SkinnyPop 18-Pack Snacks Mix $5.49 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/skinnypop-18-pack-snacks-mix-9-shipped-at-amazon-2/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2025/07/SkinnyPop-Popcorn-Puffs-Variety-Pack.jpg",
-      "promo_code": null,
-      "was_price": 9.99,
-      "now_price": 5.49,
-      "discount_pct": 45.0,
-      "published_at": "2026-12-16T19:10:55+00:00",
-      "deal_score": 59.5
+      "deal_score": 60.5
     },
     {
       "deal_key": "title:2082666e975f1f86",
@@ -688,7 +784,7 @@
       "now_price": 5.0,
       "discount_pct": 41.1,
       "published_at": "2026-12-16T22:50:12+00:00",
-      "deal_score": 58.5
+      "deal_score": 55.9
     },
     {
       "deal_key": "title:1fe070b3f6c64aa9",
@@ -704,7 +800,7 @@
       "now_price": 20.0,
       "discount_pct": 23.1,
       "published_at": "2026-12-17T17:54:28+00:00",
-      "deal_score": 58.4
+      "deal_score": 55.8
     },
     {
       "deal_key": "title:9027ba59d5ffdda5",
@@ -720,7 +816,7 @@
       "now_price": 5.49,
       "discount_pct": 40.0,
       "published_at": "2026-12-16T19:26:03+00:00",
-      "deal_score": 56.6
+      "deal_score": 54.1
     },
     {
       "deal_key": "title:c2cfa47ff77c8b13",
@@ -736,7 +832,23 @@
       "now_price": 39.0,
       "discount_pct": 47.3,
       "published_at": "2026-12-16T20:34:18+00:00",
-      "deal_score": 55.4
+      "deal_score": 52.8
+    },
+    {
+      "deal_key": "title:953f8e9361abd9b1",
+      "asin": null,
+      "title": "Rare Price Drop on Collin’s Favorite Poop Pills (Must-Have for Travel Constipation)",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-dr-schulze-colon-cleanse/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 34.0,
+      "now_price": 27.2,
+      "discount_pct": 20.0,
+      "published_at": "2026-12-18T02:50:00+00:00",
+      "deal_score": 51.1
     },
     {
       "deal_key": "title:a232105c90cb26f6",
@@ -752,7 +864,7 @@
       "now_price": 35.0,
       "discount_pct": 41.7,
       "published_at": "2026-12-17T01:18:39+00:00",
-      "deal_score": 53.7
+      "deal_score": 51.1
     },
     {
       "deal_key": "asin:B0FSPHXKF2",
@@ -768,7 +880,7 @@
       "now_price": 3.29,
       "discount_pct": 21.3,
       "published_at": "2026-12-17T18:06:00+00:00",
-      "deal_score": 53.3
+      "deal_score": 50.8
     }
   ]
 }
