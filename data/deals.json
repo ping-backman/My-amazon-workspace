@@ -1,54 +1,38 @@
 {
-  "generated_at": "2026-12-18T22:08:04.336965+00:00",
-  "count": 63,
+  "generated_at": "2026-12-19T05:23:42.074081+00:00",
+  "count": 58,
   "deals": [
     {
-      "deal_key": "asin:B0CL73Z3WC",
-      "asin": "B0CL73Z3WC",
+      "deal_key": "title:d053657276d5fabb",
+      "asin": null,
+      "title": "Highly-Rated Makeup Sponge 5-Pack Only $3 Shipped on Amazon",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/beakey-makeup-sponges/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "F8GSN4BZ",
+      "was_price": 7.99,
+      "now_price": 3.0,
+      "discount_pct": 62.5,
+      "published_at": "2026-12-19T01:10:00+00:00",
+      "deal_score": 97.0
+    },
+    {
+      "deal_key": "title:b611b506e864ca6a",
+      "asin": null,
       "title": "Initial Tote Bag 3-Piece Set Just $12.99 on Amazon (Regularly $36)",
       "category": "Beauty",
       "source_feed": "Hip2Save",
       "source_url": "https://hip2save.com/deals/initial-canvas-tote/",
-      "canonical_amazon_url": "https://www.amazon.com/dp/B0CL73Z3WC",
-      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0CL73Z3WC.01._SL500_.jpg",
+      "canonical_amazon_url": null,
+      "image_url": null,
       "promo_code": "B177P09K",
       "was_price": 36.0,
       "now_price": 12.99,
       "discount_pct": 63.9,
       "published_at": "2026-12-18T21:20:00+00:00",
-      "deal_score": 103.1
-    },
-    {
-      "deal_key": "title:44adfc233a18b04f",
-      "asin": null,
-      "title": "Linens & Hutch Plush Ruched Throw Blanket ONLY $40 Shipped (Reg. $169)",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/linens-and-hutch-blanket/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "HIPTHROW",
-      "was_price": 169.0,
-      "now_price": 40.0,
-      "discount_pct": 76.3,
-      "published_at": "2026-12-18T15:15:16+00:00",
-      "deal_score": 98.4
-    },
-    {
-      "deal_key": "title:0075c4752f1e32ed",
-      "asin": null,
-      "title": "Up to 85% Off Disney Cookware on NordstromRack.com | 6-Piece Baking Set Just $23.60",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/disney-farberware-cookware/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 23.6,
-      "discount_pct": 85.0,
-      "published_at": "2026-12-18T18:47:37+00:00",
-      "deal_score": 92.8
+      "deal_score": 96.5
     },
     {
       "deal_key": "title:7d2fe95c2c2b1c44",
@@ -63,8 +47,24 @@
       "was_price": 50.0,
       "now_price": 5.0,
       "discount_pct": 90.0,
-      "published_at": "2026-12-18T16:30:00+00:00",
-      "deal_score": 92.0
+      "published_at": "2026-12-18T22:32:00+00:00",
+      "deal_score": 91.6
+    },
+    {
+      "deal_key": "title:8ff30871b856c9c4",
+      "asin": null,
+      "title": "WOW! This Ralph Lauren Blanket in ANY Size Is Only $21.99 (Over 1,500 5-Star Reviews!)",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/ralph-lauren-blanket/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 90.0,
+      "now_price": 21.99,
+      "discount_pct": 75.6,
+      "published_at": "2026-12-18T23:00:00+00:00",
+      "deal_score": 89.1
     },
     {
       "deal_key": "title:ad1d624bba43d2ca",
@@ -80,7 +80,23 @@
       "now_price": 8.0,
       "discount_pct": 52.8,
       "published_at": "2026-12-18T18:08:58+00:00",
-      "deal_score": 91.3
+      "deal_score": 88.7
+    },
+    {
+      "deal_key": "title:98686b138d88d559",
+      "asin": null,
+      "title": "Score Stackable Savings on Grinch Gain Laundry Detergent on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/grinch-gain-laundry-detergent/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 20.0,
+      "now_price": 5.0,
+      "discount_pct": 75.0,
+      "published_at": "2026-12-18T22:20:00+00:00",
+      "deal_score": 88.5
     },
     {
       "deal_key": "title:b570e42bd1f918ab",
@@ -96,7 +112,7 @@
       "now_price": 9.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T17:29:00+00:00",
-      "deal_score": 89.4
+      "deal_score": 86.8
     },
     {
       "deal_key": "title:a1dbc6fe668965cd",
@@ -112,23 +128,7 @@
       "now_price": 18.0,
       "discount_pct": 51.4,
       "published_at": "2026-12-18T15:06:43+00:00",
-      "deal_score": 89.4
-    },
-    {
-      "deal_key": "asin:B0FWWBX4MD",
-      "asin": "B0FWWBX4MD",
-      "title": "Plush Bathtub Pillow Just $16.73 on Amazon (Reg. $28)",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/bath-tub-pillow/",
-      "canonical_amazon_url": "https://www.amazon.com/dp/B0FWWBX4MD",
-      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0FWWBX4MD.01._SL500_.jpg",
-      "promo_code": "TGF5AI4Q",
-      "was_price": 28.0,
-      "now_price": 16.73,
-      "discount_pct": 40.2,
-      "published_at": "2026-12-18T22:00:00+00:00",
-      "deal_score": 89.1
+      "deal_score": 86.8
     },
     {
       "deal_key": "title:0bc0cc3626383d48",
@@ -144,7 +144,7 @@
       "now_price": 6.0,
       "discount_pct": 80.0,
       "published_at": "2026-12-18T16:43:40+00:00",
-      "deal_score": 88.1
+      "deal_score": 85.6
     },
     {
       "deal_key": "title:48f082e8c5c63899",
@@ -160,7 +160,7 @@
       "now_price": 18.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T13:33:53+00:00",
-      "deal_score": 88.0
+      "deal_score": 85.5
     },
     {
       "deal_key": "title:f7eefa11a385cafa",
@@ -176,7 +176,7 @@
       "now_price": 14.84,
       "discount_pct": 45.0,
       "published_at": "2026-12-18T18:00:08+00:00",
-      "deal_score": 86.6
+      "deal_score": 84.0
     },
     {
       "deal_key": "title:d772f87a41225d80",
@@ -192,7 +192,7 @@
       "now_price": 40.0,
       "discount_pct": 57.0,
       "published_at": "2026-12-18T13:34:24+00:00",
-      "deal_score": 86.2
+      "deal_score": 83.7
     },
     {
       "deal_key": "title:aa9e9afb7937ef8a",
@@ -208,7 +208,23 @@
       "now_price": 2.0,
       "discount_pct": 72.0,
       "published_at": "2026-12-18T11:13:39+00:00",
-      "deal_score": 85.4
+      "deal_score": 82.8
+    },
+    {
+      "deal_key": "title:3d345aa04ff26fa5",
+      "asin": null,
+      "title": "Plush Bathtub Pillow Just $16.73 on Amazon (Reg. $28)",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/bath-tub-pillow/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "TGF5AI4Q",
+      "was_price": 28.0,
+      "now_price": 16.73,
+      "discount_pct": 40.2,
+      "published_at": "2026-12-18T22:00:00+00:00",
+      "deal_score": 82.5
     },
     {
       "deal_key": "title:f4f4dba1678800e8",
@@ -224,23 +240,7 @@
       "now_price": 5.0,
       "discount_pct": 75.0,
       "published_at": "2026-12-18T16:09:09+00:00",
-      "deal_score": 84.9
-    },
-    {
-      "deal_key": "title:cc5fb1f8db426b38",
-      "asin": null,
-      "title": "MAREE Retinol Under Eye Brightener Stick only $7.99 shipped (Reg. $20!), plus more!",
-      "category": "Beauty",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/maree-retinol-under-eye-brightener-stick-deal/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/MAREE-Retinol-Under-Eye-Brightener-Stick-630x650.jpg",
-      "promo_code": "MARSAVING20",
-      "was_price": 20.0,
-      "now_price": 7.99,
-      "discount_pct": 60.1,
-      "published_at": "2026-12-17T19:28:00+00:00",
-      "deal_score": 83.7
+      "deal_score": 82.4
     },
     {
       "deal_key": "title:0bc80f6ce2f86555",
@@ -256,7 +256,7 @@
       "now_price": 9.0,
       "discount_pct": 71.0,
       "published_at": "2026-12-18T15:08:49+00:00",
-      "deal_score": 82.2
+      "deal_score": 79.6
     },
     {
       "deal_key": "title:da9448604af4735a",
@@ -271,24 +271,8 @@
       "was_price": 10.0,
       "now_price": 3.31,
       "discount_pct": 66.9,
-      "published_at": "2026-12-18T22:07:35+00:00",
-      "deal_score": 82.1
-    },
-    {
-      "deal_key": "title:e8e510103d080f0f",
-      "asin": null,
-      "title": "Neutrogena Makeup Remover Wipes 7-Count Only $1 Shipped on Amazon (Easy Stocking Stuffer!)",
-      "category": "Beauty",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/neutrogena-makeup-remover/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 3.29,
-      "now_price": 1.0,
-      "discount_pct": 69.6,
-      "published_at": "2026-12-18T04:40:00+00:00",
-      "deal_score": 81.6
+      "published_at": "2026-12-18T20:59:00+00:00",
+      "deal_score": 79.2
     },
     {
       "deal_key": "title:bbefe05f71fd3bc6",
@@ -304,7 +288,7 @@
       "now_price": 25.0,
       "discount_pct": 74.5,
       "published_at": "2026-12-18T18:12:34+00:00",
-      "deal_score": 81.3
+      "deal_score": 78.8
     },
     {
       "deal_key": "title:026575148b602a9c",
@@ -320,7 +304,7 @@
       "now_price": 15.0,
       "discount_pct": 44.4,
       "published_at": "2026-12-18T15:23:33+00:00",
-      "deal_score": 81.3
+      "deal_score": 78.7
     },
     {
       "deal_key": "title:b94589de19acb7bc",
@@ -336,7 +320,7 @@
       "now_price": 6.5,
       "discount_pct": 35.0,
       "published_at": "2026-12-18T17:55:51+00:00",
-      "deal_score": 80.5
+      "deal_score": 78.0
     },
     {
       "deal_key": "title:f81e1a792130ba6d",
@@ -352,7 +336,7 @@
       "now_price": 3.99,
       "discount_pct": 33.4,
       "published_at": "2026-12-18T15:33:21+00:00",
-      "deal_score": 78.7
+      "deal_score": 76.2
     },
     {
       "deal_key": "title:5941b5b1b5581739",
@@ -368,7 +352,7 @@
       "now_price": 36.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T18:55:34+00:00",
-      "deal_score": 77.9
+      "deal_score": 75.3
     },
     {
       "deal_key": "title:8c33021c3bb434ae",
@@ -384,7 +368,7 @@
       "now_price": 10.0,
       "discount_pct": 74.4,
       "published_at": "2026-12-17T21:02:00+00:00",
-      "deal_score": 77.9
+      "deal_score": 75.3
     },
     {
       "deal_key": "title:5a4203c2a98cabc6",
@@ -400,7 +384,7 @@
       "now_price": 30.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T17:57:04+00:00",
-      "deal_score": 77.5
+      "deal_score": 75.0
     },
     {
       "deal_key": "title:22886d9c3b5a97c6",
@@ -416,7 +400,23 @@
       "now_price": 10.0,
       "discount_pct": 54.5,
       "published_at": "2026-12-18T17:32:56+00:00",
-      "deal_score": 77.1
+      "deal_score": 74.6
+    },
+    {
+      "deal_key": "title:7a94a2d778ced98c",
+      "asin": null,
+      "title": "Up to 50% Off Stanley 1913 Tumblers on Amazon | Prices from $12.50",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-stanley/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 25.0,
+      "now_price": 12.5,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-19T00:10:00+00:00",
+      "deal_score": 74.2
     },
     {
       "deal_key": "title:c599f22eba1753e4",
@@ -432,39 +432,39 @@
       "now_price": 24.98,
       "discount_pct": 58.4,
       "published_at": "2026-12-18T20:33:09+00:00",
-      "deal_score": 76.5
+      "deal_score": 73.9
     },
     {
-      "deal_key": "title:58b07ff27dca1820",
+      "deal_key": "title:d2b55b74afbb23ba",
       "asin": null,
-      "title": "Stanley 1913 Tumblers from $13 + Free Shipping for Prime Members",
-      "category": "Home & Kitchen",
+      "title": "Welch’s Fruit Snacks 60-Pack Just $8.79 Shipped on Amazon (Reg. $16)",
+      "category": "Everyday Essentials",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/woot-stanley/",
+      "source_url": "https://hip2save.com/deals/amazon-welchs-fruit-snacks/",
       "canonical_amazon_url": null,
       "image_url": null,
-      "promo_code": "JINGLEBELLS",
-      "was_price": null,
-      "now_price": 13.0,
-      "discount_pct": 30.0,
-      "published_at": "2026-12-18T14:35:52+00:00",
-      "deal_score": 76.4
+      "promo_code": null,
+      "was_price": 16.0,
+      "now_price": 8.79,
+      "discount_pct": 45.1,
+      "published_at": "2026-12-19T01:50:00+00:00",
+      "deal_score": 71.8
     },
     {
-      "deal_key": "title:8fd3c48fa499b4cb",
+      "deal_key": "title:1a45a692eebf5c1e",
       "asin": null,
-      "title": "2027 Planners from $2.96 at Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/planners-on-amazon/",
+      "title": "Up to 55% Off Sony Headphones & Earbuds on Amazon | Easy Gifts from $34 Shipped!",
+      "category": "Tech Accessories",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/sony-headphones/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/05/A-Person-Holding-Mead-2027-Planner.jpg",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 9.99,
-      "now_price": 2.96,
-      "discount_pct": 70.4,
-      "published_at": "2026-12-17T17:33:03+00:00",
-      "deal_score": 74.2
+      "was_price": null,
+      "now_price": 34.0,
+      "discount_pct": 55.0,
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "deal_score": 71.5
     },
     {
       "deal_key": "title:32a33c129a2b8efe",
@@ -480,7 +480,7 @@
       "now_price": 15.0,
       "discount_pct": 57.1,
       "published_at": "2026-12-18T15:16:11+00:00",
-      "deal_score": 73.9
+      "deal_score": 71.3
     },
     {
       "deal_key": "title:365d3f5933854a5b",
@@ -496,7 +496,7 @@
       "now_price": 29.0,
       "discount_pct": 42.0,
       "published_at": "2026-12-18T14:20:56+00:00",
-      "deal_score": 73.5
+      "deal_score": 70.9
     },
     {
       "deal_key": "title:b0c19e1160d635e1",
@@ -512,7 +512,7 @@
       "now_price": 3.0,
       "discount_pct": 67.7,
       "published_at": "2026-12-17T19:39:01+00:00",
-      "deal_score": 73.4
+      "deal_score": 70.8
     },
     {
       "deal_key": "title:5734f2ba7f81c156",
@@ -528,23 +528,23 @@
       "now_price": 9.89,
       "discount_pct": 45.1,
       "published_at": "2026-12-18T20:30:33+00:00",
-      "deal_score": 72.5
+      "deal_score": 70.0
     },
     {
-      "deal_key": "title:1a45a692eebf5c1e",
+      "deal_key": "title:79f107948ef626c6",
       "asin": null,
-      "title": "Up to 55% Off Sony Headphones & Earbuds on Amazon | Easy Gifts from $34 Shipped!",
-      "category": "Tech Accessories",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/sony-headphones/",
+      "title": "Ruffles Chips 40-Pack for $7.45 Shipped at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/ruffles-potato-chips-40-count-10-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/07/Ruffles-Original-Potato-Chips-40-Pack-in-the-Box.jpg",
       "promo_code": null,
-      "was_price": null,
-      "now_price": 34.0,
-      "discount_pct": 55.0,
-      "published_at": "2026-12-18T13:29:00+00:00",
-      "deal_score": 70.0
+      "was_price": 15.64,
+      "now_price": 7.45,
+      "discount_pct": 52.4,
+      "published_at": "2026-12-18T12:29:27+00:00",
+      "deal_score": 67.5
     },
     {
       "deal_key": "title:1bc1b65c31f1dc42",
@@ -560,7 +560,7 @@
       "now_price": 14.0,
       "discount_pct": 56.2,
       "published_at": "2026-12-18T16:48:17+00:00",
-      "deal_score": 69.9
+      "deal_score": 67.3
     },
     {
       "deal_key": "title:9f68c9f244ef6e45",
@@ -576,7 +576,7 @@
       "now_price": 9.0,
       "discount_pct": 47.1,
       "published_at": "2026-12-18T18:21:34+00:00",
-      "deal_score": 68.9
+      "deal_score": 66.4
     },
     {
       "deal_key": "title:4650dca1d2e2bd22",
@@ -592,7 +592,7 @@
       "now_price": 3.5,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T13:08:00+00:00",
-      "deal_score": 68.9
+      "deal_score": 66.3
     },
     {
       "deal_key": "title:c25c91a3693951d0",
@@ -608,7 +608,23 @@
       "now_price": 12.98,
       "discount_pct": 48.1,
       "published_at": "2026-12-18T15:35:05+00:00",
-      "deal_score": 68.6
+      "deal_score": 66.0
+    },
+    {
+      "deal_key": "title:2eef8314ac058d52",
+      "asin": null,
+      "title": "Cottonelle Toilet Paper Mega Rolls 32-Pack Just $22.61 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/cottonelle-toilet-paper/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 34.79,
+      "now_price": 22.61,
+      "discount_pct": 35.0,
+      "published_at": "2026-12-19T02:10:00+00:00",
+      "deal_score": 65.9
     },
     {
       "deal_key": "title:539ddfcb5cce8e6a",
@@ -624,23 +640,7 @@
       "now_price": 10.8,
       "discount_pct": 50.9,
       "published_at": "2026-12-18T16:09:54+00:00",
-      "deal_score": 66.5
-    },
-    {
-      "deal_key": "title:13086402fdbf8cae",
-      "asin": null,
-      "title": "CVS Holiday Sale: Up to 50% off + BOGO deals + free same-day delivery w/ $35",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/CVS-Holiday-Sale-Up-to-50-off-BOGO-deals-free-same-day-delivery-w-35/22515750.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797595818-product-trimmed.jpg?h=171&w=250",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 35.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-18T12:10:24+00:00",
-      "deal_score": 66.5
+      "deal_score": 63.9
     },
     {
       "deal_key": "title:df8fe08a21f8e074",
@@ -656,7 +656,7 @@
       "now_price": 6.94,
       "discount_pct": 53.7,
       "published_at": "2026-12-17T22:30:11+00:00",
-      "deal_score": 66.0
+      "deal_score": 63.4
     },
     {
       "deal_key": "title:ecdec3a1de9e766d",
@@ -672,7 +672,7 @@
       "now_price": 12.5,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T15:14:38+00:00",
-      "deal_score": 65.6
+      "deal_score": 63.0
     },
     {
       "deal_key": "asin:B07GKVBQDG",
@@ -688,7 +688,7 @@
       "now_price": 3.28,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T20:25:00+00:00",
-      "deal_score": 65.4
+      "deal_score": 62.9
     },
     {
       "deal_key": "title:35d8d2f01227cc0a",
@@ -704,7 +704,7 @@
       "now_price": 6.99,
       "discount_pct": 53.4,
       "published_at": "2026-12-17T19:32:15+00:00",
-      "deal_score": 64.7
+      "deal_score": 62.2
     },
     {
       "deal_key": "title:94f785ca92770b4a",
@@ -720,23 +720,23 @@
       "now_price": 9.0,
       "discount_pct": 47.0,
       "published_at": "2026-12-18T05:00:09+00:00",
-      "deal_score": 64.2
+      "deal_score": 61.7
     },
     {
-      "deal_key": "title:bd9ff81f9b00ed14",
+      "deal_key": "title:43233ae3ad6fb406",
       "asin": null,
-      "title": "JoyLab Clothing Collection from $20 at Target | New Winter Styles!",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/target-joylab-clothing/",
+      "title": "Elemis 5-Piece Mini Skincare Set $29",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/elemis-5-piece-mini-skincare-set-29/",
       "canonical_amazon_url": null,
-      "image_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Elemis-On-The-Go-Mini-Must-Haves-Set.jpg",
       "promo_code": null,
-      "was_price": 30.0,
-      "now_price": 20.0,
-      "discount_pct": 33.3,
-      "published_at": "2026-12-18T15:22:35+00:00",
-      "deal_score": 63.6
+      "was_price": 60.0,
+      "now_price": 29.0,
+      "discount_pct": 51.7,
+      "published_at": "2026-12-18T12:21:30+00:00",
+      "deal_score": 61.1
     },
     {
       "deal_key": "title:86da4746c4145968",
@@ -752,7 +752,7 @@
       "now_price": 2.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T21:59:00+00:00",
-      "deal_score": 63.6
+      "deal_score": 61.0
     },
     {
       "deal_key": "title:d92912d943f95a84",
@@ -768,23 +768,7 @@
       "now_price": 14.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T21:41:13+00:00",
-      "deal_score": 63.4
-    },
-    {
-      "deal_key": "asin:B0DK4FDMRM",
-      "asin": "B0DK4FDMRM",
-      "title": "Top Grocery and Household Deals This Week!",
-      "category": "Everyday Essentials",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/hot-deals-on-snacks-and-grocery-items/",
-      "canonical_amazon_url": "https://www.amazon.com/dp/B0DK4FDMRM",
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/03/Nilla-Wafers-Mini-Cookies-10-Snack-Packs.jpg",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 2.57,
-      "discount_pct": 35.0,
-      "published_at": "2026-12-18T21:59:07+00:00",
-      "deal_score": 63.0
+      "deal_score": 60.9
     },
     {
       "deal_key": "title:1af4cc46003e824b",
@@ -800,23 +784,7 @@
       "now_price": 6.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T12:07:00+00:00",
-      "deal_score": 62.5
-    },
-    {
-      "deal_key": "title:f4006c37437ce938",
-      "asin": null,
-      "title": "Degree Women’s Deodorant 4-Pack for $7.94 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/degree-womens-deodorant-4-pack-for-11-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/02/Degree-Womens-Deodorant-Sticks-4-Pack-on-a-Table.jpg",
-      "promo_code": null,
-      "was_price": 15.88,
-      "now_price": 7.94,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-17T16:15:17+00:00",
-      "deal_score": 61.5
+      "deal_score": 60.0
     },
     {
       "deal_key": "title:164ebb45de7c13fe",
@@ -831,40 +799,8 @@
       "was_price": null,
       "now_price": 4.81,
       "discount_pct": 30.0,
-      "published_at": "2026-12-18T21:59:05+00:00",
-      "deal_score": 60.0
-    },
-    {
-      "deal_key": "title:339f2ac495a7d561",
-      "asin": null,
-      "title": "HydroJug x Anthropologie 32-Ounce Water Bottle $27",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/hydrojug-x-anthropologie-32-ounce-water-bottle-27/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/HydroJug-x-Anthropologie-32-Ounce-Traveler-Water-Bottle.jpg",
-      "promo_code": "HOLIDAY",
-      "was_price": 39.99,
-      "now_price": 27.0,
-      "discount_pct": 32.5,
-      "published_at": "2026-12-17T14:12:07+00:00",
-      "deal_score": 59.3
-    },
-    {
-      "deal_key": "title:96485e29b810e36d",
-      "asin": null,
-      "title": "Metal Kitchen Shears 3-Pack Only $9.98 on Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/metal-kitchen-shears/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 14.99,
-      "now_price": 9.98,
-      "discount_pct": 33.4,
-      "published_at": "2026-12-18T02:20:00+00:00",
-      "deal_score": 59.1
+      "published_at": "2026-12-18T20:59:05+00:00",
+      "deal_score": 57.1
     },
     {
       "deal_key": "title:0fbc2024e8c10a2a",
@@ -880,7 +816,7 @@
       "now_price": 8.43,
       "discount_pct": 30.0,
       "published_at": "2026-12-18T16:59:52+00:00",
-      "deal_score": 58.2
+      "deal_score": 55.7
     },
     {
       "deal_key": "title:6d441488b8b9474e",
@@ -896,7 +832,23 @@
       "now_price": 8.99,
       "discount_pct": 40.0,
       "published_at": "2026-12-17T19:53:00+00:00",
-      "deal_score": 56.8
+      "deal_score": 54.3
+    },
+    {
+      "deal_key": "asin:B0DK4FDMRM",
+      "asin": "B0DK4FDMRM",
+      "title": "Nilla Wafers Mini Cookies, 10 Snack Packs only $2.57 shipped!",
+      "category": "Everyday Essentials",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/nilla-wafers-mini-cookies-snack-packs-deal/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B0DK4FDMRM",
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/03/Nilla-Wafers-Mini-Cookies-10-Snack-Packs.jpg",
+      "promo_code": null,
+      "was_price": 3.5,
+      "now_price": 2.57,
+      "discount_pct": 26.6,
+      "published_at": "2026-12-18T18:00:48+00:00",
+      "deal_score": 54.0
     },
     {
       "deal_key": "title:b90b76230a39d2d0",
@@ -912,7 +864,7 @@
       "now_price": 8.0,
       "discount_pct": 38.3,
       "published_at": "2026-12-17T21:52:07+00:00",
-      "deal_score": 56.5
+      "deal_score": 53.9
     },
     {
       "deal_key": "title:128252330fbbcd25",
@@ -928,23 +880,7 @@
       "now_price": 20.0,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T15:05:09+00:00",
-      "deal_score": 55.5
-    },
-    {
-      "deal_key": "title:d7924be3104563fe",
-      "asin": null,
-      "title": "Cinnamon Dental Floss Just 95¢ Shipped on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/gurunanda-dental-floss/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 1.35,
-      "now_price": 1.0,
-      "discount_pct": 25.9,
-      "published_at": "2026-12-18T04:00:00+00:00",
-      "deal_score": 55.2
+      "deal_score": 53.0
     },
     {
       "deal_key": "title:f0662091257f6fb7",
@@ -960,7 +896,7 @@
       "now_price": 30.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T18:24:38+00:00",
-      "deal_score": 54.7
+      "deal_score": 52.2
     },
     {
       "deal_key": "title:98d3eec6cbfbbcdd",
@@ -976,7 +912,7 @@
       "now_price": 23.99,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T18:44:00+00:00",
-      "deal_score": 52.8
+      "deal_score": 50.3
     },
     {
       "deal_key": "title:9f5342f3a4fdfa2f",
@@ -992,23 +928,7 @@
       "now_price": 31.0,
       "discount_pct": 31.1,
       "published_at": "2026-12-17T19:46:30+00:00",
-      "deal_score": 45.4
-    },
-    {
-      "deal_key": "title:953f8e9361abd9b1",
-      "asin": null,
-      "title": "Rare Price Drop on Collin’s Favorite Poop Pills (Must-Have for Travel Constipation)",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/amazon-dr-schulze-colon-cleanse/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 34.0,
-      "now_price": 27.2,
-      "discount_pct": 20.0,
-      "published_at": "2026-12-18T02:50:00+00:00",
-      "deal_score": 45.2
+      "deal_score": 42.9
     }
   ]
 }
