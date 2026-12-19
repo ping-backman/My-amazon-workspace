@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:23:42.074081+00:00",
-  "count": 58,
+  "generated_at": "2026-12-19T12:25:09.125706+00:00",
+  "count": 54,
   "deals": [
     {
       "deal_key": "title:d053657276d5fabb",
@@ -16,7 +16,7 @@
       "now_price": 3.0,
       "discount_pct": 62.5,
       "published_at": "2026-12-19T01:10:00+00:00",
-      "deal_score": 97.0
+      "deal_score": 94.6
     },
     {
       "deal_key": "title:b611b506e864ca6a",
@@ -32,7 +32,23 @@
       "now_price": 12.99,
       "discount_pct": 63.9,
       "published_at": "2026-12-18T21:20:00+00:00",
-      "deal_score": 96.5
+      "deal_score": 94.1
+    },
+    {
+      "deal_key": "title:75eae150599aa4b0",
+      "asin": null,
+      "title": "RTIC Outdoors 30-oz. Stainless Steel Insulated Tumbler for $5 + free shipping w/ $25",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/RTIC-Outdoors-30-oz-Stainless-Steel-Insulated-Tumbler-for-5-free-shipping-w-25/22519272.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797680765-product-trimmed.jpg?h=250&w=117",
+      "promo_code": null,
+      "was_price": 25.0,
+      "now_price": 5.0,
+      "discount_pct": 80.0,
+      "published_at": "2026-12-19T11:46:11+00:00",
+      "deal_score": 93.8
     },
     {
       "deal_key": "title:7d2fe95c2c2b1c44",
@@ -48,7 +64,7 @@
       "now_price": 5.0,
       "discount_pct": 90.0,
       "published_at": "2026-12-18T22:32:00+00:00",
-      "deal_score": 91.6
+      "deal_score": 89.1
     },
     {
       "deal_key": "title:8ff30871b856c9c4",
@@ -64,7 +80,7 @@
       "now_price": 21.99,
       "discount_pct": 75.6,
       "published_at": "2026-12-18T23:00:00+00:00",
-      "deal_score": 89.1
+      "deal_score": 86.7
     },
     {
       "deal_key": "title:ad1d624bba43d2ca",
@@ -80,7 +96,7 @@
       "now_price": 8.0,
       "discount_pct": 52.8,
       "published_at": "2026-12-18T18:08:58+00:00",
-      "deal_score": 88.7
+      "deal_score": 86.3
     },
     {
       "deal_key": "title:98686b138d88d559",
@@ -96,7 +112,7 @@
       "now_price": 5.0,
       "discount_pct": 75.0,
       "published_at": "2026-12-18T22:20:00+00:00",
-      "deal_score": 88.5
+      "deal_score": 86.1
     },
     {
       "deal_key": "title:b570e42bd1f918ab",
@@ -112,23 +128,23 @@
       "now_price": 9.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T17:29:00+00:00",
-      "deal_score": 86.8
+      "deal_score": 84.4
     },
     {
-      "deal_key": "title:a1dbc6fe668965cd",
+      "deal_key": "title:6a4338ab235b30ac",
       "asin": null,
-      "title": "Portable Travel Garment Steamer and Iron for $18 + free shipping w/ Prime",
-      "category": "Everyday Essentials",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Portable-Travel-Garment-Steamer-and-Iron-for-18-free-shipping-w-Prime/22515967.html?iref=rss-c196",
+      "title": "Bathroom Rug $8 at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/bathroom-rug-8-at-amazon-2/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797606349-draftworks_img_rom0t21l8kgl3lghcbo.jpeg?h=250&w=200",
-      "promo_code": "I8Y3GE7P",
-      "was_price": 37.0,
-      "now_price": 18.0,
-      "discount_pct": 51.4,
-      "published_at": "2026-12-18T15:06:43+00:00",
-      "deal_score": 86.8
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/MontVoo-Bathroom-Rug.jpg",
+      "promo_code": "MX1F57KA",
+      "was_price": 16.89,
+      "now_price": 8.0,
+      "discount_pct": 52.6,
+      "published_at": "2026-12-19T00:19:00+00:00",
+      "deal_score": 84.3
     },
     {
       "deal_key": "title:0bc0cc3626383d48",
@@ -144,23 +160,39 @@
       "now_price": 6.0,
       "discount_pct": 80.0,
       "published_at": "2026-12-18T16:43:40+00:00",
-      "deal_score": 85.6
+      "deal_score": 83.1
     },
     {
-      "deal_key": "title:48f082e8c5c63899",
+      "deal_key": "title:c25d3137eda97036",
       "asin": null,
-      "title": "Handheld Cordless Food Vacuum Sealer for $18 + free shipping w/ Prime",
-      "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Handheld-Cordless-Food-Vacuum-Sealer-for-18-free-shipping-w-Prime/22515839.html?iref=rss-c196",
+      "title": "Kitsch Full-Sized Hair Perfume $5 (Reg $20)",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/kitsch-hair-perfume-5-reg-20/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797598928-draftworks_img_43gilqddkcje3eoinng.jpeg?h=250&w=200",
-      "promo_code": "LYZQJ8WH",
-      "was_price": 36.0,
-      "now_price": 18.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-18T13:33:53+00:00",
-      "deal_score": 85.5
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/09/Kitsch-Hair-Perfume.jpg",
+      "promo_code": null,
+      "was_price": 20.0,
+      "now_price": 5.0,
+      "discount_pct": 75.0,
+      "published_at": "2026-12-18T21:47:38+00:00",
+      "deal_score": 81.9
+    },
+    {
+      "deal_key": "title:5d9b67a77b857db1",
+      "asin": null,
+      "title": "Carter’s Baby 2-Piece Holiday Set $5.99 (Reg $24)",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/carters-baby-2-piece-holiday-set-6-99-reg-24/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Carters-Baby-2-Piece-Bodysuit-Pant-Set-in-Mommys-Holiday-Helper-Style.jpg",
+      "promo_code": null,
+      "was_price": 24.0,
+      "now_price": 5.99,
+      "discount_pct": 75.0,
+      "published_at": "2026-12-18T21:37:43+00:00",
+      "deal_score": 81.8
     },
     {
       "deal_key": "title:f7eefa11a385cafa",
@@ -176,39 +208,23 @@
       "now_price": 14.84,
       "discount_pct": 45.0,
       "published_at": "2026-12-18T18:00:08+00:00",
-      "deal_score": 84.0
+      "deal_score": 81.6
     },
     {
-      "deal_key": "title:d772f87a41225d80",
+      "deal_key": "title:6810323a82ec12be",
       "asin": null,
-      "title": "20,000Pa Cordless Handheld Vacuum for $40 + free shipping",
+      "title": "Electric Cordless Spin Scrubber $17.99 (Reg $70) at Macy’s",
       "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/20-000-Pa-Cordless-Handheld-Vacuum-for-40-free-shipping/22515840.html?iref=rss-c196",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/electric-cordless-spin-scrubber-19-reg-70-at-macys/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797598903-draftworks_img_oa8gjtustbhp4oppjpf.jpeg?h=250&w=250",
-      "promo_code": "RLB82GT4",
-      "was_price": 93.0,
-      "now_price": 40.0,
-      "discount_pct": 57.0,
-      "published_at": "2026-12-18T13:34:24+00:00",
-      "deal_score": 83.7
-    },
-    {
-      "deal_key": "title:aa9e9afb7937ef8a",
-      "asin": null,
-      "title": "Woot-Off Leftovers Clearance: Up to 72% off + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Woot-Off-Leftovers-Clearance-Up-to-72-off-free-shipping-w-Prime/22515675.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797592412-product-trimmed.jpg?h=250&w=237",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/10/A-Person-Holding-Tzumi-Evo-Scrub-It-Electric-Cordless-Spin-Scrubber.jpg",
       "promo_code": null,
-      "was_price": 116.0,
-      "now_price": 2.0,
-      "discount_pct": 72.0,
-      "published_at": "2026-12-18T11:13:39+00:00",
-      "deal_score": 82.8
+      "was_price": 70.0,
+      "now_price": 17.99,
+      "discount_pct": 74.3,
+      "published_at": "2026-12-18T18:58:33+00:00",
+      "deal_score": 80.5
     },
     {
       "deal_key": "title:3d345aa04ff26fa5",
@@ -224,7 +240,7 @@
       "now_price": 16.73,
       "discount_pct": 40.2,
       "published_at": "2026-12-18T22:00:00+00:00",
-      "deal_score": 82.5
+      "deal_score": 80.1
     },
     {
       "deal_key": "title:f4f4dba1678800e8",
@@ -240,23 +256,7 @@
       "now_price": 5.0,
       "discount_pct": 75.0,
       "published_at": "2026-12-18T16:09:09+00:00",
-      "deal_score": 82.4
-    },
-    {
-      "deal_key": "title:0bc80f6ce2f86555",
-      "asin": null,
-      "title": "Neutrogena Triple Age Repair Night Face Moisturizer Only $9.xx on Amazon (Reg. $31)",
-      "category": "Beauty",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/neutrogena-triple-age-repair-night-face-moisturizer/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/04/Neutrogena-Triple-Age-Repair-Night-Face-Moisturizer-840x630.png",
-      "promo_code": null,
-      "was_price": 31.0,
-      "now_price": 9.0,
-      "discount_pct": 71.0,
-      "published_at": "2026-12-18T15:08:49+00:00",
-      "deal_score": 79.6
+      "deal_score": 79.9
     },
     {
       "deal_key": "title:da9448604af4735a",
@@ -272,7 +272,7 @@
       "now_price": 3.31,
       "discount_pct": 66.9,
       "published_at": "2026-12-18T20:59:00+00:00",
-      "deal_score": 79.2
+      "deal_score": 76.7
     },
     {
       "deal_key": "title:bbefe05f71fd3bc6",
@@ -288,7 +288,7 @@
       "now_price": 25.0,
       "discount_pct": 74.5,
       "published_at": "2026-12-18T18:12:34+00:00",
-      "deal_score": 78.8
+      "deal_score": 76.3
     },
     {
       "deal_key": "title:026575148b602a9c",
@@ -304,7 +304,7 @@
       "now_price": 15.0,
       "discount_pct": 44.4,
       "published_at": "2026-12-18T15:23:33+00:00",
-      "deal_score": 78.7
+      "deal_score": 76.3
     },
     {
       "deal_key": "title:b94589de19acb7bc",
@@ -320,39 +320,23 @@
       "now_price": 6.5,
       "discount_pct": 35.0,
       "published_at": "2026-12-18T17:55:51+00:00",
-      "deal_score": 78.0
+      "deal_score": 75.5
     },
     {
-      "deal_key": "title:f81e1a792130ba6d",
+      "deal_key": "title:c2eaf3366a429986",
       "asin": null,
-      "title": "20 Digital Pet Portraits ONLY $3.99 (Use Them To Create Cute Christmas Photo Gifts!)",
+      "title": "Gold Bond Body Cream $4.72 Shipped at Amazon",
       "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/digital-pet-portrait/",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/gold-bond-body-cream-4-72-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "HIP2SAVE",
-      "was_price": 5.99,
-      "now_price": 3.99,
-      "discount_pct": 33.4,
-      "published_at": "2026-12-18T15:33:21+00:00",
-      "deal_score": 76.2
-    },
-    {
-      "deal_key": "title:5941b5b1b5581739",
-      "asin": null,
-      "title": "17\" Heavy Duty Roasting Pan with Rack for $36 + free shipping",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/17-Heavy-Duty-Roasting-Pan-with-Rack-for-36-free-shipping/22501040.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797271969-draftworks_img_4afeaa0oon3g9kicbdk.jpeg?h=250&w=250",
-      "promo_code": "XOTXGIK5",
-      "was_price": 60.0,
-      "now_price": 36.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-18T18:55:34+00:00",
-      "deal_score": 75.3
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Gold-Bond-Softening-Cashmere-Cream-Body-Lotion-14oz.jpg",
+      "promo_code": null,
+      "was_price": 11.99,
+      "now_price": 4.72,
+      "discount_pct": 60.6,
+      "published_at": "2026-12-19T00:10:36+00:00",
+      "deal_score": 74.1
     },
     {
       "deal_key": "title:8c33021c3bb434ae",
@@ -368,7 +352,7 @@
       "now_price": 10.0,
       "discount_pct": 74.4,
       "published_at": "2026-12-17T21:02:00+00:00",
-      "deal_score": 75.3
+      "deal_score": 72.9
     },
     {
       "deal_key": "title:5a4203c2a98cabc6",
@@ -384,7 +368,7 @@
       "now_price": 30.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T17:57:04+00:00",
-      "deal_score": 75.0
+      "deal_score": 72.5
     },
     {
       "deal_key": "title:22886d9c3b5a97c6",
@@ -400,7 +384,7 @@
       "now_price": 10.0,
       "discount_pct": 54.5,
       "published_at": "2026-12-18T17:32:56+00:00",
-      "deal_score": 74.6
+      "deal_score": 72.1
     },
     {
       "deal_key": "title:7a94a2d778ced98c",
@@ -416,7 +400,7 @@
       "now_price": 12.5,
       "discount_pct": 50.0,
       "published_at": "2026-12-19T00:10:00+00:00",
-      "deal_score": 74.2
+      "deal_score": 71.7
     },
     {
       "deal_key": "title:c599f22eba1753e4",
@@ -432,7 +416,23 @@
       "now_price": 24.98,
       "discount_pct": 58.4,
       "published_at": "2026-12-18T20:33:09+00:00",
-      "deal_score": 73.9
+      "deal_score": 71.5
+    },
+    {
+      "deal_key": "title:d5506e1e68fc3db2",
+      "asin": null,
+      "title": "UV LED Nail Lamp $9 at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/uv-led-nail-lamp-9-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/UV-LED-Nail-Lamp.jpg",
+      "promo_code": "Z9B2IYM5",
+      "was_price": 12.99,
+      "now_price": 9.0,
+      "discount_pct": 30.7,
+      "published_at": "2026-12-18T20:15:13+00:00",
+      "deal_score": 69.8
     },
     {
       "deal_key": "title:d2b55b74afbb23ba",
@@ -448,7 +448,23 @@
       "now_price": 8.79,
       "discount_pct": 45.1,
       "published_at": "2026-12-19T01:50:00+00:00",
-      "deal_score": 71.8
+      "deal_score": 69.4
+    },
+    {
+      "deal_key": "title:23040bfe5aef38cd",
+      "asin": null,
+      "title": "Lodge USA Icons Edition 10.25\" Pre-Seasoned Cast Iron Skillet for $15 + free shipping w/ Prime",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Lodge-USA-Icons-Edition-10-25-Pre-Seasoned-Cast-Iron-Skillet-for-15-free-shipping-w-Prime/22519174.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797675691-product-trimmed.jpg?h=250&w=165",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 15.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-19T10:21:37+00:00",
+      "deal_score": 69.3
     },
     {
       "deal_key": "title:1a45a692eebf5c1e",
@@ -464,7 +480,7 @@
       "now_price": 34.0,
       "discount_pct": 55.0,
       "published_at": "2026-12-19T01:00:00+00:00",
-      "deal_score": 71.5
+      "deal_score": 69.0
     },
     {
       "deal_key": "title:32a33c129a2b8efe",
@@ -480,39 +496,7 @@
       "now_price": 15.0,
       "discount_pct": 57.1,
       "published_at": "2026-12-18T15:16:11+00:00",
-      "deal_score": 71.3
-    },
-    {
-      "deal_key": "title:365d3f5933854a5b",
-      "asin": null,
-      "title": "Electric Heated Throw Blanket Only $29.xx on Amazon (Reg. $50)",
-      "category": "Home & Kitchen",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/hyleory-electric-heated-throw-blanke/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Electric-Heated-Throw-Blanket-840x630.jpg",
-      "promo_code": "54UEIXQC",
-      "was_price": 50.0,
-      "now_price": 29.0,
-      "discount_pct": 42.0,
-      "published_at": "2026-12-18T14:20:56+00:00",
-      "deal_score": 70.9
-    },
-    {
-      "deal_key": "title:b0c19e1160d635e1",
-      "asin": null,
-      "title": "OGX Shampoo $3 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/ogx-shampoo-3-64-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2025/02/OGX-Renewing-Argan-Oil-of-Morocco-Shampoo.jpg",
-      "promo_code": null,
-      "was_price": 9.29,
-      "now_price": 3.0,
-      "discount_pct": 67.7,
-      "published_at": "2026-12-17T19:39:01+00:00",
-      "deal_score": 70.8
+      "deal_score": 68.9
     },
     {
       "deal_key": "title:5734f2ba7f81c156",
@@ -528,7 +512,39 @@
       "now_price": 9.89,
       "discount_pct": 45.1,
       "published_at": "2026-12-18T20:30:33+00:00",
-      "deal_score": 70.0
+      "deal_score": 67.5
+    },
+    {
+      "deal_key": "title:94a6c59a5a42800d",
+      "asin": null,
+      "title": "Amazon Outlet Super Saturday Sale: Up to 54% off + free shipping w/ Prime",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Amazon-Outlet-Super-Saturday-Sale-Up-to-54-off-free-shipping-w-Prime/22519137.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797674210-product-trimmed.jpg?h=184&w=250",
+      "promo_code": null,
+      "was_price": 70.0,
+      "now_price": 37.0,
+      "discount_pct": 47.1,
+      "published_at": "2026-12-19T09:56:56+00:00",
+      "deal_score": 67.4
+    },
+    {
+      "deal_key": "title:209f16df288b90b9",
+      "asin": null,
+      "title": "Neutrogena 20-Count Wipes $3 Each Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/neutrogena-20-count-wipes-5-47-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2022/12/Neutrogena-Makeup-Remover-Facial-Cleansing-Towelette-Singles-1.jpg",
+      "promo_code": null,
+      "was_price": 5.97,
+      "now_price": 3.0,
+      "discount_pct": 49.7,
+      "published_at": "2026-12-18T23:52:07+00:00",
+      "deal_score": 67.4
     },
     {
       "deal_key": "title:79f107948ef626c6",
@@ -544,7 +560,7 @@
       "now_price": 7.45,
       "discount_pct": 52.4,
       "published_at": "2026-12-18T12:29:27+00:00",
-      "deal_score": 67.5
+      "deal_score": 65.1
     },
     {
       "deal_key": "title:1bc1b65c31f1dc42",
@@ -560,7 +576,7 @@
       "now_price": 14.0,
       "discount_pct": 56.2,
       "published_at": "2026-12-18T16:48:17+00:00",
-      "deal_score": 67.3
+      "deal_score": 64.9
     },
     {
       "deal_key": "title:9f68c9f244ef6e45",
@@ -576,7 +592,7 @@
       "now_price": 9.0,
       "discount_pct": 47.1,
       "published_at": "2026-12-18T18:21:34+00:00",
-      "deal_score": 66.4
+      "deal_score": 63.9
     },
     {
       "deal_key": "title:4650dca1d2e2bd22",
@@ -592,7 +608,7 @@
       "now_price": 3.5,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T13:08:00+00:00",
-      "deal_score": 66.3
+      "deal_score": 63.9
     },
     {
       "deal_key": "title:c25c91a3693951d0",
@@ -608,7 +624,7 @@
       "now_price": 12.98,
       "discount_pct": 48.1,
       "published_at": "2026-12-18T15:35:05+00:00",
-      "deal_score": 66.0
+      "deal_score": 63.6
     },
     {
       "deal_key": "title:2eef8314ac058d52",
@@ -624,7 +640,7 @@
       "now_price": 22.61,
       "discount_pct": 35.0,
       "published_at": "2026-12-19T02:10:00+00:00",
-      "deal_score": 65.9
+      "deal_score": 63.4
     },
     {
       "deal_key": "title:539ddfcb5cce8e6a",
@@ -640,23 +656,7 @@
       "now_price": 10.8,
       "discount_pct": 50.9,
       "published_at": "2026-12-18T16:09:54+00:00",
-      "deal_score": 63.9
-    },
-    {
-      "deal_key": "title:df8fe08a21f8e074",
-      "asin": null,
-      "title": "Snail Mucin $6.94 (Reg $15) at Amazon",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/snail-mucin-6-50-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/06/Funnir-Snail-Mucin.jpg",
-      "promo_code": null,
-      "was_price": 15.0,
-      "now_price": 6.94,
-      "discount_pct": 53.7,
-      "published_at": "2026-12-17T22:30:11+00:00",
-      "deal_score": 63.4
+      "deal_score": 61.5
     },
     {
       "deal_key": "title:ecdec3a1de9e766d",
@@ -672,7 +672,23 @@
       "now_price": 12.5,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T15:14:38+00:00",
-      "deal_score": 63.0
+      "deal_score": 60.6
+    },
+    {
+      "deal_key": "title:6630c920c40d58d9",
+      "asin": null,
+      "title": "USB-C Charger Block $6 at Amazon",
+      "category": "Tech Accessories",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/usb-c-charger-block-6-99-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/03/USB-C-Charger-Block.jpg",
+      "promo_code": null,
+      "was_price": 9.99,
+      "now_price": 6.0,
+      "discount_pct": 39.9,
+      "published_at": "2026-12-18T20:35:21+00:00",
+      "deal_score": 60.4
     },
     {
       "deal_key": "asin:B07GKVBQDG",
@@ -688,39 +704,7 @@
       "now_price": 3.28,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T20:25:00+00:00",
-      "deal_score": 62.9
-    },
-    {
-      "deal_key": "title:35d8d2f01227cc0a",
-      "asin": null,
-      "title": "Nano Hydroxyapatite Toothpaste $6.99 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/nano-hydroxyapatite-toothpaste-6-99-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/10-Nano-Hydroxyapatite-Toothpaste.jpg",
-      "promo_code": null,
-      "was_price": 14.99,
-      "now_price": 6.99,
-      "discount_pct": 53.4,
-      "published_at": "2026-12-17T19:32:15+00:00",
-      "deal_score": 62.2
-    },
-    {
-      "deal_key": "title:94f785ca92770b4a",
-      "asin": null,
-      "title": "Huggies 704-Count Baby Wipes $9 Shipped at Amazon!",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/amazon-huggies-baby-wipes/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/10/Huggies-Unscented-Baby-Wipes-704-Count-at-Amazon.jpg",
-      "promo_code": null,
-      "was_price": 16.97,
-      "now_price": 9.0,
-      "discount_pct": 47.0,
-      "published_at": "2026-12-18T05:00:09+00:00",
-      "deal_score": 61.7
+      "deal_score": 60.4
     },
     {
       "deal_key": "title:43233ae3ad6fb406",
@@ -736,7 +720,7 @@
       "now_price": 29.0,
       "discount_pct": 51.7,
       "published_at": "2026-12-18T12:21:30+00:00",
-      "deal_score": 61.1
+      "deal_score": 58.6
     },
     {
       "deal_key": "title:86da4746c4145968",
@@ -752,7 +736,7 @@
       "now_price": 2.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T21:59:00+00:00",
-      "deal_score": 61.0
+      "deal_score": 58.6
     },
     {
       "deal_key": "title:d92912d943f95a84",
@@ -768,7 +752,7 @@
       "now_price": 14.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-17T21:41:13+00:00",
-      "deal_score": 60.9
+      "deal_score": 58.4
     },
     {
       "deal_key": "title:1af4cc46003e824b",
@@ -784,7 +768,7 @@
       "now_price": 6.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T12:07:00+00:00",
-      "deal_score": 60.0
+      "deal_score": 57.5
     },
     {
       "deal_key": "title:164ebb45de7c13fe",
@@ -800,7 +784,7 @@
       "now_price": 4.81,
       "discount_pct": 30.0,
       "published_at": "2026-12-18T20:59:05+00:00",
-      "deal_score": 57.1
+      "deal_score": 54.6
     },
     {
       "deal_key": "title:0fbc2024e8c10a2a",
@@ -816,23 +800,7 @@
       "now_price": 8.43,
       "discount_pct": 30.0,
       "published_at": "2026-12-18T16:59:52+00:00",
-      "deal_score": 55.7
-    },
-    {
-      "deal_key": "title:6d441488b8b9474e",
-      "asin": null,
-      "title": "Connetix Tiles from $8.99 at Target",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/connetix-tiles-from-8-99-at-target/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Connetix-Tiles.jpg",
-      "promo_code": null,
-      "was_price": 14.99,
-      "now_price": 8.99,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-17T19:53:00+00:00",
-      "deal_score": 54.3
+      "deal_score": 53.2
     },
     {
       "deal_key": "asin:B0DK4FDMRM",
@@ -848,23 +816,7 @@
       "now_price": 2.57,
       "discount_pct": 26.6,
       "published_at": "2026-12-18T18:00:48+00:00",
-      "deal_score": 54.0
-    },
-    {
-      "deal_key": "title:b90b76230a39d2d0",
-      "asin": null,
-      "title": "Lysol 240-Count Disinfectant Wipes $8 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/lysol-wipes/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/02/Lysol-Disinfecting-Wipes-on-the-Table.jpg",
-      "promo_code": null,
-      "was_price": 12.97,
-      "now_price": 8.0,
-      "discount_pct": 38.3,
-      "published_at": "2026-12-17T21:52:07+00:00",
-      "deal_score": 53.9
+      "deal_score": 51.5
     },
     {
       "deal_key": "title:128252330fbbcd25",
@@ -880,7 +832,7 @@
       "now_price": 20.0,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T15:05:09+00:00",
-      "deal_score": 53.0
+      "deal_score": 50.5
     },
     {
       "deal_key": "title:f0662091257f6fb7",
@@ -896,7 +848,7 @@
       "now_price": 30.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T18:24:38+00:00",
-      "deal_score": 52.2
+      "deal_score": 49.7
     },
     {
       "deal_key": "title:98d3eec6cbfbbcdd",
@@ -912,23 +864,7 @@
       "now_price": 23.99,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T18:44:00+00:00",
-      "deal_score": 50.3
-    },
-    {
-      "deal_key": "title:9f5342f3a4fdfa2f",
-      "asin": null,
-      "title": "Kylie Cosmetics 3-Piece Mist Set $31 Shipped at Macy’s",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/kylie-cosmetics-3-piece-mist-set-31-shipped-at-macys/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/10/Kylie-Cosmetics-3-Piece-Hair-Body-Mist-Trio-Gift-Set.jpg",
-      "promo_code": null,
-      "was_price": 45.0,
-      "now_price": 31.0,
-      "discount_pct": 31.1,
-      "published_at": "2026-12-17T19:46:30+00:00",
-      "deal_score": 42.9
+      "deal_score": 47.8
     }
   ]
 }
