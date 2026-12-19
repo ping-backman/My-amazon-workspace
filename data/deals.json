@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-19T12:25:09.125706+00:00",
-  "count": 54,
+  "generated_at": "2026-12-19T21:26:49.379946+00:00",
+  "count": 53,
   "deals": [
+    {
+      "deal_key": "title:055ecb9003c48d91",
+      "asin": null,
+      "title": "Cordless Water Flosser Only $7.99 Shipped on Amazon",
+      "category": "Tech Accessories",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/coslus-water-flosser/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "MWV02MD5",
+      "was_price": 42.99,
+      "now_price": 7.99,
+      "discount_pct": 81.4,
+      "published_at": "2026-12-19T15:54:00+00:00",
+      "deal_score": 107.1
+    },
+    {
+      "deal_key": "title:63b592fd02219ee4",
+      "asin": null,
+      "title": "PrunePro 8.2\" Bypass Pruning Shears for $9 + free shipping w/ Prime",
+      "category": "Everyday Essentials",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Prune-Pro-8-2-Bypass-Pruning-Shears-for-9-free-shipping-w-Prime/22458883.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1788063074-draftworks_img_suc7brpdvofr2nhehlb.jpeg?h=250&w=250",
+      "promo_code": "Y4JE3WJG",
+      "was_price": 20.0,
+      "now_price": 9.0,
+      "discount_pct": 55.0,
+      "published_at": "2026-12-19T14:47:53+00:00",
+      "deal_score": 91.7
+    },
     {
       "deal_key": "title:d053657276d5fabb",
       "asin": null,
@@ -16,23 +48,7 @@
       "now_price": 3.0,
       "discount_pct": 62.5,
       "published_at": "2026-12-19T01:10:00+00:00",
-      "deal_score": 94.6
-    },
-    {
-      "deal_key": "title:b611b506e864ca6a",
-      "asin": null,
-      "title": "Initial Tote Bag 3-Piece Set Just $12.99 on Amazon (Regularly $36)",
-      "category": "Beauty",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/initial-canvas-tote/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "B177P09K",
-      "was_price": 36.0,
-      "now_price": 12.99,
-      "discount_pct": 63.9,
-      "published_at": "2026-12-18T21:20:00+00:00",
-      "deal_score": 94.1
+      "deal_score": 91.4
     },
     {
       "deal_key": "title:75eae150599aa4b0",
@@ -48,23 +64,103 @@
       "now_price": 5.0,
       "discount_pct": 80.0,
       "published_at": "2026-12-19T11:46:11+00:00",
-      "deal_score": 93.8
+      "deal_score": 90.6
     },
     {
-      "deal_key": "title:7d2fe95c2c2b1c44",
+      "deal_key": "title:5f99dca87b6bf3eb",
       "asin": null,
-      "title": "Kitsch’s $50 Hair Perfume Discovery Set JUST $5 + Last Call for Christmas Delivery",
-      "category": "Beauty",
+      "title": "Homesick KFC Candle Just $7.85 on NordstromRack.com (Reg. $30) | Finger Lickin’ Good Deal!",
+      "category": "Home & Kitchen",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/kitsch/",
+      "source_url": "https://hip2save.com/deals/homesick-candles/",
       "canonical_amazon_url": null,
       "image_url": null,
       "promo_code": null,
-      "was_price": 50.0,
-      "now_price": 5.0,
-      "discount_pct": 90.0,
-      "published_at": "2026-12-18T22:32:00+00:00",
-      "deal_score": 89.1
+      "was_price": 30.0,
+      "now_price": 7.85,
+      "discount_pct": 73.8,
+      "published_at": "2026-12-19T15:30:47+00:00",
+      "deal_score": 88.2
+    },
+    {
+      "deal_key": "title:f66c99261191b1a1",
+      "asin": null,
+      "title": "Up to 70% Off RTIC Tumblers at Lowe’s – Prices from $4.xx!",
+      "category": "Home & Kitchen",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/rtic-outdoors/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/rtic-tumbler-840x630.png",
+      "promo_code": null,
+      "was_price": 25.0,
+      "now_price": 4.0,
+      "discount_pct": 84.0,
+      "published_at": "2026-12-19T15:50:55+00:00",
+      "deal_score": 88.0
+    },
+    {
+      "deal_key": "title:baf96c6faef67c44",
+      "asin": null,
+      "title": "Candle Warmer Lamp $14 at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/candle-warmer-lamp-14-at-amazon-3/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/BJFFN-Candle-Warmer-Lamp.jpg",
+      "promo_code": "9T3ZSW64",
+      "was_price": 35.99,
+      "now_price": 14.0,
+      "discount_pct": 61.1,
+      "published_at": "2026-12-19T01:13:38+00:00",
+      "deal_score": 86.6
+    },
+    {
+      "deal_key": "title:ec8cc5f9b1f75d51",
+      "asin": null,
+      "title": "Amazon Pet Supplies Sale: Extra 35% off w/ Sub & Save + free shipping w/ Prime",
+      "category": "Everyday Essentials",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Amazon-Pet-Supplies-Sale-Extra-35-off-w-Sub-Save-free-shipping-w-Prime/22519540.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797694152-product-trimmed.jpg?h=250&w=249",
+      "promo_code": null,
+      "was_price": 15.6,
+      "now_price": 4.55,
+      "discount_pct": 70.8,
+      "published_at": "2026-12-19T15:29:19+00:00",
+      "deal_score": 86.4
+    },
+    {
+      "deal_key": "title:343e663754ccb028",
+      "asin": null,
+      "title": "Rechargeable Cordless Water Dental Flosser From $8 (Reg $43!)",
+      "category": "Tech Accessories",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/water-flossers/",
+      "canonical_amazon_url": null,
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2025/12/COSLUS-Water-Flosser-150x150.jpg",
+      "promo_code": null,
+      "was_price": 43.0,
+      "now_price": 8.0,
+      "discount_pct": 81.4,
+      "published_at": "2026-12-19T16:20:05+00:00",
+      "deal_score": 84.2
+    },
+    {
+      "deal_key": "title:98bf9c9e5eaf963e",
+      "asin": null,
+      "title": "Wooden Trivet Tree 4-Piece Set Only $9.85 on Amazon (Today Only!)",
+      "category": "Tech Accessories",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/trivet-tree/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "JSREWYIN",
+      "was_price": 16.99,
+      "now_price": 9.85,
+      "discount_pct": 42.0,
+      "published_at": "2026-12-19T14:53:00+00:00",
+      "deal_score": 83.9
     },
     {
       "deal_key": "title:8ff30871b856c9c4",
@@ -80,55 +176,7 @@
       "now_price": 21.99,
       "discount_pct": 75.6,
       "published_at": "2026-12-18T23:00:00+00:00",
-      "deal_score": 86.7
-    },
-    {
-      "deal_key": "title:ad1d624bba43d2ca",
-      "asin": null,
-      "title": "This $8 Amazon Coffee Mug Looks Just Like a Camera Lens!",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/camera-lens-coffee-mug/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "7WNHCT53",
-      "was_price": 16.96,
-      "now_price": 8.0,
-      "discount_pct": 52.8,
-      "published_at": "2026-12-18T18:08:58+00:00",
-      "deal_score": 86.3
-    },
-    {
-      "deal_key": "title:98686b138d88d559",
-      "asin": null,
-      "title": "Score Stackable Savings on Grinch Gain Laundry Detergent on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/grinch-gain-laundry-detergent/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 5.0,
-      "discount_pct": 75.0,
-      "published_at": "2026-12-18T22:20:00+00:00",
-      "deal_score": 86.1
-    },
-    {
-      "deal_key": "title:b570e42bd1f918ab",
-      "asin": null,
-      "title": "Women’s Cardigans from $9.99 on Amazon (Reg. $20)",
-      "category": "Tech Accessories",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/amazon-womens-cardigan/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "P7UU657N",
-      "was_price": 20.0,
-      "now_price": 9.99,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-18T17:29:00+00:00",
-      "deal_score": 84.4
+      "deal_score": 83.5
     },
     {
       "deal_key": "title:6a4338ab235b30ac",
@@ -144,23 +192,23 @@
       "now_price": 8.0,
       "discount_pct": 52.6,
       "published_at": "2026-12-19T00:19:00+00:00",
-      "deal_score": 84.3
+      "deal_score": 81.2
     },
     {
-      "deal_key": "title:0bc0cc3626383d48",
+      "deal_key": "title:256d22e553c1ba74",
       "asin": null,
-      "title": "GO! LEGO Sets Up to 50% Off on Amazon | Shop Disney, Botanicals, Star Wars, & More!",
-      "category": "Home & Kitchen",
+      "title": "Degree Men UltraClear Antiperspirant Deodorant Pack of 4 Only $7.xx on Amazon (Reg. $20)",
+      "category": "Everyday Essentials",
       "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/amazon-lego-sets/",
+      "source_url": "https://thefreebieguy.com/degree-ultraclear-antiperspirant-deodorant-pack-of-4/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/lego-sets-840x630.png",
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/10/Degree-Men-UltraClear-Antiperspirant-Deodorant-840x630.png",
       "promo_code": null,
-      "was_price": 29.99,
-      "now_price": 6.0,
-      "discount_pct": 80.0,
-      "published_at": "2026-12-18T16:43:40+00:00",
-      "deal_score": 83.1
+      "was_price": 20.0,
+      "now_price": 7.0,
+      "discount_pct": 65.0,
+      "published_at": "2026-12-19T15:18:33+00:00",
+      "deal_score": 78.9
     },
     {
       "deal_key": "title:c25d3137eda97036",
@@ -176,7 +224,7 @@
       "now_price": 5.0,
       "discount_pct": 75.0,
       "published_at": "2026-12-18T21:47:38+00:00",
-      "deal_score": 81.9
+      "deal_score": 78.7
     },
     {
       "deal_key": "title:5d9b67a77b857db1",
@@ -192,23 +240,39 @@
       "now_price": 5.99,
       "discount_pct": 75.0,
       "published_at": "2026-12-18T21:37:43+00:00",
-      "deal_score": 81.8
+      "deal_score": 78.7
     },
     {
-      "deal_key": "title:f7eefa11a385cafa",
+      "deal_key": "title:5941b5b1b5581739",
       "asin": null,
-      "title": "Kids Pottery Wheel Activity Set Only $14.84 on Amazon (Reg. $27)",
+      "title": "17\" Heavy Duty Roasting Pan with Rack for $36 + free shipping",
       "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/kids-activity-sets/",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/17-Heavy-Duty-Roasting-Pan-with-Rack-for-36-free-shipping/22501040.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "JALOMGZE",
-      "was_price": 27.0,
-      "now_price": 14.84,
-      "discount_pct": 45.0,
-      "published_at": "2026-12-18T18:00:08+00:00",
-      "deal_score": 81.6
+      "image_url": "https://d.dlnws.com/64599/1797271969-draftworks_img_4afeaa0oon3g9kicbdk.jpeg?h=250&w=250",
+      "promo_code": "XOTXGIK5",
+      "was_price": 60.0,
+      "now_price": 36.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-19T19:36:15+00:00",
+      "deal_score": 78.4
+    },
+    {
+      "deal_key": "title:9444c95166f8dff0",
+      "asin": null,
+      "title": "Extra Large Bamboo Cutting Board JUST $7.50! (Reg $25)",
+      "category": "Home & Kitchen",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/bamboo-cutting-board/",
+      "canonical_amazon_url": null,
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/09/Astercook-Bamboo-Cutting-Board-150x150.jpg",
+      "promo_code": null,
+      "was_price": 25.0,
+      "now_price": 7.5,
+      "discount_pct": 70.0,
+      "published_at": "2026-12-19T16:14:03+00:00",
+      "deal_score": 78.2
     },
     {
       "deal_key": "title:6810323a82ec12be",
@@ -224,39 +288,23 @@
       "now_price": 17.99,
       "discount_pct": 74.3,
       "published_at": "2026-12-18T18:58:33+00:00",
-      "deal_score": 80.5
+      "deal_score": 77.3
     },
     {
-      "deal_key": "title:3d345aa04ff26fa5",
+      "deal_key": "title:a3b08d06911d3920",
       "asin": null,
-      "title": "Plush Bathtub Pillow Just $16.73 on Amazon (Reg. $28)",
-      "category": "Home & Kitchen",
+      "title": "ChapStick Holiday Lip Balm 3-Pack Only $3.50 on Amazon",
+      "category": "Beauty",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/bath-tub-pillow/",
+      "source_url": "https://hip2save.com/deals/chapstick/",
       "canonical_amazon_url": null,
       "image_url": null,
-      "promo_code": "TGF5AI4Q",
-      "was_price": 28.0,
-      "now_price": 16.73,
-      "discount_pct": 40.2,
-      "published_at": "2026-12-18T22:00:00+00:00",
-      "deal_score": 80.1
-    },
-    {
-      "deal_key": "title:f4f4dba1678800e8",
-      "asin": null,
-      "title": "Tide PODS Free and Gentle 76-Count From $5.xx Each After Offers (Reg. $20)",
-      "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/tide-pods-free-and-gentle-laundry-pacs-amazon-deal/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Tide-Pods-1-840x630.png",
       "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 5.0,
-      "discount_pct": 75.0,
-      "published_at": "2026-12-18T16:09:09+00:00",
-      "deal_score": 79.9
+      "was_price": 6.99,
+      "now_price": 3.5,
+      "discount_pct": 49.9,
+      "published_at": "2026-12-19T17:20:00+00:00",
+      "deal_score": 74.5
     },
     {
       "deal_key": "title:da9448604af4735a",
@@ -272,39 +320,7 @@
       "now_price": 3.31,
       "discount_pct": 66.9,
       "published_at": "2026-12-18T20:59:00+00:00",
-      "deal_score": 76.7
-    },
-    {
-      "deal_key": "title:bbefe05f71fd3bc6",
-      "asin": null,
-      "title": "KitchenAid 13-Piece Knife & Cutting Board Set $25 (Reg. $98) + 15-Piece German Set $43!",
-      "category": "Home & Kitchen",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/knife-block-set/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/12/WIZEKA-Kitchen-Knife-Set-150x150.jpg",
-      "promo_code": null,
-      "was_price": 98.0,
-      "now_price": 25.0,
-      "discount_pct": 74.5,
-      "published_at": "2026-12-18T18:12:34+00:00",
-      "deal_score": 76.3
-    },
-    {
-      "deal_key": "title:026575148b602a9c",
-      "asin": null,
-      "title": "LISEN 5000mAh Wireless Qi2 15W Ultra Slim MagSafe Power Bank Only $15.xx on Amazon (Reg $27)",
-      "category": "Tech Accessories",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/lisen-wireless-ultra-slim-magsafe-power-bank/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/LISEN-Ultra-Slim-MagSafe-Power-Bank-840x630.png",
-      "promo_code": "B6DIX4IS",
-      "was_price": 27.0,
-      "now_price": 15.0,
-      "discount_pct": 44.4,
-      "published_at": "2026-12-18T15:23:33+00:00",
-      "deal_score": 76.3
+      "deal_score": 73.6
     },
     {
       "deal_key": "title:b94589de19acb7bc",
@@ -320,7 +336,23 @@
       "now_price": 6.5,
       "discount_pct": 35.0,
       "published_at": "2026-12-18T17:55:51+00:00",
-      "deal_score": 75.5
+      "deal_score": 72.4
+    },
+    {
+      "deal_key": "title:a46892ea5fff7f0e",
+      "asin": null,
+      "title": "Grace & Stella Lip Balm Butter Trio (3-Pack) Only $22.xx on Amazon (Reg $45)",
+      "category": "Beauty",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/grace-stella-lip-balm-butter/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/grace-stella-Lip-Balm-Butter-Trio-840x630.png",
+      "promo_code": null,
+      "was_price": 45.0,
+      "now_price": 22.0,
+      "discount_pct": 51.1,
+      "published_at": "2026-12-19T16:51:41+00:00",
+      "deal_score": 71.1
     },
     {
       "deal_key": "title:c2eaf3366a429986",
@@ -336,23 +368,23 @@
       "now_price": 4.72,
       "discount_pct": 60.6,
       "published_at": "2026-12-19T00:10:36+00:00",
-      "deal_score": 74.1
+      "deal_score": 70.9
     },
     {
-      "deal_key": "title:8c33021c3bb434ae",
+      "deal_key": "title:af51aa8065385a90",
       "asin": null,
-      "title": "medicube Exosome Shot Zero 2,000 Facial Serum only $10 shipped (Reg. $39!)",
+      "title": "Laura Geller Balance-n-Brighten Foundation UNDER $17.50! (Reg $38)",
       "category": "Beauty",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/medicube-exosome-shot-zero-2000-facial-serum-deal/",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/laura-geller-sale/",
       "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/10/medicube-Exosome-Shot-Zero-630x578.jpg",
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2024/03/laura-geller-makeup-150x150.jpg",
       "promo_code": null,
-      "was_price": 39.0,
-      "now_price": 10.0,
-      "discount_pct": 74.4,
-      "published_at": "2026-12-17T21:02:00+00:00",
-      "deal_score": 72.9
+      "was_price": 38.0,
+      "now_price": 17.5,
+      "discount_pct": 53.9,
+      "published_at": "2026-12-19T18:59:31+00:00",
+      "deal_score": 69.5
     },
     {
       "deal_key": "title:5a4203c2a98cabc6",
@@ -368,7 +400,39 @@
       "now_price": 30.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T17:57:04+00:00",
-      "deal_score": 72.5
+      "deal_score": 69.4
+    },
+    {
+      "deal_key": "title:125169a928598bbb",
+      "asin": null,
+      "title": "VERB Ghost Shampoo & Conditioner Duo Just $23 Shipped on Amazon (Reg. $39)",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/verb-haircare/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 39.0,
+      "now_price": 23.0,
+      "discount_pct": 41.0,
+      "published_at": "2026-12-19T17:04:42+00:00",
+      "deal_score": 69.1
+    },
+    {
+      "deal_key": "title:64b5ad0a5c43086c",
+      "asin": null,
+      "title": "Persil Laundry Detergent 110 Loads Just $9.96 Shipped on Amazon (Reg. $17)",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-persil-laundry-detergent/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 17.0,
+      "now_price": 9.96,
+      "discount_pct": 41.4,
+      "published_at": "2026-12-19T16:33:40+00:00",
+      "deal_score": 69.1
     },
     {
       "deal_key": "title:22886d9c3b5a97c6",
@@ -384,7 +448,7 @@
       "now_price": 10.0,
       "discount_pct": 54.5,
       "published_at": "2026-12-18T17:32:56+00:00",
-      "deal_score": 72.1
+      "deal_score": 68.9
     },
     {
       "deal_key": "title:7a94a2d778ced98c",
@@ -400,7 +464,7 @@
       "now_price": 12.5,
       "discount_pct": 50.0,
       "published_at": "2026-12-19T00:10:00+00:00",
-      "deal_score": 71.7
+      "deal_score": 68.6
     },
     {
       "deal_key": "title:c599f22eba1753e4",
@@ -416,7 +480,23 @@
       "now_price": 24.98,
       "discount_pct": 58.4,
       "published_at": "2026-12-18T20:33:09+00:00",
-      "deal_score": 71.5
+      "deal_score": 68.3
+    },
+    {
+      "deal_key": "title:9f68c9f244ef6e45",
+      "asin": null,
+      "title": "Huggies Simply Clean 704ct Wipes Only $9.xx on Amazon (Reg. $17)",
+      "category": "Everyday Essentials",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/amazon-huggies-simply-clean-704ct-wipes-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/Huggies-Frangrance-free-wipes-840x630.jpg",
+      "promo_code": null,
+      "was_price": 17.0,
+      "now_price": 9.0,
+      "discount_pct": 47.1,
+      "published_at": "2026-12-19T12:59:34+00:00",
+      "deal_score": 67.3
     },
     {
       "deal_key": "title:d5506e1e68fc3db2",
@@ -432,7 +512,7 @@
       "now_price": 9.0,
       "discount_pct": 30.7,
       "published_at": "2026-12-18T20:15:13+00:00",
-      "deal_score": 69.8
+      "deal_score": 66.6
     },
     {
       "deal_key": "title:d2b55b74afbb23ba",
@@ -448,7 +528,7 @@
       "now_price": 8.79,
       "discount_pct": 45.1,
       "published_at": "2026-12-19T01:50:00+00:00",
-      "deal_score": 69.4
+      "deal_score": 66.2
     },
     {
       "deal_key": "title:23040bfe5aef38cd",
@@ -464,7 +544,7 @@
       "now_price": 15.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-19T10:21:37+00:00",
-      "deal_score": 69.3
+      "deal_score": 66.1
     },
     {
       "deal_key": "title:1a45a692eebf5c1e",
@@ -480,55 +560,23 @@
       "now_price": 34.0,
       "discount_pct": 55.0,
       "published_at": "2026-12-19T01:00:00+00:00",
-      "deal_score": 69.0
+      "deal_score": 65.8
     },
     {
-      "deal_key": "title:32a33c129a2b8efe",
+      "deal_key": "title:91099850e9fca256",
       "asin": null,
-      "title": "20% Off Select Owala Water Bottles at Target – Prices Start at Just $15.xx!",
+      "title": "*HOT* Decorative Y-Weave Storage Baskets at Target: 40% off!",
       "category": "Home & Kitchen",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/target-owala-water-bottles/",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/y-weave-decorative-storage-baskets-deal/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Owala-Water-Bottles-840x630.jpg",
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2024/01/Y-Weave-XL-Curved-Decorative-Storage-Basket.jpg",
       "promo_code": null,
-      "was_price": 35.0,
-      "now_price": 15.0,
-      "discount_pct": 57.1,
-      "published_at": "2026-12-18T15:16:11+00:00",
-      "deal_score": 68.9
-    },
-    {
-      "deal_key": "title:5734f2ba7f81c156",
-      "asin": null,
-      "title": "Vaseline Lip Balm Holiday 5-Pack Just $9.89 Shipped on Amazon (Reg. $18)",
-      "category": "Beauty",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/vaseline-lip-balm/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 18.0,
-      "now_price": 9.89,
-      "discount_pct": 45.1,
-      "published_at": "2026-12-18T20:30:33+00:00",
-      "deal_score": 67.5
-    },
-    {
-      "deal_key": "title:94a6c59a5a42800d",
-      "asin": null,
-      "title": "Amazon Outlet Super Saturday Sale: Up to 54% off + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Amazon-Outlet-Super-Saturday-Sale-Up-to-54-off-free-shipping-w-Prime/22519137.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797674210-product-trimmed.jpg?h=184&w=250",
-      "promo_code": null,
-      "was_price": 70.0,
-      "now_price": 37.0,
-      "discount_pct": 47.1,
-      "published_at": "2026-12-19T09:56:56+00:00",
-      "deal_score": 67.4
+      "was_price": 10.0,
+      "now_price": 6.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-19T17:00:00+00:00",
+      "deal_score": 64.4
     },
     {
       "deal_key": "title:209f16df288b90b9",
@@ -544,55 +592,71 @@
       "now_price": 3.0,
       "discount_pct": 49.7,
       "published_at": "2026-12-18T23:52:07+00:00",
-      "deal_score": 67.4
+      "deal_score": 64.3
     },
     {
-      "deal_key": "title:79f107948ef626c6",
+      "deal_key": "title:94a6c59a5a42800d",
       "asin": null,
-      "title": "Ruffles Chips 40-Pack for $7.45 Shipped at Amazon",
+      "title": "Amazon Outlet Super Saturday Sale: Up to 54% off + free shipping w/ Prime",
       "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/ruffles-potato-chips-40-count-10-shipped-at-amazon/",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Amazon-Outlet-Super-Saturday-Sale-Up-to-54-off-free-shipping-w-Prime/22519137.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/07/Ruffles-Original-Potato-Chips-40-Pack-in-the-Box.jpg",
+      "image_url": "https://d.dlnws.com/64599/1797674210-product-trimmed.jpg?h=184&w=250",
       "promo_code": null,
-      "was_price": 15.64,
-      "now_price": 7.45,
-      "discount_pct": 52.4,
-      "published_at": "2026-12-18T12:29:27+00:00",
-      "deal_score": 65.1
-    },
-    {
-      "deal_key": "title:1bc1b65c31f1dc42",
-      "asin": null,
-      "title": "MagSafe Car Mount Chargers from Under $14 (Reg. Up to $32)",
-      "category": "Tech Accessories",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/car-phone-holder-sale/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2025/12/joyroom-suction-charger-150x150.jpg",
-      "promo_code": null,
-      "was_price": 32.0,
-      "now_price": 14.0,
-      "discount_pct": 56.2,
-      "published_at": "2026-12-18T16:48:17+00:00",
-      "deal_score": 64.9
-    },
-    {
-      "deal_key": "title:9f68c9f244ef6e45",
-      "asin": null,
-      "title": "Huggies Simply Clean 704ct Wipes Only $9.xx on Amazon (Reg. $17)",
-      "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/amazon-huggies-simply-clean-704ct-wipes-deal/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/Huggies-Frangrance-free-wipes-840x630.jpg",
-      "promo_code": null,
-      "was_price": 17.0,
-      "now_price": 9.0,
+      "was_price": 70.0,
+      "now_price": 37.0,
       "discount_pct": 47.1,
-      "published_at": "2026-12-18T18:21:34+00:00",
-      "deal_score": 63.9
+      "published_at": "2026-12-19T09:56:56+00:00",
+      "deal_score": 64.2
+    },
+    {
+      "deal_key": "title:ba2b96fa2c7aff84",
+      "asin": null,
+      "title": "Score Rare Savings on Our Team-Fave medicube Beauty Picks on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/medicube/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 22.9,
+      "now_price": 15.3,
+      "discount_pct": 33.2,
+      "published_at": "2026-12-19T13:13:00+00:00",
+      "deal_score": 63.0
+    },
+    {
+      "deal_key": "title:7d5fab0f69e7b1da",
+      "asin": null,
+      "title": "Streamlight PocketMate 325-Lumen USB Rechargeable Clip-On Flashlight for $18 + free shipping w/ Prime",
+      "category": "Tech Accessories",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/products/Streamlight/Streamlight-Pocket-Mate-325-Lumen-USB-Rechargeable-Clip-On-Flashlight/574385.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797694422-product-trimmed.jpg?h=223&w=250",
+      "promo_code": null,
+      "was_price": 26.0,
+      "now_price": 18.0,
+      "discount_pct": 30.8,
+      "published_at": "2026-12-19T15:33:49+00:00",
+      "deal_score": 62.4
+    },
+    {
+      "deal_key": "title:26f9708d70dea58e",
+      "asin": null,
+      "title": "Vaseline Lip Balm Holiday 5-Pack for $9.89 Shipped at Amazon",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/vaseline-lip-balm-holiday-5-pack-for-9-89-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Vaseline-Lip-Balm-Holiday-5-Pack-Gift-Box.jpg",
+      "promo_code": null,
+      "was_price": 17.99,
+      "now_price": 9.89,
+      "discount_pct": 45.0,
+      "published_at": "2026-12-19T00:46:52+00:00",
+      "deal_score": 61.8
     },
     {
       "deal_key": "title:4650dca1d2e2bd22",
@@ -608,23 +672,7 @@
       "now_price": 3.5,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T13:08:00+00:00",
-      "deal_score": 63.9
-    },
-    {
-      "deal_key": "title:c25c91a3693951d0",
-      "asin": null,
-      "title": "RESTOCKED! Lowe’s Jumbo Dumplings Are Just $12.98 Shipped!",
-      "category": "Tech Accessories",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/lowes-squishies/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/lowes-jumbo-dumplings-840x630.png",
-      "promo_code": null,
-      "was_price": 25.0,
-      "now_price": 12.98,
-      "discount_pct": 48.1,
-      "published_at": "2026-12-18T15:35:05+00:00",
-      "deal_score": 63.6
+      "deal_score": 60.7
     },
     {
       "deal_key": "title:2eef8314ac058d52",
@@ -640,39 +688,39 @@
       "now_price": 22.61,
       "discount_pct": 35.0,
       "published_at": "2026-12-19T02:10:00+00:00",
-      "deal_score": 63.4
+      "deal_score": 60.3
     },
     {
-      "deal_key": "title:539ddfcb5cce8e6a",
+      "deal_key": "title:63a35e76999514d3",
       "asin": null,
-      "title": "belVita 40ct Snack Packs from $10.80 Shipped (Reg $22!)",
-      "category": "Everyday Essentials",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/belvita-biscuits-on-sale/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/05/belvita-snack-packs-150x150.jpg",
-      "promo_code": null,
-      "was_price": 22.0,
-      "now_price": 10.8,
-      "discount_pct": 50.9,
-      "published_at": "2026-12-18T16:09:54+00:00",
-      "deal_score": 61.5
-    },
-    {
-      "deal_key": "title:ecdec3a1de9e766d",
-      "asin": null,
-      "title": "50% OFF Stanley Tumblers (From ONLY $12.50)!",
+      "title": "Warners Panty 3pk ONLY $8.40! (Reg $13.50)",
       "category": "Home & Kitchen",
       "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/stanley-tumblers-sale/",
+      "source_url": "https://passionatepennypincher.com/warners-womens-panties/",
       "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/11/Target-Stanley-150x150.jpg",
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/02/warners-panties-no-dig-150x150.jpg",
       "promo_code": null,
-      "was_price": null,
-      "now_price": 12.5,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-18T15:14:38+00:00",
-      "deal_score": 60.6
+      "was_price": 13.5,
+      "now_price": 8.4,
+      "discount_pct": 37.8,
+      "published_at": "2026-12-19T18:31:52+00:00",
+      "deal_score": 59.7
+    },
+    {
+      "deal_key": "title:058daf68f695d023",
+      "asin": null,
+      "title": "Quilted Northern Toilet Paper Mega Rolls 18-Pack Just $14.89 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/quilted-northern-toilet-paper/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 18.97,
+      "now_price": 14.89,
+      "discount_pct": 21.5,
+      "published_at": "2026-12-19T18:34:00+00:00",
+      "deal_score": 57.9
     },
     {
       "deal_key": "title:6630c920c40d58d9",
@@ -688,7 +736,7 @@
       "now_price": 6.0,
       "discount_pct": 39.9,
       "published_at": "2026-12-18T20:35:21+00:00",
-      "deal_score": 60.4
+      "deal_score": 57.2
     },
     {
       "deal_key": "asin:B07GKVBQDG",
@@ -704,55 +752,7 @@
       "now_price": 3.28,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T20:25:00+00:00",
-      "deal_score": 60.4
-    },
-    {
-      "deal_key": "title:43233ae3ad6fb406",
-      "asin": null,
-      "title": "Elemis 5-Piece Mini Skincare Set $29",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/elemis-5-piece-mini-skincare-set-29/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Elemis-On-The-Go-Mini-Must-Haves-Set.jpg",
-      "promo_code": null,
-      "was_price": 60.0,
-      "now_price": 29.0,
-      "discount_pct": 51.7,
-      "published_at": "2026-12-18T12:21:30+00:00",
-      "deal_score": 58.6
-    },
-    {
-      "deal_key": "title:86da4746c4145968",
-      "asin": null,
-      "title": "*HOT* Bath & Body Works: $2 Hand Sanitizers, $3 Mini Body Care, and $4 Lip Care!",
-      "category": "Everyday Essentials",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/bath-body-works-gifts-today/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2025/12/Bath-Body-stocking-stuffers-630x763.jpg",
-      "promo_code": null,
-      "was_price": 4.0,
-      "now_price": 2.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-17T21:59:00+00:00",
-      "deal_score": 58.6
-    },
-    {
-      "deal_key": "title:d92912d943f95a84",
-      "asin": null,
-      "title": "TWO Rorry PalmGo Portable Power Banks for just $14.99 each, shipped!",
-      "category": "Tech Accessories",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/rorry-palmgo-portable-power-banks-deal/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/RORRY-PalmGo-Portable-Charger-Power-Bank.jpg",
-      "promo_code": null,
-      "was_price": 29.99,
-      "now_price": 14.99,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-17T21:41:13+00:00",
-      "deal_score": 58.4
+      "deal_score": 57.2
     },
     {
       "deal_key": "title:1af4cc46003e824b",
@@ -768,7 +768,7 @@
       "now_price": 6.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T12:07:00+00:00",
-      "deal_score": 57.5
+      "deal_score": 54.3
     },
     {
       "deal_key": "title:164ebb45de7c13fe",
@@ -784,7 +784,7 @@
       "now_price": 4.81,
       "discount_pct": 30.0,
       "published_at": "2026-12-18T20:59:05+00:00",
-      "deal_score": 54.6
+      "deal_score": 51.4
     },
     {
       "deal_key": "title:0fbc2024e8c10a2a",
@@ -800,7 +800,7 @@
       "now_price": 8.43,
       "discount_pct": 30.0,
       "published_at": "2026-12-18T16:59:52+00:00",
-      "deal_score": 53.2
+      "deal_score": 50.0
     },
     {
       "deal_key": "asin:B0DK4FDMRM",
@@ -816,7 +816,7 @@
       "now_price": 2.57,
       "discount_pct": 26.6,
       "published_at": "2026-12-18T18:00:48+00:00",
-      "deal_score": 51.5
+      "deal_score": 48.4
     },
     {
       "deal_key": "title:128252330fbbcd25",
@@ -832,23 +832,7 @@
       "now_price": 20.0,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T15:05:09+00:00",
-      "deal_score": 50.5
-    },
-    {
-      "deal_key": "title:f0662091257f6fb7",
-      "asin": null,
-      "title": "Cordless Electric Screwdriver JUST $30! (Reg $50)",
-      "category": "Tech Accessories",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/electric-screwdriver/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/07/Tilswall-4V-Electric-Screwdriver-Cordless-150x150.jpg",
-      "promo_code": null,
-      "was_price": 50.0,
-      "now_price": 30.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-18T18:24:38+00:00",
-      "deal_score": 49.7
+      "deal_score": 47.4
     },
     {
       "deal_key": "title:98d3eec6cbfbbcdd",
@@ -864,7 +848,7 @@
       "now_price": 23.99,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T18:44:00+00:00",
-      "deal_score": 47.8
+      "deal_score": 44.7
     }
   ]
 }
