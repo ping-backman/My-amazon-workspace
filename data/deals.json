@@ -1,54 +1,134 @@
 {
-  "generated_at": "2026-12-20T12:31:32.179551+00:00",
-  "count": 63,
+  "generated_at": "2026-12-20T21:43:57.628756+00:00",
+  "count": 58,
   "deals": [
     {
-      "deal_key": "title:055ecb9003c48d91",
+      "deal_key": "title:853888d94feabebb",
       "asin": null,
-      "title": "Cordless Water Flosser Only $7.99 Shipped on Amazon",
-      "category": "Tech Accessories",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/coslus-water-flosser/",
+      "title": "Gifts Under $1 Million Clearance Sale at Woot: Up to 83% off + free shipping w/ Prime",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Gifts-Under-1-Million-Clearance-Sale-at-Woot-Up-to-83-off-free-shipping-w-Prime/22489461.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "MWV02MD5",
-      "was_price": 42.99,
-      "now_price": 7.99,
-      "discount_pct": 81.4,
-      "published_at": "2026-12-19T15:54:00+00:00",
-      "deal_score": 101.8
+      "image_url": "https://d.dlnws.com/64599/1797783079-product-trimmed.jpg?h=250&w=189",
+      "promo_code": null,
+      "was_price": 365.0,
+      "now_price": 1.0,
+      "discount_pct": 83.0,
+      "published_at": "2026-12-20T16:11:30+00:00",
+      "deal_score": 92.1
     },
     {
-      "deal_key": "title:44adfc233a18b04f",
+      "deal_key": "title:63b592fd02219ee4",
       "asin": null,
-      "title": "Linens & Hutch Plush Ruched Throw Blanket ONLY $40 Shipped (Reg. $169)",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/linens-and-hutch-blanket/",
+      "title": "PrunePro 8.2\" Bypass Pruning Shears for $9 + free shipping w/ Prime",
+      "category": "Everyday Essentials",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Prune-Pro-8-2-Bypass-Pruning-Shears-for-9-free-shipping-w-Prime/22458883.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "HIPTHROW",
-      "was_price": 169.0,
-      "now_price": 40.0,
-      "discount_pct": 76.3,
-      "published_at": "2026-12-19T03:00:00+00:00",
-      "deal_score": 89.0
+      "image_url": "https://d.dlnws.com/64599/1788063074-draftworks_img_suc7brpdvofr2nhehlb.jpeg?h=250&w=250",
+      "promo_code": "Y4JE3WJG",
+      "was_price": 20.0,
+      "now_price": 9.0,
+      "discount_pct": 55.0,
+      "published_at": "2026-12-20T16:01:04+00:00",
+      "deal_score": 92.0
     },
     {
-      "deal_key": "title:5f99dca87b6bf3eb",
+      "deal_key": "title:b6d7c4681a9eb092",
       "asin": null,
-      "title": "Homesick KFC Candle Just $7.85 on NordstromRack.com (Reg. $30) | Finger Lickin’ Good Deal!",
+      "title": "Burrito Tortilla Blankets from $4.99 on Amazon",
       "category": "Home & Kitchen",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/homesick-candles/",
+      "source_url": "https://hip2save.com/deals/burrito-tortilla-blanket/",
       "canonical_amazon_url": null,
       "image_url": null,
       "promo_code": null,
-      "was_price": 30.0,
-      "now_price": 7.85,
-      "discount_pct": 73.8,
-      "published_at": "2026-12-19T15:30:47+00:00",
-      "deal_score": 82.9
+      "was_price": 21.23,
+      "now_price": 4.99,
+      "discount_pct": 76.5,
+      "published_at": "2026-12-20T14:15:33+00:00",
+      "deal_score": 89.3
+    },
+    {
+      "deal_key": "title:c3b22419793679c3",
+      "asin": null,
+      "title": "NEW CODE! Smart Bird Feeder with Camera Only $35.xx on Amazon (Reg. $100)",
+      "category": "Home & Kitchen",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/minikey-smart-bird-feeder/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Smart-Bird-Feeder-with-Camera-840x630.jpg",
+      "promo_code": "N1ARY037",
+      "was_price": 100.0,
+      "now_price": 35.0,
+      "discount_pct": 65.0,
+      "published_at": "2026-12-20T16:02:58+00:00",
+      "deal_score": 88.0
+    },
+    {
+      "deal_key": "title:4bb3248e0ee64c77",
+      "asin": null,
+      "title": "National Tree Company 6-Foot Pre-Lit Flocked Christmas Tree for $39 + free shipping",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/National-Tree-Company-6-Foot-Pre-Lit-Flocked-Christmas-Tree-for-39-free-shipping/22522792.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797785944-product-trimmed.jpg?h=250&w=134",
+      "promo_code": null,
+      "was_price": 210.0,
+      "now_price": 39.0,
+      "discount_pct": 81.4,
+      "published_at": "2026-12-20T16:59:10+00:00",
+      "deal_score": 86.3
+    },
+    {
+      "deal_key": "title:f4f4dba1678800e8",
+      "asin": null,
+      "title": "Tide PODS Free and Gentle 76-Count From $5.xx Each After Offers (Reg. $20)",
+      "category": "Everyday Essentials",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/tide-pods-free-and-gentle-laundry-pacs-amazon-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Tide-Pods-1-840x630.png",
+      "promo_code": null,
+      "was_price": 20.0,
+      "now_price": 5.0,
+      "discount_pct": 75.0,
+      "published_at": "2026-12-20T13:41:09+00:00",
+      "deal_score": 84.2
+    },
+    {
+      "deal_key": "title:d08c23ff34988f86",
+      "asin": null,
+      "title": "30% Off Pillowfort Weighted Plush at Target (Today Only) | Prices from $10!",
+      "category": "Home & Kitchen",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/pillowfort-weighted-plush-pillows/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Pillowfort-Weighted-Plush-840x630.png",
+      "promo_code": null,
+      "was_price": 35.0,
+      "now_price": 10.0,
+      "discount_pct": 71.4,
+      "published_at": "2026-12-20T13:05:19+00:00",
+      "deal_score": 81.8
+    },
+    {
+      "deal_key": "title:6bad7fbd1a47715f",
+      "asin": null,
+      "title": "Touchland x Peanuts Hand Sanitizer & Body Mist Just $13.97 Shipped on Amazon (Reg. $36)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-touchland/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 36.0,
+      "now_price": 13.97,
+      "discount_pct": 61.2,
+      "published_at": "2026-12-20T16:00:00+00:00",
+      "deal_score": 80.7
     },
     {
       "deal_key": "title:98bf9c9e5eaf963e",
@@ -64,23 +144,7 @@
       "now_price": 9.85,
       "discount_pct": 42.0,
       "published_at": "2026-12-20T02:45:00+00:00",
-      "deal_score": 82.8
-    },
-    {
-      "deal_key": "title:f66c99261191b1a1",
-      "asin": null,
-      "title": "Up to 70% Off RTIC Tumblers at Lowe’s – Prices from $4.xx!",
-      "category": "Home & Kitchen",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/rtic-outdoors/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/rtic-tumbler-840x630.png",
-      "promo_code": null,
-      "was_price": 25.0,
-      "now_price": 4.0,
-      "discount_pct": 84.0,
-      "published_at": "2026-12-19T15:50:55+00:00",
-      "deal_score": 82.8
+      "deal_score": 79.6
     },
     {
       "deal_key": "title:b6fb4307a30464a4",
@@ -96,7 +160,7 @@
       "now_price": 1.0,
       "discount_pct": 69.6,
       "published_at": "2026-12-19T22:00:00+00:00",
-      "deal_score": 82.7
+      "deal_score": 79.5
     },
     {
       "deal_key": "title:baf96c6faef67c44",
@@ -112,23 +176,23 @@
       "now_price": 14.0,
       "discount_pct": 61.1,
       "published_at": "2026-12-19T01:13:38+00:00",
-      "deal_score": 81.3
+      "deal_score": 78.7
     },
     {
-      "deal_key": "title:ec8cc5f9b1f75d51",
+      "deal_key": "title:5941b5b1b5581739",
       "asin": null,
-      "title": "Amazon Pet Supplies Sale: Extra 35% off w/ Sub & Save + free shipping w/ Prime",
-      "category": "Everyday Essentials",
+      "title": "17\" Heavy Duty Roasting Pan with Rack for $36 + free shipping",
+      "category": "Home & Kitchen",
       "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Amazon-Pet-Supplies-Sale-Extra-35-off-w-Sub-Save-free-shipping-w-Prime/22519540.html?iref=rss-c196",
+      "source_url": "https://www.dealnews.com/17-Heavy-Duty-Roasting-Pan-with-Rack-for-36-free-shipping/22501040.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797694152-product-trimmed.jpg?h=250&w=249",
-      "promo_code": null,
-      "was_price": 15.6,
-      "now_price": 4.55,
-      "discount_pct": 70.8,
-      "published_at": "2026-12-19T15:29:19+00:00",
-      "deal_score": 81.1
+      "image_url": "https://d.dlnws.com/64599/1797271969-draftworks_img_4afeaa0oon3g9kicbdk.jpeg?h=250&w=250",
+      "promo_code": "XOTXGIK5",
+      "was_price": 60.0,
+      "now_price": 36.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-20T14:37:53+00:00",
+      "deal_score": 76.5
     },
     {
       "deal_key": "title:04a32bff3ef56620",
@@ -144,7 +208,7 @@
       "now_price": 35.0,
       "discount_pct": 81.0,
       "published_at": "2026-12-19T23:30:24+00:00",
-      "deal_score": 79.4
+      "deal_score": 76.2
     },
     {
       "deal_key": "title:343e663754ccb028",
@@ -160,7 +224,7 @@
       "now_price": 8.0,
       "discount_pct": 81.4,
       "published_at": "2026-12-19T16:20:05+00:00",
-      "deal_score": 78.9
+      "deal_score": 75.7
     },
     {
       "deal_key": "title:6a4338ab235b30ac",
@@ -176,7 +240,7 @@
       "now_price": 8.0,
       "discount_pct": 52.6,
       "published_at": "2026-12-19T00:19:00+00:00",
-      "deal_score": 75.9
+      "deal_score": 73.6
     },
     {
       "deal_key": "title:f9015c23e4f7da90",
@@ -192,7 +256,7 @@
       "now_price": 2.99,
       "discount_pct": 70.1,
       "published_at": "2026-12-19T12:14:08+00:00",
-      "deal_score": 75.6
+      "deal_score": 72.3
     },
     {
       "deal_key": "title:ea9115d464e98ed4",
@@ -208,7 +272,7 @@
       "now_price": 7.0,
       "discount_pct": 64.5,
       "published_at": "2026-12-19T21:24:41+00:00",
-      "deal_score": 75.4
+      "deal_score": 72.2
     },
     {
       "deal_key": "title:ac41e638372972d3",
@@ -224,7 +288,7 @@
       "now_price": 7.79,
       "discount_pct": 65.3,
       "published_at": "2026-12-19T19:40:22+00:00",
-      "deal_score": 75.3
+      "deal_score": 72.1
     },
     {
       "deal_key": "title:f54317a22c192bdc",
@@ -240,7 +304,7 @@
       "now_price": 22.99,
       "discount_pct": 64.1,
       "published_at": "2026-12-19T21:36:14+00:00",
-      "deal_score": 75.2
+      "deal_score": 72.0
     },
     {
       "deal_key": "title:0c876d63a26f175d",
@@ -256,23 +320,7 @@
       "now_price": 3.94,
       "discount_pct": 67.2,
       "published_at": "2026-12-20T01:20:22+00:00",
-      "deal_score": 74.4
-    },
-    {
-      "deal_key": "title:256d22e553c1ba74",
-      "asin": null,
-      "title": "Degree Men UltraClear Antiperspirant Deodorant Pack of 4 Only $7.xx on Amazon (Reg. $20)",
-      "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/degree-ultraclear-antiperspirant-deodorant-pack-of-4/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/10/Degree-Men-UltraClear-Antiperspirant-Deodorant-840x630.png",
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 7.0,
-      "discount_pct": 65.0,
-      "published_at": "2026-12-19T15:18:33+00:00",
-      "deal_score": 73.6
+      "deal_score": 71.2
     },
     {
       "deal_key": "title:7988cea4f3df5a95",
@@ -288,55 +336,7 @@
       "now_price": 6.99,
       "discount_pct": 61.1,
       "published_at": "2026-12-19T21:48:36+00:00",
-      "deal_score": 73.5
-    },
-    {
-      "deal_key": "title:c25d3137eda97036",
-      "asin": null,
-      "title": "Kitsch Full-Sized Hair Perfume $5 (Reg $20)",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/kitsch-hair-perfume-5-reg-20/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/09/Kitsch-Hair-Perfume.jpg",
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 5.0,
-      "discount_pct": 75.0,
-      "published_at": "2026-12-18T21:47:38+00:00",
-      "deal_score": 73.4
-    },
-    {
-      "deal_key": "title:5d9b67a77b857db1",
-      "asin": null,
-      "title": "Carter’s Baby 2-Piece Holiday Set $5.99 (Reg $24)",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/carters-baby-2-piece-holiday-set-6-99-reg-24/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Carters-Baby-2-Piece-Bodysuit-Pant-Set-in-Mommys-Holiday-Helper-Style.jpg",
-      "promo_code": null,
-      "was_price": 24.0,
-      "now_price": 5.99,
-      "discount_pct": 75.0,
-      "published_at": "2026-12-18T21:37:43+00:00",
-      "deal_score": 73.4
-    },
-    {
-      "deal_key": "title:5941b5b1b5581739",
-      "asin": null,
-      "title": "17\" Heavy Duty Roasting Pan with Rack for $36 + free shipping",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/17-Heavy-Duty-Roasting-Pan-with-Rack-for-36-free-shipping/22501040.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797271969-draftworks_img_4afeaa0oon3g9kicbdk.jpeg?h=250&w=250",
-      "promo_code": "XOTXGIK5",
-      "was_price": 60.0,
-      "now_price": 36.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-19T19:36:15+00:00",
-      "deal_score": 73.1
+      "deal_score": 70.3
     },
     {
       "deal_key": "title:982ebcbecefdb62b",
@@ -352,7 +352,7 @@
       "now_price": 7.0,
       "discount_pct": 64.9,
       "published_at": "2026-12-19T13:49:09+00:00",
-      "deal_score": 73.0
+      "deal_score": 69.8
     },
     {
       "deal_key": "title:9444c95166f8dff0",
@@ -368,7 +368,23 @@
       "now_price": 7.5,
       "discount_pct": 70.0,
       "published_at": "2026-12-19T16:14:03+00:00",
-      "deal_score": 72.9
+      "deal_score": 69.7
+    },
+    {
+      "deal_key": "title:170a82ae68792a22",
+      "asin": null,
+      "title": "Degree Men’s Deodorant Spray 3-Pack for $7.79 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/degree-mens-deodorant-spray-3-pack-for-7-79-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Degree-Men-Antiperspirant-Dry-Spray-3-Pack.jpg",
+      "promo_code": null,
+      "was_price": 17.22,
+      "now_price": 7.79,
+      "discount_pct": 54.8,
+      "published_at": "2026-12-20T05:51:36+00:00",
+      "deal_score": 69.3
     },
     {
       "deal_key": "title:a83ab54c7fa94540",
@@ -384,71 +400,7 @@
       "now_price": 11.99,
       "discount_pct": 60.0,
       "published_at": "2026-12-19T16:44:45+00:00",
-      "deal_score": 71.1
-    },
-    {
-      "deal_key": "title:410e3579434846a7",
-      "asin": null,
-      "title": "Adidas Pet Tees $9.80 Shipped – Limited Stock!",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/adidas-pet-tees-12-shipped/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Adidas-Pet-Cali-Tee-1.jpg",
-      "promo_code": "HOLIDAY",
-      "was_price": null,
-      "now_price": 9.8,
-      "discount_pct": 30.0,
-      "published_at": "2026-12-19T21:11:10+00:00",
-      "deal_score": 69.6
-    },
-    {
-      "deal_key": "title:a3b08d06911d3920",
-      "asin": null,
-      "title": "ChapStick Holiday Lip Balm 3-Pack Only $3.50 on Amazon",
-      "category": "Beauty",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/chapstick/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 6.99,
-      "now_price": 3.5,
-      "discount_pct": 49.9,
-      "published_at": "2026-12-19T17:20:00+00:00",
-      "deal_score": 69.2
-    },
-    {
-      "deal_key": "title:ee0a74cf64211bbd",
-      "asin": null,
-      "title": "Self-Adhesive 3D Acoustic Wall Panels 12-Pack for $40 + free shipping",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Self-Adhesive-3-D-Acoustic-Wall-Panels-12-Pack-for-40-free-shipping/22522273.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797755599-81ncrr-scl.jpg?h=250&w=250",
-      "promo_code": null,
-      "was_price": 80.0,
-      "now_price": 40.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-20T08:33:28+00:00",
-      "deal_score": 68.6
-    },
-    {
-      "deal_key": "title:5734f2ba7f81c156",
-      "asin": null,
-      "title": "Vaseline Lip Balm Holiday 5-Pack Just $9.89 Shipped on Amazon (Reg. $18)",
-      "category": "Beauty",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/vaseline-lip-balm/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 18.0,
-      "now_price": 9.89,
-      "discount_pct": 45.1,
-      "published_at": "2026-12-19T23:30:00+00:00",
-      "deal_score": 68.5
+      "deal_score": 67.9
     },
     {
       "deal_key": "title:da9448604af4735a",
@@ -464,22 +416,6 @@
       "now_price": 3.31,
       "discount_pct": 66.9,
       "published_at": "2026-12-18T20:59:00+00:00",
-      "deal_score": 68.3
-    },
-    {
-      "deal_key": "title:209f16df288b90b9",
-      "asin": null,
-      "title": "Neutrogena 20-Count Wipes $3 Each Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/neutrogena-20-count-wipes-5-47-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2022/12/Neutrogena-Makeup-Remover-Facial-Cleansing-Towelette-Singles-1.jpg",
-      "promo_code": null,
-      "was_price": 5.97,
-      "now_price": 3.0,
-      "discount_pct": 49.7,
-      "published_at": "2026-12-19T23:08:00+00:00",
       "deal_score": 67.1
     },
     {
@@ -496,87 +432,55 @@
       "now_price": 6.5,
       "discount_pct": 35.0,
       "published_at": "2026-12-18T17:55:51+00:00",
-      "deal_score": 67.1
+      "deal_score": 67.0
     },
     {
-      "deal_key": "title:0ec0162a41fe2a80",
+      "deal_key": "title:410e3579434846a7",
       "asin": null,
-      "title": "Christmas Mugs $3.75 Each at Target",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/target-mugs/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/05/Christmas-Mugs.jpg",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 3.75,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-19T19:01:09+00:00",
-      "deal_score": 65.9
-    },
-    {
-      "deal_key": "title:a46892ea5fff7f0e",
-      "asin": null,
-      "title": "Grace & Stella Lip Balm Butter Trio (3-Pack) Only $22.xx on Amazon (Reg $45)",
-      "category": "Beauty",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/grace-stella-lip-balm-butter/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/grace-stella-Lip-Balm-Butter-Trio-840x630.png",
-      "promo_code": null,
-      "was_price": 45.0,
-      "now_price": 22.0,
-      "discount_pct": 51.1,
-      "published_at": "2026-12-19T16:51:41+00:00",
-      "deal_score": 65.8
-    },
-    {
-      "deal_key": "title:c2eaf3366a429986",
-      "asin": null,
-      "title": "Gold Bond Body Cream $4.72 Shipped at Amazon",
+      "title": "Adidas Pet Tees $9.80 Shipped – Limited Stock!",
       "category": "Everyday Essentials",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/gold-bond-body-cream-4-72-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/adidas-pet-tees-12-shipped/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Gold-Bond-Softening-Cashmere-Cream-Body-Lotion-14oz.jpg",
-      "promo_code": null,
-      "was_price": 11.99,
-      "now_price": 4.72,
-      "discount_pct": 60.6,
-      "published_at": "2026-12-19T00:10:36+00:00",
-      "deal_score": 65.6
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Adidas-Pet-Cali-Tee-1.jpg",
+      "promo_code": "HOLIDAY",
+      "was_price": null,
+      "now_price": 9.8,
+      "discount_pct": 30.0,
+      "published_at": "2026-12-19T21:11:10+00:00",
+      "deal_score": 66.4
     },
     {
-      "deal_key": "title:daa484d59d5e8d26",
+      "deal_key": "title:ee0a74cf64211bbd",
       "asin": null,
-      "title": "135-Piece Kids Electric Train Set $22.99 Shipped at Amazon",
+      "title": "Self-Adhesive 3D Acoustic Wall Panels 12-Pack for $40 + free shipping",
       "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/135-piece-kids-electric-train-set-22-99-shipped-at-amazon/",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Self-Adhesive-3-D-Acoustic-Wall-Panels-12-Pack-for-40-free-shipping/22522273.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Enephe-135-Piece-Electric-Dinosaur-Train-Set.jpg",
+      "image_url": "https://d.dlnws.com/64599/1797755599-81ncrr-scl.jpg?h=250&w=250",
       "promo_code": null,
-      "was_price": 45.99,
-      "now_price": 22.99,
+      "was_price": 80.0,
+      "now_price": 40.0,
       "discount_pct": 50.0,
-      "published_at": "2026-12-19T17:04:56+00:00",
-      "deal_score": 65.2
+      "published_at": "2026-12-20T08:33:28+00:00",
+      "deal_score": 65.4
     },
     {
-      "deal_key": "title:af51aa8065385a90",
+      "deal_key": "title:5734f2ba7f81c156",
       "asin": null,
-      "title": "Laura Geller Balance-n-Brighten Foundation UNDER $17.50! (Reg $38)",
+      "title": "Vaseline Lip Balm Holiday 5-Pack Just $9.89 Shipped on Amazon (Reg. $18)",
       "category": "Beauty",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/laura-geller-sale/",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/vaseline-lip-balm/",
       "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2024/03/laura-geller-makeup-150x150.jpg",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 38.0,
-      "now_price": 17.5,
-      "discount_pct": 53.9,
-      "published_at": "2026-12-19T18:59:31+00:00",
-      "deal_score": 64.2
+      "was_price": 18.0,
+      "now_price": 9.89,
+      "discount_pct": 45.1,
+      "published_at": "2026-12-19T23:30:00+00:00",
+      "deal_score": 65.3
     },
     {
       "deal_key": "title:5a4203c2a98cabc6",
@@ -592,55 +496,7 @@
       "now_price": 30.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T17:57:04+00:00",
-      "deal_score": 64.1
-    },
-    {
-      "deal_key": "title:64b5ad0a5c43086c",
-      "asin": null,
-      "title": "Persil Laundry Detergent 110 Loads Just $9.96 Shipped on Amazon (Reg. $17)",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/amazon-persil-laundry-detergent/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 17.0,
-      "now_price": 9.96,
-      "discount_pct": 41.4,
-      "published_at": "2026-12-19T16:33:40+00:00",
-      "deal_score": 63.9
-    },
-    {
-      "deal_key": "title:125169a928598bbb",
-      "asin": null,
-      "title": "VERB Ghost Shampoo & Conditioner Duo Just $23 Shipped on Amazon (Reg. $39)",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/verb-haircare/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 39.0,
-      "now_price": 23.0,
-      "discount_pct": 41.0,
-      "published_at": "2026-12-19T17:04:42+00:00",
-      "deal_score": 63.8
-    },
-    {
-      "deal_key": "title:aaf5fea084b244b8",
-      "asin": null,
-      "title": "Cable Knit Throw Blanket $29",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/cable-knit-throw-blanket-29/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Peace-Love-World-45x60-Cable-Knit-Throw-in-Merlot.jpg",
-      "promo_code": null,
-      "was_price": 70.0,
-      "now_price": 29.0,
-      "discount_pct": 58.6,
-      "published_at": "2026-12-19T15:34:53+00:00",
-      "deal_score": 63.8
+      "deal_score": 64.0
     },
     {
       "deal_key": "title:22886d9c3b5a97c6",
@@ -659,6 +515,54 @@
       "deal_score": 63.7
     },
     {
+      "deal_key": "title:c2eaf3366a429986",
+      "asin": null,
+      "title": "Gold Bond Body Cream $4.72 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/gold-bond-body-cream-4-72-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Gold-Bond-Softening-Cashmere-Cream-Body-Lotion-14oz.jpg",
+      "promo_code": null,
+      "was_price": 11.99,
+      "now_price": 4.72,
+      "discount_pct": 60.6,
+      "published_at": "2026-12-19T00:10:36+00:00",
+      "deal_score": 63.4
+    },
+    {
+      "deal_key": "title:0ec0162a41fe2a80",
+      "asin": null,
+      "title": "Christmas Mugs $3.75 Each at Target",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/target-mugs/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/05/Christmas-Mugs.jpg",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 3.75,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-19T19:01:09+00:00",
+      "deal_score": 62.7
+    },
+    {
+      "deal_key": "title:daa484d59d5e8d26",
+      "asin": null,
+      "title": "135-Piece Kids Electric Train Set $22.99 Shipped at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/135-piece-kids-electric-train-set-22-99-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Enephe-135-Piece-Electric-Dinosaur-Train-Set.jpg",
+      "promo_code": null,
+      "was_price": 45.99,
+      "now_price": 22.99,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-19T17:04:56+00:00",
+      "deal_score": 62.0
+    },
+    {
       "deal_key": "title:c599f22eba1753e4",
       "asin": null,
       "title": "Bosch 1/4-in Cordless Screwdriver just $24.98 shipped (Reg. $60!)",
@@ -672,7 +576,39 @@
       "now_price": 24.98,
       "discount_pct": 58.4,
       "published_at": "2026-12-18T20:33:09+00:00",
-      "deal_score": 63.1
+      "deal_score": 62.0
+    },
+    {
+      "deal_key": "title:af51aa8065385a90",
+      "asin": null,
+      "title": "Laura Geller Balance-n-Brighten Foundation UNDER $17.50! (Reg $38)",
+      "category": "Beauty",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/laura-geller-sale/",
+      "canonical_amazon_url": null,
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2024/03/laura-geller-makeup-150x150.jpg",
+      "promo_code": null,
+      "was_price": 38.0,
+      "now_price": 17.5,
+      "discount_pct": 53.9,
+      "published_at": "2026-12-19T18:59:31+00:00",
+      "deal_score": 61.0
+    },
+    {
+      "deal_key": "title:aaf5fea084b244b8",
+      "asin": null,
+      "title": "Cable Knit Throw Blanket $29",
+      "category": "Tech Accessories",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/cable-knit-throw-blanket-29/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Peace-Love-World-45x60-Cable-Knit-Throw-in-Merlot.jpg",
+      "promo_code": null,
+      "was_price": 70.0,
+      "now_price": 29.0,
+      "discount_pct": 58.6,
+      "published_at": "2026-12-19T15:34:53+00:00",
+      "deal_score": 60.6
     },
     {
       "deal_key": "title:ba2b96fa2c7aff84",
@@ -688,23 +624,23 @@
       "now_price": 15.3,
       "discount_pct": 33.2,
       "published_at": "2026-12-20T03:30:00+00:00",
-      "deal_score": 62.8
+      "deal_score": 59.5
     },
     {
-      "deal_key": "title:9f68c9f244ef6e45",
+      "deal_key": "title:6630c920c40d58d9",
       "asin": null,
-      "title": "Huggies Simply Clean 704ct Wipes Only $9.xx on Amazon (Reg. $17)",
-      "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/amazon-huggies-simply-clean-704ct-wipes-deal/",
+      "title": "USB-C Charger Block $6 at Amazon",
+      "category": "Tech Accessories",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/usb-c-charger-block-6-99-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/Huggies-Frangrance-free-wipes-840x630.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/03/USB-C-Charger-Block.jpg",
       "promo_code": null,
-      "was_price": 17.0,
-      "now_price": 9.0,
-      "discount_pct": 47.1,
-      "published_at": "2026-12-19T12:59:34+00:00",
-      "deal_score": 62.0
+      "was_price": 9.99,
+      "now_price": 6.0,
+      "discount_pct": 39.9,
+      "published_at": "2026-12-20T01:31:21+00:00",
+      "deal_score": 58.9
     },
     {
       "deal_key": "title:f5b787179500fa66",
@@ -720,7 +656,7 @@
       "now_price": 3.45,
       "discount_pct": 40.1,
       "published_at": "2026-12-19T22:00:19+00:00",
-      "deal_score": 61.0
+      "deal_score": 57.8
     },
     {
       "deal_key": "title:23a811c9c7fbb615",
@@ -736,55 +672,7 @@
       "now_price": 14.95,
       "discount_pct": 40.1,
       "published_at": "2026-12-19T20:32:48+00:00",
-      "deal_score": 60.5
-    },
-    {
-      "deal_key": "title:f6174d9134ea2ae7",
-      "asin": null,
-      "title": "OGX Body Scrub $4 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/ogx-body-scrub-6-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/02/OGX-Body-Scrub.jpg",
-      "promo_code": null,
-      "was_price": 6.97,
-      "now_price": 4.0,
-      "discount_pct": 42.6,
-      "published_at": "2026-12-19T15:04:50+00:00",
-      "deal_score": 60.1
-    },
-    {
-      "deal_key": "title:91099850e9fca256",
-      "asin": null,
-      "title": "*HOT* Decorative Y-Weave Storage Baskets at Target: 40% off!",
-      "category": "Home & Kitchen",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/y-weave-decorative-storage-baskets-deal/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2024/01/Y-Weave-XL-Curved-Decorative-Storage-Basket.jpg",
-      "promo_code": null,
-      "was_price": 10.0,
-      "now_price": 6.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-19T17:00:00+00:00",
-      "deal_score": 59.2
-    },
-    {
-      "deal_key": "title:7d5fab0f69e7b1da",
-      "asin": null,
-      "title": "Streamlight PocketMate 325-Lumen USB Rechargeable Clip-On Flashlight for $18 + free shipping w/ Prime",
-      "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/products/Streamlight/Streamlight-Pocket-Mate-325-Lumen-USB-Rechargeable-Clip-On-Flashlight/574385.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797694422-product-trimmed.jpg?h=223&w=250",
-      "promo_code": null,
-      "was_price": 26.0,
-      "now_price": 18.0,
-      "discount_pct": 30.8,
-      "published_at": "2026-12-19T15:33:49+00:00",
-      "deal_score": 57.1
+      "deal_score": 57.2
     },
     {
       "deal_key": "title:4650dca1d2e2bd22",
@@ -803,6 +691,54 @@
       "deal_score": 57.0
     },
     {
+      "deal_key": "title:f6174d9134ea2ae7",
+      "asin": null,
+      "title": "OGX Body Scrub $4 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/ogx-body-scrub-6-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/02/OGX-Body-Scrub.jpg",
+      "promo_code": null,
+      "was_price": 6.97,
+      "now_price": 4.0,
+      "discount_pct": 42.6,
+      "published_at": "2026-12-19T15:04:50+00:00",
+      "deal_score": 56.8
+    },
+    {
+      "deal_key": "title:91099850e9fca256",
+      "asin": null,
+      "title": "*HOT* Decorative Y-Weave Storage Baskets at Target: 40% off!",
+      "category": "Home & Kitchen",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/y-weave-decorative-storage-baskets-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2024/01/Y-Weave-XL-Curved-Decorative-Storage-Basket.jpg",
+      "promo_code": null,
+      "was_price": 10.0,
+      "now_price": 6.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-19T17:00:00+00:00",
+      "deal_score": 55.9
+    },
+    {
+      "deal_key": "title:76478c4ac9662627",
+      "asin": null,
+      "title": "Dr Teal’s 3-Pound Epsom Salt $4 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/dr-teals-3-pound-epsom-salt-4-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Dr-Teals-Snowy-White-Epsom-Salt.jpg",
+      "promo_code": null,
+      "was_price": 5.87,
+      "now_price": 4.0,
+      "discount_pct": 31.9,
+      "published_at": "2026-12-20T04:31:53+00:00",
+      "deal_score": 55.1
+    },
+    {
       "deal_key": "title:26f9708d70dea58e",
       "asin": null,
       "title": "Vaseline Lip Balm Holiday 5-Pack for $9.89 Shipped at Amazon",
@@ -816,7 +752,7 @@
       "now_price": 9.89,
       "discount_pct": 45.0,
       "published_at": "2026-12-19T00:46:52+00:00",
-      "deal_score": 56.5
+      "deal_score": 54.0
     },
     {
       "deal_key": "title:63a35e76999514d3",
@@ -832,55 +768,7 @@
       "now_price": 8.4,
       "discount_pct": 37.8,
       "published_at": "2026-12-19T18:31:52+00:00",
-      "deal_score": 54.4
-    },
-    {
-      "deal_key": "title:85f70917e53bdd47",
-      "asin": null,
-      "title": "Steam Mop Cleaner $29 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/steam-mop-cleaner-29-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/02/A-Person-using-Wotaste-Steam-Mop-Cleaner.jpg",
-      "promo_code": null,
-      "was_price": 49.99,
-      "now_price": 29.0,
-      "discount_pct": 42.0,
-      "published_at": "2026-12-19T15:39:40+00:00",
-      "deal_score": 53.9
-    },
-    {
-      "deal_key": "title:cede2614329500e0",
-      "asin": null,
-      "title": "Tarte 4-Piece Makeup Kit $32 Shipped",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/tarte-4-piece-makeup-kit-32-shipped/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/07/Tarte-Get-Your-Skin-in-Shape-4-Piece-Kit-on-a-Product-Stand.jpg",
-      "promo_code": null,
-      "was_price": 54.0,
-      "now_price": 32.0,
-      "discount_pct": 40.7,
-      "published_at": "2026-12-19T16:54:05+00:00",
-      "deal_score": 53.6
-    },
-    {
-      "deal_key": "title:058daf68f695d023",
-      "asin": null,
-      "title": "Quilted Northern Toilet Paper Mega Rolls 18-Pack Just $14.89 Shipped on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/quilted-northern-toilet-paper/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 18.97,
-      "now_price": 14.89,
-      "discount_pct": 21.5,
-      "published_at": "2026-12-19T18:34:00+00:00",
-      "deal_score": 52.6
+      "deal_score": 51.2
     },
     {
       "deal_key": "asin:B07GKVBQDG",
@@ -896,23 +784,7 @@
       "now_price": 3.28,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T20:25:00+00:00",
-      "deal_score": 52.0
-    },
-    {
-      "deal_key": "title:12cf2690b0eb7859",
-      "asin": null,
-      "title": "iPhone Fast Charger 4-Pack for $11.99 at Amazon",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/iphone-fast-charger-4-pack-for-11-99-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/GREPHONE-iPhone-Fast-Charger-4-Pack-on-a-Product-Stand.jpg",
-      "promo_code": null,
-      "was_price": 16.99,
-      "now_price": 11.99,
-      "discount_pct": 29.4,
-      "published_at": "2026-12-19T13:34:56+00:00",
-      "deal_score": 51.6
+      "deal_score": 51.0
     },
     {
       "deal_key": "title:1af4cc46003e824b",
@@ -931,6 +803,54 @@
       "deal_score": 51.0
     },
     {
+      "deal_key": "title:85f70917e53bdd47",
+      "asin": null,
+      "title": "Steam Mop Cleaner $29 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/steam-mop-cleaner-29-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/02/A-Person-using-Wotaste-Steam-Mop-Cleaner.jpg",
+      "promo_code": null,
+      "was_price": 49.99,
+      "now_price": 29.0,
+      "discount_pct": 42.0,
+      "published_at": "2026-12-19T15:39:40+00:00",
+      "deal_score": 50.7
+    },
+    {
+      "deal_key": "title:cede2614329500e0",
+      "asin": null,
+      "title": "Tarte 4-Piece Makeup Kit $32 Shipped",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/tarte-4-piece-makeup-kit-32-shipped/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/07/Tarte-Get-Your-Skin-in-Shape-4-Piece-Kit-on-a-Product-Stand.jpg",
+      "promo_code": null,
+      "was_price": 54.0,
+      "now_price": 32.0,
+      "discount_pct": 40.7,
+      "published_at": "2026-12-19T16:54:05+00:00",
+      "deal_score": 50.3
+    },
+    {
+      "deal_key": "title:12cf2690b0eb7859",
+      "asin": null,
+      "title": "iPhone Fast Charger 4-Pack for $11.99 at Amazon",
+      "category": "Tech Accessories",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/iphone-fast-charger-4-pack-for-11-99-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/GREPHONE-iPhone-Fast-Charger-4-Pack-on-a-Product-Stand.jpg",
+      "promo_code": null,
+      "was_price": 16.99,
+      "now_price": 11.99,
+      "discount_pct": 29.4,
+      "published_at": "2026-12-19T13:34:56+00:00",
+      "deal_score": 48.4
+    },
+    {
       "deal_key": "title:164ebb45de7c13fe",
       "asin": null,
       "title": "Welch’s Fruit Snacks, 40-Count, only $4.81 shipped!",
@@ -944,7 +864,7 @@
       "now_price": 4.81,
       "discount_pct": 30.0,
       "published_at": "2026-12-18T20:59:05+00:00",
-      "deal_score": 46.2
+      "deal_score": 45.0
     },
     {
       "deal_key": "title:0fbc2024e8c10a2a",
@@ -976,7 +896,7 @@
       "now_price": 2.57,
       "discount_pct": 26.6,
       "published_at": "2026-12-18T18:00:48+00:00",
-      "deal_score": 43.1
+      "deal_score": 43.0
     },
     {
       "deal_key": "title:128252330fbbcd25",
@@ -1008,7 +928,7 @@
       "now_price": 23.99,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T18:44:00+00:00",
-      "deal_score": 39.4
+      "deal_score": 39.0
     }
   ]
 }
