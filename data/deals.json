@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T05:13:48.057489+00:00",
-  "count": 60,
+  "generated_at": "2026-12-20T12:31:32.179551+00:00",
+  "count": 63,
   "deals": [
     {
       "deal_key": "title:055ecb9003c48d91",
@@ -16,7 +16,7 @@
       "now_price": 7.99,
       "discount_pct": 81.4,
       "published_at": "2026-12-19T15:54:00+00:00",
-      "deal_score": 104.3
+      "deal_score": 101.8
     },
     {
       "deal_key": "title:44adfc233a18b04f",
@@ -31,40 +31,8 @@
       "was_price": 169.0,
       "now_price": 40.0,
       "discount_pct": 76.3,
-      "published_at": "2026-12-20T03:00:00+00:00",
-      "deal_score": 100.0
-    },
-    {
-      "deal_key": "title:63b592fd02219ee4",
-      "asin": null,
-      "title": "PrunePro 8.2\" Bypass Pruning Shears for $9 + free shipping w/ Prime",
-      "category": "Everyday Essentials",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Prune-Pro-8-2-Bypass-Pruning-Shears-for-9-free-shipping-w-Prime/22458883.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1788063074-draftworks_img_suc7brpdvofr2nhehlb.jpeg?h=250&w=250",
-      "promo_code": "Y4JE3WJG",
-      "was_price": 20.0,
-      "now_price": 9.0,
-      "discount_pct": 55.0,
-      "published_at": "2026-12-19T14:47:53+00:00",
+      "published_at": "2026-12-19T03:00:00+00:00",
       "deal_score": 89.0
-    },
-    {
-      "deal_key": "title:75eae150599aa4b0",
-      "asin": null,
-      "title": "RTIC Outdoors 30-oz. Stainless Steel Insulated Tumbler for $5 + free shipping w/ $25",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/RTIC-Outdoors-30-oz-Stainless-Steel-Insulated-Tumbler-for-5-free-shipping-w-25/22519272.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797680765-product-trimmed.jpg?h=250&w=117",
-      "promo_code": null,
-      "was_price": 25.0,
-      "now_price": 5.0,
-      "discount_pct": 80.0,
-      "published_at": "2026-12-19T11:46:11+00:00",
-      "deal_score": 87.9
     },
     {
       "deal_key": "title:5f99dca87b6bf3eb",
@@ -80,7 +48,7 @@
       "now_price": 7.85,
       "discount_pct": 73.8,
       "published_at": "2026-12-19T15:30:47+00:00",
-      "deal_score": 85.5
+      "deal_score": 82.9
     },
     {
       "deal_key": "title:98bf9c9e5eaf963e",
@@ -96,7 +64,7 @@
       "now_price": 9.85,
       "discount_pct": 42.0,
       "published_at": "2026-12-20T02:45:00+00:00",
-      "deal_score": 85.3
+      "deal_score": 82.8
     },
     {
       "deal_key": "title:f66c99261191b1a1",
@@ -112,7 +80,7 @@
       "now_price": 4.0,
       "discount_pct": 84.0,
       "published_at": "2026-12-19T15:50:55+00:00",
-      "deal_score": 85.3
+      "deal_score": 82.8
     },
     {
       "deal_key": "title:b6fb4307a30464a4",
@@ -128,7 +96,7 @@
       "now_price": 1.0,
       "discount_pct": 69.6,
       "published_at": "2026-12-19T22:00:00+00:00",
-      "deal_score": 85.2
+      "deal_score": 82.7
     },
     {
       "deal_key": "title:baf96c6faef67c44",
@@ -144,7 +112,7 @@
       "now_price": 14.0,
       "discount_pct": 61.1,
       "published_at": "2026-12-19T01:13:38+00:00",
-      "deal_score": 83.9
+      "deal_score": 81.3
     },
     {
       "deal_key": "title:ec8cc5f9b1f75d51",
@@ -160,7 +128,7 @@
       "now_price": 4.55,
       "discount_pct": 70.8,
       "published_at": "2026-12-19T15:29:19+00:00",
-      "deal_score": 83.7
+      "deal_score": 81.1
     },
     {
       "deal_key": "title:04a32bff3ef56620",
@@ -176,7 +144,7 @@
       "now_price": 35.0,
       "discount_pct": 81.0,
       "published_at": "2026-12-19T23:30:24+00:00",
-      "deal_score": 82.0
+      "deal_score": 79.4
     },
     {
       "deal_key": "title:343e663754ccb028",
@@ -192,7 +160,7 @@
       "now_price": 8.0,
       "discount_pct": 81.4,
       "published_at": "2026-12-19T16:20:05+00:00",
-      "deal_score": 81.5
+      "deal_score": 78.9
     },
     {
       "deal_key": "title:6a4338ab235b30ac",
@@ -208,7 +176,7 @@
       "now_price": 8.0,
       "discount_pct": 52.6,
       "published_at": "2026-12-19T00:19:00+00:00",
-      "deal_score": 78.4
+      "deal_score": 75.9
     },
     {
       "deal_key": "title:f9015c23e4f7da90",
@@ -224,7 +192,55 @@
       "now_price": 2.99,
       "discount_pct": 70.1,
       "published_at": "2026-12-19T12:14:08+00:00",
-      "deal_score": 78.1
+      "deal_score": 75.6
+    },
+    {
+      "deal_key": "title:ea9115d464e98ed4",
+      "asin": null,
+      "title": "Degree Men’s Deodorant 4-Pack for $7 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/degree-mens-deodorant-4-pack-for-8-77-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/07/Degree-Men-UltraClear-Antiperspirant-Deodorant.jpg",
+      "promo_code": null,
+      "was_price": 19.73,
+      "now_price": 7.0,
+      "discount_pct": 64.5,
+      "published_at": "2026-12-19T21:24:41+00:00",
+      "deal_score": 75.4
+    },
+    {
+      "deal_key": "title:ac41e638372972d3",
+      "asin": null,
+      "title": "Charmin Toilet Paper 18 Mega Rolls $7.79 at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/charmin-toilet-paper-18-rolls-7-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Charmin-Toilet-Paper-18-Rolls.jpg",
+      "promo_code": null,
+      "was_price": 22.47,
+      "now_price": 7.79,
+      "discount_pct": 65.3,
+      "published_at": "2026-12-19T19:40:22+00:00",
+      "deal_score": 75.3
+    },
+    {
+      "deal_key": "title:f54317a22c192bdc",
+      "asin": null,
+      "title": "16-Piece Glass Food Container Set $22.99 at Macy’s",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/16-piece-glass-food-container-set-22-99-at-macys/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Arch-Studio-Glass-Food-Storage-Container-Set.jpg",
+      "promo_code": null,
+      "was_price": 64.0,
+      "now_price": 22.99,
+      "discount_pct": 64.1,
+      "published_at": "2026-12-19T21:36:14+00:00",
+      "deal_score": 75.2
     },
     {
       "deal_key": "title:0c876d63a26f175d",
@@ -240,7 +256,7 @@
       "now_price": 3.94,
       "discount_pct": 67.2,
       "published_at": "2026-12-20T01:20:22+00:00",
-      "deal_score": 77.0
+      "deal_score": 74.4
     },
     {
       "deal_key": "title:256d22e553c1ba74",
@@ -256,7 +272,23 @@
       "now_price": 7.0,
       "discount_pct": 65.0,
       "published_at": "2026-12-19T15:18:33+00:00",
-      "deal_score": 76.1
+      "deal_score": 73.6
+    },
+    {
+      "deal_key": "title:7988cea4f3df5a95",
+      "asin": null,
+      "title": "LEGO Fortnite Tomatohead Set $6.99 at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/lego-fortnite-tomatohead-set-6-99-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/LEGO-Fortnite-Tomatohead-Set.jpg",
+      "promo_code": null,
+      "was_price": 17.99,
+      "now_price": 6.99,
+      "discount_pct": 61.1,
+      "published_at": "2026-12-19T21:48:36+00:00",
+      "deal_score": 73.5
     },
     {
       "deal_key": "title:c25d3137eda97036",
@@ -272,7 +304,7 @@
       "now_price": 5.0,
       "discount_pct": 75.0,
       "published_at": "2026-12-18T21:47:38+00:00",
-      "deal_score": 76.0
+      "deal_score": 73.4
     },
     {
       "deal_key": "title:5d9b67a77b857db1",
@@ -288,7 +320,7 @@
       "now_price": 5.99,
       "discount_pct": 75.0,
       "published_at": "2026-12-18T21:37:43+00:00",
-      "deal_score": 75.9
+      "deal_score": 73.4
     },
     {
       "deal_key": "title:5941b5b1b5581739",
@@ -304,23 +336,7 @@
       "now_price": 36.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-19T19:36:15+00:00",
-      "deal_score": 75.6
-    },
-    {
-      "deal_key": "title:9444c95166f8dff0",
-      "asin": null,
-      "title": "Extra Large Bamboo Cutting Board JUST $7.50! (Reg $25)",
-      "category": "Home & Kitchen",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/bamboo-cutting-board/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/09/Astercook-Bamboo-Cutting-Board-150x150.jpg",
-      "promo_code": null,
-      "was_price": 25.0,
-      "now_price": 7.5,
-      "discount_pct": 70.0,
-      "published_at": "2026-12-19T16:14:03+00:00",
-      "deal_score": 75.5
+      "deal_score": 73.1
     },
     {
       "deal_key": "title:982ebcbecefdb62b",
@@ -336,23 +352,23 @@
       "now_price": 7.0,
       "discount_pct": 64.9,
       "published_at": "2026-12-19T13:49:09+00:00",
-      "deal_score": 75.5
+      "deal_score": 73.0
     },
     {
-      "deal_key": "title:6810323a82ec12be",
+      "deal_key": "title:9444c95166f8dff0",
       "asin": null,
-      "title": "Electric Cordless Spin Scrubber $17.99 (Reg $70) at Macy’s",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/electric-cordless-spin-scrubber-19-reg-70-at-macys/",
+      "title": "Extra Large Bamboo Cutting Board JUST $7.50! (Reg $25)",
+      "category": "Home & Kitchen",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/bamboo-cutting-board/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/10/A-Person-Holding-Tzumi-Evo-Scrub-It-Electric-Cordless-Spin-Scrubber.jpg",
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/09/Astercook-Bamboo-Cutting-Board-150x150.jpg",
       "promo_code": null,
-      "was_price": 70.0,
-      "now_price": 17.99,
-      "discount_pct": 74.3,
-      "published_at": "2026-12-18T18:58:33+00:00",
-      "deal_score": 74.6
+      "was_price": 25.0,
+      "now_price": 7.5,
+      "discount_pct": 70.0,
+      "published_at": "2026-12-19T16:14:03+00:00",
+      "deal_score": 72.9
     },
     {
       "deal_key": "title:a83ab54c7fa94540",
@@ -368,7 +384,23 @@
       "now_price": 11.99,
       "discount_pct": 60.0,
       "published_at": "2026-12-19T16:44:45+00:00",
-      "deal_score": 73.6
+      "deal_score": 71.1
+    },
+    {
+      "deal_key": "title:410e3579434846a7",
+      "asin": null,
+      "title": "Adidas Pet Tees $9.80 Shipped – Limited Stock!",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/adidas-pet-tees-12-shipped/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Adidas-Pet-Cali-Tee-1.jpg",
+      "promo_code": "HOLIDAY",
+      "was_price": null,
+      "now_price": 9.8,
+      "discount_pct": 30.0,
+      "published_at": "2026-12-19T21:11:10+00:00",
+      "deal_score": 69.6
     },
     {
       "deal_key": "title:a3b08d06911d3920",
@@ -384,7 +416,23 @@
       "now_price": 3.5,
       "discount_pct": 49.9,
       "published_at": "2026-12-19T17:20:00+00:00",
-      "deal_score": 71.8
+      "deal_score": 69.2
+    },
+    {
+      "deal_key": "title:ee0a74cf64211bbd",
+      "asin": null,
+      "title": "Self-Adhesive 3D Acoustic Wall Panels 12-Pack for $40 + free shipping",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Self-Adhesive-3-D-Acoustic-Wall-Panels-12-Pack-for-40-free-shipping/22522273.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1797755599-81ncrr-scl.jpg?h=250&w=250",
+      "promo_code": null,
+      "was_price": 80.0,
+      "now_price": 40.0,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-20T08:33:28+00:00",
+      "deal_score": 68.6
     },
     {
       "deal_key": "title:5734f2ba7f81c156",
@@ -400,7 +448,7 @@
       "now_price": 9.89,
       "discount_pct": 45.1,
       "published_at": "2026-12-19T23:30:00+00:00",
-      "deal_score": 71.1
+      "deal_score": 68.5
     },
     {
       "deal_key": "title:da9448604af4735a",
@@ -416,7 +464,23 @@
       "now_price": 3.31,
       "discount_pct": 66.9,
       "published_at": "2026-12-18T20:59:00+00:00",
-      "deal_score": 70.9
+      "deal_score": 68.3
+    },
+    {
+      "deal_key": "title:209f16df288b90b9",
+      "asin": null,
+      "title": "Neutrogena 20-Count Wipes $3 Each Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/neutrogena-20-count-wipes-5-47-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2022/12/Neutrogena-Makeup-Remover-Facial-Cleansing-Towelette-Singles-1.jpg",
+      "promo_code": null,
+      "was_price": 5.97,
+      "now_price": 3.0,
+      "discount_pct": 49.7,
+      "published_at": "2026-12-19T23:08:00+00:00",
+      "deal_score": 67.1
     },
     {
       "deal_key": "title:b94589de19acb7bc",
@@ -432,23 +496,23 @@
       "now_price": 6.5,
       "discount_pct": 35.0,
       "published_at": "2026-12-18T17:55:51+00:00",
-      "deal_score": 69.6
+      "deal_score": 67.1
     },
     {
-      "deal_key": "asin:B0H8FC5TZ6",
-      "asin": "B0H8FC5TZ6",
-      "title": "Score Rare Savings on Our Team-Fave medicube Beauty Picks on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/medicube/",
-      "canonical_amazon_url": "https://www.amazon.com/dp/B0H8FC5TZ6",
-      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0H8FC5TZ6.01._SL500_.jpg",
+      "deal_key": "title:0ec0162a41fe2a80",
+      "asin": null,
+      "title": "Christmas Mugs $3.75 Each at Target",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/target-mugs/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/05/Christmas-Mugs.jpg",
       "promo_code": null,
-      "was_price": 22.9,
-      "now_price": 15.3,
-      "discount_pct": 33.2,
-      "published_at": "2026-12-20T03:30:00+00:00",
-      "deal_score": 69.3
+      "was_price": null,
+      "now_price": 3.75,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-19T19:01:09+00:00",
+      "deal_score": 65.9
     },
     {
       "deal_key": "title:a46892ea5fff7f0e",
@@ -464,7 +528,7 @@
       "now_price": 22.0,
       "discount_pct": 51.1,
       "published_at": "2026-12-19T16:51:41+00:00",
-      "deal_score": 68.3
+      "deal_score": 65.8
     },
     {
       "deal_key": "title:c2eaf3366a429986",
@@ -480,7 +544,7 @@
       "now_price": 4.72,
       "discount_pct": 60.6,
       "published_at": "2026-12-19T00:10:36+00:00",
-      "deal_score": 68.2
+      "deal_score": 65.6
     },
     {
       "deal_key": "title:daa484d59d5e8d26",
@@ -496,7 +560,7 @@
       "now_price": 22.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-19T17:04:56+00:00",
-      "deal_score": 67.8
+      "deal_score": 65.2
     },
     {
       "deal_key": "title:af51aa8065385a90",
@@ -512,7 +576,7 @@
       "now_price": 17.5,
       "discount_pct": 53.9,
       "published_at": "2026-12-19T18:59:31+00:00",
-      "deal_score": 66.8
+      "deal_score": 64.2
     },
     {
       "deal_key": "title:5a4203c2a98cabc6",
@@ -528,7 +592,7 @@
       "now_price": 30.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T17:57:04+00:00",
-      "deal_score": 66.7
+      "deal_score": 64.1
     },
     {
       "deal_key": "title:64b5ad0a5c43086c",
@@ -544,23 +608,7 @@
       "now_price": 9.96,
       "discount_pct": 41.4,
       "published_at": "2026-12-19T16:33:40+00:00",
-      "deal_score": 66.4
-    },
-    {
-      "deal_key": "title:aaf5fea084b244b8",
-      "asin": null,
-      "title": "Cable Knit Throw Blanket $29",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/cable-knit-throw-blanket-29/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Peace-Love-World-45x60-Cable-Knit-Throw-in-Merlot.jpg",
-      "promo_code": null,
-      "was_price": 70.0,
-      "now_price": 29.0,
-      "discount_pct": 58.6,
-      "published_at": "2026-12-19T15:34:53+00:00",
-      "deal_score": 66.4
+      "deal_score": 63.9
     },
     {
       "deal_key": "title:125169a928598bbb",
@@ -576,7 +624,23 @@
       "now_price": 23.0,
       "discount_pct": 41.0,
       "published_at": "2026-12-19T17:04:42+00:00",
-      "deal_score": 66.3
+      "deal_score": 63.8
+    },
+    {
+      "deal_key": "title:aaf5fea084b244b8",
+      "asin": null,
+      "title": "Cable Knit Throw Blanket $29",
+      "category": "Tech Accessories",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/cable-knit-throw-blanket-29/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Peace-Love-World-45x60-Cable-Knit-Throw-in-Merlot.jpg",
+      "promo_code": null,
+      "was_price": 70.0,
+      "now_price": 29.0,
+      "discount_pct": 58.6,
+      "published_at": "2026-12-19T15:34:53+00:00",
+      "deal_score": 63.8
     },
     {
       "deal_key": "title:22886d9c3b5a97c6",
@@ -592,7 +656,7 @@
       "now_price": 10.0,
       "discount_pct": 54.5,
       "published_at": "2026-12-18T17:32:56+00:00",
-      "deal_score": 66.2
+      "deal_score": 63.7
     },
     {
       "deal_key": "title:c599f22eba1753e4",
@@ -608,7 +672,23 @@
       "now_price": 24.98,
       "discount_pct": 58.4,
       "published_at": "2026-12-18T20:33:09+00:00",
-      "deal_score": 65.6
+      "deal_score": 63.1
+    },
+    {
+      "deal_key": "title:ba2b96fa2c7aff84",
+      "asin": null,
+      "title": "Score Rare Savings on Our Team-Fave medicube Beauty Picks on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/medicube/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 22.9,
+      "now_price": 15.3,
+      "discount_pct": 33.2,
+      "published_at": "2026-12-20T03:30:00+00:00",
+      "deal_score": 62.8
     },
     {
       "deal_key": "title:9f68c9f244ef6e45",
@@ -624,39 +704,39 @@
       "now_price": 9.0,
       "discount_pct": 47.1,
       "published_at": "2026-12-19T12:59:34+00:00",
-      "deal_score": 64.6
+      "deal_score": 62.0
     },
     {
-      "deal_key": "title:d5506e1e68fc3db2",
+      "deal_key": "title:f5b787179500fa66",
       "asin": null,
-      "title": "UV LED Nail Lamp $9 at Amazon",
+      "title": "Palmer’s 100-Count Dog Wipes $3.45 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/palmers-100-count-dog-wipes-3-45-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Palmers-100-Count-Dog-Face-and-Eye-Wipes.jpg",
+      "promo_code": null,
+      "was_price": 5.76,
+      "now_price": 3.45,
+      "discount_pct": 40.1,
+      "published_at": "2026-12-19T22:00:19+00:00",
+      "deal_score": 61.0
+    },
+    {
+      "deal_key": "title:23a811c9c7fbb615",
+      "asin": null,
+      "title": "Lodge 10.25-Inch Cast Iron Skillet $14.95 at Amazon",
       "category": "Home & Kitchen",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/uv-led-nail-lamp-9-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/lodge-10-25-inch-cast-iron-skillet-14-95-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/UV-LED-Nail-Lamp.jpg",
-      "promo_code": "Z9B2IYM5",
-      "was_price": 12.99,
-      "now_price": 9.0,
-      "discount_pct": 30.7,
-      "published_at": "2026-12-18T20:15:13+00:00",
-      "deal_score": 63.9
-    },
-    {
-      "deal_key": "title:23040bfe5aef38cd",
-      "asin": null,
-      "title": "Lodge USA Icons Edition 10.25\" Pre-Seasoned Cast Iron Skillet for $15 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Lodge-USA-Icons-Edition-10-25-Pre-Seasoned-Cast-Iron-Skillet-for-15-free-shipping-w-Prime/22519174.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797675691-product-trimmed.jpg?h=250&w=165",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Lodge-10.25-Inch-Pre-Seasoned-Cast-Iron-Skillet.jpg",
       "promo_code": null,
-      "was_price": null,
-      "now_price": 15.0,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-19T10:21:37+00:00",
-      "deal_score": 63.4
+      "was_price": 24.95,
+      "now_price": 14.95,
+      "discount_pct": 40.1,
+      "published_at": "2026-12-19T20:32:48+00:00",
+      "deal_score": 60.5
     },
     {
       "deal_key": "title:f6174d9134ea2ae7",
@@ -672,7 +752,7 @@
       "now_price": 4.0,
       "discount_pct": 42.6,
       "published_at": "2026-12-19T15:04:50+00:00",
-      "deal_score": 62.6
+      "deal_score": 60.1
     },
     {
       "deal_key": "title:91099850e9fca256",
@@ -688,23 +768,7 @@
       "now_price": 6.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-19T17:00:00+00:00",
-      "deal_score": 61.7
-    },
-    {
-      "deal_key": "title:94a6c59a5a42800d",
-      "asin": null,
-      "title": "Amazon Outlet Super Saturday Sale: Up to 54% off + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Amazon-Outlet-Super-Saturday-Sale-Up-to-54-off-free-shipping-w-Prime/22519137.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797674210-product-trimmed.jpg?h=184&w=250",
-      "promo_code": null,
-      "was_price": 70.0,
-      "now_price": 37.0,
-      "discount_pct": 47.1,
-      "published_at": "2026-12-19T09:56:56+00:00",
-      "deal_score": 61.5
+      "deal_score": 59.2
     },
     {
       "deal_key": "title:7d5fab0f69e7b1da",
@@ -720,23 +784,7 @@
       "now_price": 18.0,
       "discount_pct": 30.8,
       "published_at": "2026-12-19T15:33:49+00:00",
-      "deal_score": 59.7
-    },
-    {
-      "deal_key": "title:26f9708d70dea58e",
-      "asin": null,
-      "title": "Vaseline Lip Balm Holiday 5-Pack for $9.89 Shipped at Amazon",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/vaseline-lip-balm-holiday-5-pack-for-9-89-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Vaseline-Lip-Balm-Holiday-5-Pack-Gift-Box.jpg",
-      "promo_code": null,
-      "was_price": 17.99,
-      "now_price": 9.89,
-      "discount_pct": 45.0,
-      "published_at": "2026-12-19T00:46:52+00:00",
-      "deal_score": 59.0
+      "deal_score": 57.1
     },
     {
       "deal_key": "title:4650dca1d2e2bd22",
@@ -752,23 +800,23 @@
       "now_price": 3.5,
       "discount_pct": 50.0,
       "published_at": "2026-12-18T13:08:00+00:00",
-      "deal_score": 58.0
+      "deal_score": 57.0
     },
     {
-      "deal_key": "title:2eef8314ac058d52",
+      "deal_key": "title:26f9708d70dea58e",
       "asin": null,
-      "title": "Cottonelle Toilet Paper Mega Rolls 32-Pack Just $22.61 Shipped on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/cottonelle-toilet-paper/",
+      "title": "Vaseline Lip Balm Holiday 5-Pack for $9.89 Shipped at Amazon",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/vaseline-lip-balm-holiday-5-pack-for-9-89-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Vaseline-Lip-Balm-Holiday-5-Pack-Gift-Box.jpg",
       "promo_code": null,
-      "was_price": 34.79,
-      "now_price": 22.61,
-      "discount_pct": 35.0,
-      "published_at": "2026-12-19T02:10:00+00:00",
-      "deal_score": 57.5
+      "was_price": 17.99,
+      "now_price": 9.89,
+      "discount_pct": 45.0,
+      "published_at": "2026-12-19T00:46:52+00:00",
+      "deal_score": 56.5
     },
     {
       "deal_key": "title:63a35e76999514d3",
@@ -784,7 +832,7 @@
       "now_price": 8.4,
       "discount_pct": 37.8,
       "published_at": "2026-12-19T18:31:52+00:00",
-      "deal_score": 56.9
+      "deal_score": 54.4
     },
     {
       "deal_key": "title:85f70917e53bdd47",
@@ -800,7 +848,7 @@
       "now_price": 29.0,
       "discount_pct": 42.0,
       "published_at": "2026-12-19T15:39:40+00:00",
-      "deal_score": 56.5
+      "deal_score": 53.9
     },
     {
       "deal_key": "title:cede2614329500e0",
@@ -816,7 +864,7 @@
       "now_price": 32.0,
       "discount_pct": 40.7,
       "published_at": "2026-12-19T16:54:05+00:00",
-      "deal_score": 56.1
+      "deal_score": 53.6
     },
     {
       "deal_key": "title:058daf68f695d023",
@@ -832,7 +880,7 @@
       "now_price": 14.89,
       "discount_pct": 21.5,
       "published_at": "2026-12-19T18:34:00+00:00",
-      "deal_score": 55.2
+      "deal_score": 52.6
     },
     {
       "deal_key": "asin:B07GKVBQDG",
@@ -848,7 +896,7 @@
       "now_price": 3.28,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T20:25:00+00:00",
-      "deal_score": 54.5
+      "deal_score": 52.0
     },
     {
       "deal_key": "title:12cf2690b0eb7859",
@@ -864,7 +912,7 @@
       "now_price": 11.99,
       "discount_pct": 29.4,
       "published_at": "2026-12-19T13:34:56+00:00",
-      "deal_score": 54.2
+      "deal_score": 51.6
     },
     {
       "deal_key": "title:1af4cc46003e824b",
@@ -880,7 +928,7 @@
       "now_price": 6.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-18T12:07:00+00:00",
-      "deal_score": 51.6
+      "deal_score": 51.0
     },
     {
       "deal_key": "title:164ebb45de7c13fe",
@@ -896,7 +944,7 @@
       "now_price": 4.81,
       "discount_pct": 30.0,
       "published_at": "2026-12-18T20:59:05+00:00",
-      "deal_score": 48.7
+      "deal_score": 46.2
     },
     {
       "deal_key": "title:0fbc2024e8c10a2a",
@@ -912,7 +960,7 @@
       "now_price": 8.43,
       "discount_pct": 30.0,
       "published_at": "2026-12-18T16:59:52+00:00",
-      "deal_score": 47.3
+      "deal_score": 45.0
     },
     {
       "deal_key": "asin:B0DK4FDMRM",
@@ -928,7 +976,7 @@
       "now_price": 2.57,
       "discount_pct": 26.6,
       "published_at": "2026-12-18T18:00:48+00:00",
-      "deal_score": 45.6
+      "deal_score": 43.1
     },
     {
       "deal_key": "title:128252330fbbcd25",
@@ -944,7 +992,7 @@
       "now_price": 20.0,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T15:05:09+00:00",
-      "deal_score": 44.7
+      "deal_score": 43.0
     },
     {
       "deal_key": "title:98d3eec6cbfbbcdd",
@@ -960,7 +1008,7 @@
       "now_price": 23.99,
       "discount_pct": 20.0,
       "published_at": "2026-12-18T18:44:00+00:00",
-      "deal_score": 41.9
+      "deal_score": 39.4
     }
   ]
 }
