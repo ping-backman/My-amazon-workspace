@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-20T21:43:57.628756+00:00",
-  "count": 58,
+  "generated_at": "2026-12-21T05:50:12.964287+00:00",
+  "count": 56,
   "deals": [
+    {
+      "deal_key": "title:7d2fe95c2c2b1c44",
+      "asin": null,
+      "title": "Kitsch’s $50 Hair Perfume Discovery Set JUST $5 + Last Call for Christmas Delivery",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/kitsch/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 50.0,
+      "now_price": 5.0,
+      "discount_pct": 90.0,
+      "published_at": "2026-12-21T00:50:00+00:00",
+      "deal_score": 92.3
+    },
+    {
+      "deal_key": "title:b6d7c4681a9eb092",
+      "asin": null,
+      "title": "Burrito Tortilla Blankets from $4.99 on Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/burrito-tortilla-blanket/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 21.23,
+      "now_price": 4.99,
+      "discount_pct": 76.5,
+      "published_at": "2026-12-21T02:40:00+00:00",
+      "deal_score": 90.8
+    },
     {
       "deal_key": "title:853888d94feabebb",
       "asin": null,
@@ -16,7 +48,7 @@
       "now_price": 1.0,
       "discount_pct": 83.0,
       "published_at": "2026-12-20T16:11:30+00:00",
-      "deal_score": 92.1
+      "deal_score": 89.2
     },
     {
       "deal_key": "title:63b592fd02219ee4",
@@ -32,23 +64,23 @@
       "now_price": 9.0,
       "discount_pct": 55.0,
       "published_at": "2026-12-20T16:01:04+00:00",
-      "deal_score": 92.0
+      "deal_score": 89.2
     },
     {
-      "deal_key": "title:b6d7c4681a9eb092",
+      "deal_key": "title:f4f4dba1678800e8",
       "asin": null,
-      "title": "Burrito Tortilla Blankets from $4.99 on Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/burrito-tortilla-blanket/",
+      "title": "Tide PODS Free and Gentle 76-Count From $5.xx Each After Offers (Reg. $20)",
+      "category": "Everyday Essentials",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/tide-pods-free-and-gentle-laundry-pacs-amazon-deal/",
       "canonical_amazon_url": null,
-      "image_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Tide-Pods-1-840x630.png",
       "promo_code": null,
-      "was_price": 21.23,
-      "now_price": 4.99,
-      "discount_pct": 76.5,
-      "published_at": "2026-12-20T14:15:33+00:00",
-      "deal_score": 89.3
+      "was_price": 20.0,
+      "now_price": 5.0,
+      "discount_pct": 75.0,
+      "published_at": "2026-12-21T01:32:09+00:00",
+      "deal_score": 85.5
     },
     {
       "deal_key": "title:c3b22419793679c3",
@@ -64,7 +96,7 @@
       "now_price": 35.0,
       "discount_pct": 65.0,
       "published_at": "2026-12-20T16:02:58+00:00",
-      "deal_score": 88.0
+      "deal_score": 85.2
     },
     {
       "deal_key": "title:4bb3248e0ee64c77",
@@ -80,23 +112,23 @@
       "now_price": 39.0,
       "discount_pct": 81.4,
       "published_at": "2026-12-20T16:59:10+00:00",
-      "deal_score": 86.3
+      "deal_score": 83.5
     },
     {
-      "deal_key": "title:f4f4dba1678800e8",
+      "deal_key": "title:6bad7fbd1a47715f",
       "asin": null,
-      "title": "Tide PODS Free and Gentle 76-Count From $5.xx Each After Offers (Reg. $20)",
-      "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/tide-pods-free-and-gentle-laundry-pacs-amazon-deal/",
+      "title": "Touchland x Peanuts Hand Sanitizer & Body Mist Just $13.97 Shipped on Amazon (Reg. $36)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/amazon-touchland/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Tide-Pods-1-840x630.png",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 5.0,
-      "discount_pct": 75.0,
-      "published_at": "2026-12-20T13:41:09+00:00",
-      "deal_score": 84.2
+      "was_price": 36.0,
+      "now_price": 13.97,
+      "discount_pct": 61.2,
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "deal_score": 81.0
     },
     {
       "deal_key": "title:d08c23ff34988f86",
@@ -112,23 +144,7 @@
       "now_price": 10.0,
       "discount_pct": 71.4,
       "published_at": "2026-12-20T13:05:19+00:00",
-      "deal_score": 81.8
-    },
-    {
-      "deal_key": "title:6bad7fbd1a47715f",
-      "asin": null,
-      "title": "Touchland x Peanuts Hand Sanitizer & Body Mist Just $13.97 Shipped on Amazon (Reg. $36)",
-      "category": "Beauty",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/amazon-touchland/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 36.0,
-      "now_price": 13.97,
-      "discount_pct": 61.2,
-      "published_at": "2026-12-20T16:00:00+00:00",
-      "deal_score": 80.7
+      "deal_score": 79.0
     },
     {
       "deal_key": "title:98bf9c9e5eaf963e",
@@ -144,7 +160,7 @@
       "now_price": 9.85,
       "discount_pct": 42.0,
       "published_at": "2026-12-20T02:45:00+00:00",
-      "deal_score": 79.6
+      "deal_score": 76.7
     },
     {
       "deal_key": "title:b6fb4307a30464a4",
@@ -160,23 +176,39 @@
       "now_price": 1.0,
       "discount_pct": 69.6,
       "published_at": "2026-12-19T22:00:00+00:00",
-      "deal_score": 79.5
+      "deal_score": 76.6
     },
     {
-      "deal_key": "title:baf96c6faef67c44",
+      "deal_key": "title:7813fdd5f8e28c89",
       "asin": null,
-      "title": "Candle Warmer Lamp $14 at Amazon",
+      "title": "HOME GROWN 5 Herb Indoor Garden Starter Kit Only $16.xx on Amazon (Reg. $40)",
       "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/candle-warmer-lamp-14-at-amazon-3/",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/home-grown-indoor-garden-starter-kit/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/BJFFN-Candle-Warmer-Lamp.jpg",
-      "promo_code": "9T3ZSW64",
-      "was_price": 35.99,
-      "now_price": 14.0,
-      "discount_pct": 61.1,
-      "published_at": "2026-12-19T01:13:38+00:00",
-      "deal_score": 78.7
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/HOME-GROWN-5-Herb-Indoor-Garden-Starter-Kit-840x630.jpg",
+      "promo_code": null,
+      "was_price": 40.0,
+      "now_price": 16.0,
+      "discount_pct": 60.0,
+      "published_at": "2026-12-20T21:47:36+00:00",
+      "deal_score": 75.2
+    },
+    {
+      "deal_key": "title:dde2de6e5a43f0a0",
+      "asin": null,
+      "title": "medicube PDRN Leave-in Conditioner Spray Just $11.47 Shipped on Amazon (Reg. $23) | Over 30K Sold Last Month",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/medicube-pdrn-leave-in-conditioner-spray/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 23.0,
+      "now_price": 11.47,
+      "discount_pct": 50.1,
+      "published_at": "2026-12-21T01:20:00+00:00",
+      "deal_score": 74.5
     },
     {
       "deal_key": "title:5941b5b1b5581739",
@@ -192,23 +224,7 @@
       "now_price": 36.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-20T14:37:53+00:00",
-      "deal_score": 76.5
-    },
-    {
-      "deal_key": "title:04a32bff3ef56620",
-      "asin": null,
-      "title": "GO! Up to 81% Off National Tree Company on Amazon | Christmas Trees, Outdoor Decor, Garlands & More",
-      "category": "Home & Kitchen",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/national-tree-company-christmas-tree/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/National-Tree-Company-Pre-Lit-7.5-ft-Flocked-Christmas-Tree-840x630.png",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 35.0,
-      "discount_pct": 81.0,
-      "published_at": "2026-12-19T23:30:24+00:00",
-      "deal_score": 76.2
+      "deal_score": 73.7
     },
     {
       "deal_key": "title:343e663754ccb028",
@@ -224,23 +240,23 @@
       "now_price": 8.0,
       "discount_pct": 81.4,
       "published_at": "2026-12-19T16:20:05+00:00",
-      "deal_score": 75.7
+      "deal_score": 72.9
     },
     {
-      "deal_key": "title:6a4338ab235b30ac",
+      "deal_key": "title:5734f2ba7f81c156",
       "asin": null,
-      "title": "Bathroom Rug $8 at Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/bathroom-rug-8-at-amazon-2/",
+      "title": "Vaseline Lip Balm Holiday 5-Pack Just $9.89 Shipped on Amazon (Reg. $18)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/vaseline-lip-balm/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/MontVoo-Bathroom-Rug.jpg",
-      "promo_code": "MX1F57KA",
-      "was_price": 16.89,
-      "now_price": 8.0,
-      "discount_pct": 52.6,
-      "published_at": "2026-12-19T00:19:00+00:00",
-      "deal_score": 73.6
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 18.0,
+      "now_price": 9.89,
+      "discount_pct": 45.1,
+      "published_at": "2026-12-20T23:00:00+00:00",
+      "deal_score": 70.7
     },
     {
       "deal_key": "title:f9015c23e4f7da90",
@@ -256,7 +272,7 @@
       "now_price": 2.99,
       "discount_pct": 70.1,
       "published_at": "2026-12-19T12:14:08+00:00",
-      "deal_score": 72.3
+      "deal_score": 69.5
     },
     {
       "deal_key": "title:ea9115d464e98ed4",
@@ -272,23 +288,7 @@
       "now_price": 7.0,
       "discount_pct": 64.5,
       "published_at": "2026-12-19T21:24:41+00:00",
-      "deal_score": 72.2
-    },
-    {
-      "deal_key": "title:ac41e638372972d3",
-      "asin": null,
-      "title": "Charmin Toilet Paper 18 Mega Rolls $7.79 at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/charmin-toilet-paper-18-rolls-7-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Charmin-Toilet-Paper-18-Rolls.jpg",
-      "promo_code": null,
-      "was_price": 22.47,
-      "now_price": 7.79,
-      "discount_pct": 65.3,
-      "published_at": "2026-12-19T19:40:22+00:00",
-      "deal_score": 72.1
+      "deal_score": 69.4
     },
     {
       "deal_key": "title:f54317a22c192bdc",
@@ -304,7 +304,23 @@
       "now_price": 22.99,
       "discount_pct": 64.1,
       "published_at": "2026-12-19T21:36:14+00:00",
-      "deal_score": 72.0
+      "deal_score": 69.2
+    },
+    {
+      "deal_key": "title:37dd17cc068c3913",
+      "asin": null,
+      "title": "Neutrogena 20-Count Wipes $2.90 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/neutrogena-20-count-wipes-5-47-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2022/12/Neutrogena-Makeup-Remover-Facial-Cleansing-Towelette-Singles-1.jpg",
+      "promo_code": null,
+      "was_price": 5.97,
+      "now_price": 2.9,
+      "discount_pct": 51.4,
+      "published_at": "2026-12-20T16:43:17+00:00",
+      "deal_score": 68.3
     },
     {
       "deal_key": "title:0c876d63a26f175d",
@@ -320,7 +336,7 @@
       "now_price": 3.94,
       "discount_pct": 67.2,
       "published_at": "2026-12-20T01:20:22+00:00",
-      "deal_score": 71.2
+      "deal_score": 68.3
     },
     {
       "deal_key": "title:7988cea4f3df5a95",
@@ -336,71 +352,7 @@
       "now_price": 6.99,
       "discount_pct": 61.1,
       "published_at": "2026-12-19T21:48:36+00:00",
-      "deal_score": 70.3
-    },
-    {
-      "deal_key": "title:982ebcbecefdb62b",
-      "asin": null,
-      "title": "24k Gold Under Eye Patches 30-Count for $7 Shipped at Amazon",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/24k-gold-under-eye-patches-30-count-for-9-99-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/08/Maskiss-24k-Gold-Under-Eye-Patches-30-Pairs.jpg",
-      "promo_code": null,
-      "was_price": 19.95,
-      "now_price": 7.0,
-      "discount_pct": 64.9,
-      "published_at": "2026-12-19T13:49:09+00:00",
-      "deal_score": 69.8
-    },
-    {
-      "deal_key": "title:9444c95166f8dff0",
-      "asin": null,
-      "title": "Extra Large Bamboo Cutting Board JUST $7.50! (Reg $25)",
-      "category": "Home & Kitchen",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/bamboo-cutting-board/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/09/Astercook-Bamboo-Cutting-Board-150x150.jpg",
-      "promo_code": null,
-      "was_price": 25.0,
-      "now_price": 7.5,
-      "discount_pct": 70.0,
-      "published_at": "2026-12-19T16:14:03+00:00",
-      "deal_score": 69.7
-    },
-    {
-      "deal_key": "title:170a82ae68792a22",
-      "asin": null,
-      "title": "Degree Men’s Deodorant Spray 3-Pack for $7.79 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/degree-mens-deodorant-spray-3-pack-for-7-79-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Degree-Men-Antiperspirant-Dry-Spray-3-Pack.jpg",
-      "promo_code": null,
-      "was_price": 17.22,
-      "now_price": 7.79,
-      "discount_pct": 54.8,
-      "published_at": "2026-12-20T05:51:36+00:00",
-      "deal_score": 69.3
-    },
-    {
-      "deal_key": "title:a83ab54c7fa94540",
-      "asin": null,
-      "title": "Christmas Throw Blanket $11.99 at Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/christmas-throw-blanket-11-99-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Bedsure-Christmas-Throw-Blanket-in-Elk-Red.jpg",
-      "promo_code": null,
-      "was_price": 29.99,
-      "now_price": 11.99,
-      "discount_pct": 60.0,
-      "published_at": "2026-12-19T16:44:45+00:00",
-      "deal_score": 67.9
+      "deal_score": 67.5
     },
     {
       "deal_key": "title:da9448604af4735a",
@@ -435,52 +387,84 @@
       "deal_score": 67.0
     },
     {
-      "deal_key": "title:410e3579434846a7",
+      "deal_key": "title:982ebcbecefdb62b",
       "asin": null,
-      "title": "Adidas Pet Tees $9.80 Shipped – Limited Stock!",
+      "title": "24k Gold Under Eye Patches 30-Count for $7 Shipped at Amazon",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/24k-gold-under-eye-patches-30-count-for-9-99-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/08/Maskiss-24k-Gold-Under-Eye-Patches-30-Pairs.jpg",
+      "promo_code": null,
+      "was_price": 19.95,
+      "now_price": 7.0,
+      "discount_pct": 64.9,
+      "published_at": "2026-12-19T13:49:09+00:00",
+      "deal_score": 66.9
+    },
+    {
+      "deal_key": "title:9444c95166f8dff0",
+      "asin": null,
+      "title": "Extra Large Bamboo Cutting Board JUST $7.50! (Reg $25)",
+      "category": "Home & Kitchen",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/bamboo-cutting-board/",
+      "canonical_amazon_url": null,
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/09/Astercook-Bamboo-Cutting-Board-150x150.jpg",
+      "promo_code": null,
+      "was_price": 25.0,
+      "now_price": 7.5,
+      "discount_pct": 70.0,
+      "published_at": "2026-12-19T16:14:03+00:00",
+      "deal_score": 66.8
+    },
+    {
+      "deal_key": "title:170a82ae68792a22",
+      "asin": null,
+      "title": "Degree Men’s Deodorant Spray 3-Pack for $7.79 Shipped at Amazon",
       "category": "Everyday Essentials",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/adidas-pet-tees-12-shipped/",
+      "source_url": "https://www.freestufffinder.com/degree-mens-deodorant-spray-3-pack-for-7-79-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Adidas-Pet-Cali-Tee-1.jpg",
-      "promo_code": "HOLIDAY",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Degree-Men-Antiperspirant-Dry-Spray-3-Pack.jpg",
+      "promo_code": null,
+      "was_price": 17.22,
+      "now_price": 7.79,
+      "discount_pct": 54.8,
+      "published_at": "2026-12-20T05:51:36+00:00",
+      "deal_score": 66.5
+    },
+    {
+      "deal_key": "title:10bd11b899cc77e6",
+      "asin": null,
+      "title": "Old Navy 50% Off Activewear (From $6.49)",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/old-navy-activewear/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/06/Old-Navy-Activewear.jpg",
+      "promo_code": null,
       "was_price": null,
-      "now_price": 9.8,
-      "discount_pct": 30.0,
-      "published_at": "2026-12-19T21:11:10+00:00",
+      "now_price": 6.49,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-20T13:50:15+00:00",
       "deal_score": 66.4
     },
     {
-      "deal_key": "title:ee0a74cf64211bbd",
+      "deal_key": "title:a83ab54c7fa94540",
       "asin": null,
-      "title": "Self-Adhesive 3D Acoustic Wall Panels 12-Pack for $40 + free shipping",
+      "title": "Christmas Throw Blanket $11.99 at Amazon",
       "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Self-Adhesive-3-D-Acoustic-Wall-Panels-12-Pack-for-40-free-shipping/22522273.html?iref=rss-c196",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/christmas-throw-blanket-11-99-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1797755599-81ncrr-scl.jpg?h=250&w=250",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Bedsure-Christmas-Throw-Blanket-in-Elk-Red.jpg",
       "promo_code": null,
-      "was_price": 80.0,
-      "now_price": 40.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-20T08:33:28+00:00",
-      "deal_score": 65.4
-    },
-    {
-      "deal_key": "title:5734f2ba7f81c156",
-      "asin": null,
-      "title": "Vaseline Lip Balm Holiday 5-Pack Just $9.89 Shipped on Amazon (Reg. $18)",
-      "category": "Beauty",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/vaseline-lip-balm/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 18.0,
-      "now_price": 9.89,
-      "discount_pct": 45.1,
-      "published_at": "2026-12-19T23:30:00+00:00",
-      "deal_score": 65.3
+      "was_price": 29.99,
+      "now_price": 11.99,
+      "discount_pct": 60.0,
+      "published_at": "2026-12-19T16:44:45+00:00",
+      "deal_score": 65.0
     },
     {
       "deal_key": "title:5a4203c2a98cabc6",
@@ -515,52 +499,36 @@
       "deal_score": 63.7
     },
     {
-      "deal_key": "title:c2eaf3366a429986",
+      "deal_key": "title:410e3579434846a7",
       "asin": null,
-      "title": "Gold Bond Body Cream $4.72 Shipped at Amazon",
+      "title": "Adidas Pet Tees $9.80 Shipped – Limited Stock!",
       "category": "Everyday Essentials",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/gold-bond-body-cream-4-72-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/adidas-pet-tees-12-shipped/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Gold-Bond-Softening-Cashmere-Cream-Body-Lotion-14oz.jpg",
-      "promo_code": null,
-      "was_price": 11.99,
-      "now_price": 4.72,
-      "discount_pct": 60.6,
-      "published_at": "2026-12-19T00:10:36+00:00",
-      "deal_score": 63.4
-    },
-    {
-      "deal_key": "title:0ec0162a41fe2a80",
-      "asin": null,
-      "title": "Christmas Mugs $3.75 Each at Target",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/target-mugs/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/05/Christmas-Mugs.jpg",
-      "promo_code": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Adidas-Pet-Cali-Tee-1.jpg",
+      "promo_code": "HOLIDAY",
       "was_price": null,
-      "now_price": 3.75,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-19T19:01:09+00:00",
-      "deal_score": 62.7
+      "now_price": 9.8,
+      "discount_pct": 30.0,
+      "published_at": "2026-12-19T21:11:10+00:00",
+      "deal_score": 63.6
     },
     {
-      "deal_key": "title:daa484d59d5e8d26",
+      "deal_key": "title:ee0a74cf64211bbd",
       "asin": null,
-      "title": "135-Piece Kids Electric Train Set $22.99 Shipped at Amazon",
+      "title": "Self-Adhesive 3D Acoustic Wall Panels 12-Pack for $40 + free shipping",
       "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/135-piece-kids-electric-train-set-22-99-shipped-at-amazon/",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/Self-Adhesive-3-D-Acoustic-Wall-Panels-12-Pack-for-40-free-shipping/22522273.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Enephe-135-Piece-Electric-Dinosaur-Train-Set.jpg",
+      "image_url": "https://d.dlnws.com/64599/1797755599-81ncrr-scl.jpg?h=250&w=250",
       "promo_code": null,
-      "was_price": 45.99,
-      "now_price": 22.99,
+      "was_price": 80.0,
+      "now_price": 40.0,
       "discount_pct": 50.0,
-      "published_at": "2026-12-19T17:04:56+00:00",
-      "deal_score": 62.0
+      "published_at": "2026-12-20T08:33:28+00:00",
+      "deal_score": 62.6
     },
     {
       "deal_key": "title:c599f22eba1753e4",
@@ -579,6 +547,38 @@
       "deal_score": 62.0
     },
     {
+      "deal_key": "title:0ec0162a41fe2a80",
+      "asin": null,
+      "title": "Christmas Mugs $3.75 Each at Target",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/target-mugs/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/05/Christmas-Mugs.jpg",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 3.75,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-19T19:01:09+00:00",
+      "deal_score": 59.8
+    },
+    {
+      "deal_key": "title:daa484d59d5e8d26",
+      "asin": null,
+      "title": "135-Piece Kids Electric Train Set $22.99 Shipped at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/135-piece-kids-electric-train-set-22-99-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Enephe-135-Piece-Electric-Dinosaur-Train-Set.jpg",
+      "promo_code": null,
+      "was_price": 45.99,
+      "now_price": 22.99,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-19T17:04:56+00:00",
+      "deal_score": 59.1
+    },
+    {
       "deal_key": "title:af51aa8065385a90",
       "asin": null,
       "title": "Laura Geller Balance-n-Brighten Foundation UNDER $17.50! (Reg $38)",
@@ -592,7 +592,7 @@
       "now_price": 17.5,
       "discount_pct": 53.9,
       "published_at": "2026-12-19T18:59:31+00:00",
-      "deal_score": 61.0
+      "deal_score": 58.1
     },
     {
       "deal_key": "title:aaf5fea084b244b8",
@@ -608,71 +608,7 @@
       "now_price": 29.0,
       "discount_pct": 58.6,
       "published_at": "2026-12-19T15:34:53+00:00",
-      "deal_score": 60.6
-    },
-    {
-      "deal_key": "title:ba2b96fa2c7aff84",
-      "asin": null,
-      "title": "Score Rare Savings on Our Team-Fave medicube Beauty Picks on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/medicube/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 22.9,
-      "now_price": 15.3,
-      "discount_pct": 33.2,
-      "published_at": "2026-12-20T03:30:00+00:00",
-      "deal_score": 59.5
-    },
-    {
-      "deal_key": "title:6630c920c40d58d9",
-      "asin": null,
-      "title": "USB-C Charger Block $6 at Amazon",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/usb-c-charger-block-6-99-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/03/USB-C-Charger-Block.jpg",
-      "promo_code": null,
-      "was_price": 9.99,
-      "now_price": 6.0,
-      "discount_pct": 39.9,
-      "published_at": "2026-12-20T01:31:21+00:00",
-      "deal_score": 58.9
-    },
-    {
-      "deal_key": "title:f5b787179500fa66",
-      "asin": null,
-      "title": "Palmer’s 100-Count Dog Wipes $3.45 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/palmers-100-count-dog-wipes-3-45-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Palmers-100-Count-Dog-Face-and-Eye-Wipes.jpg",
-      "promo_code": null,
-      "was_price": 5.76,
-      "now_price": 3.45,
-      "discount_pct": 40.1,
-      "published_at": "2026-12-19T22:00:19+00:00",
       "deal_score": 57.8
-    },
-    {
-      "deal_key": "title:23a811c9c7fbb615",
-      "asin": null,
-      "title": "Lodge 10.25-Inch Cast Iron Skillet $14.95 at Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/lodge-10-25-inch-cast-iron-skillet-14-95-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Lodge-10.25-Inch-Pre-Seasoned-Cast-Iron-Skillet.jpg",
-      "promo_code": null,
-      "was_price": 24.95,
-      "now_price": 14.95,
-      "discount_pct": 40.1,
-      "published_at": "2026-12-19T20:32:48+00:00",
-      "deal_score": 57.2
     },
     {
       "deal_key": "title:4650dca1d2e2bd22",
@@ -691,20 +627,68 @@
       "deal_score": 57.0
     },
     {
-      "deal_key": "title:f6174d9134ea2ae7",
+      "deal_key": "title:ba2b96fa2c7aff84",
       "asin": null,
-      "title": "OGX Body Scrub $4 Shipped at Amazon",
+      "title": "Score Rare Savings on Our Team-Fave medicube Beauty Picks on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/medicube/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 22.9,
+      "now_price": 15.3,
+      "discount_pct": 33.2,
+      "published_at": "2026-12-20T03:30:00+00:00",
+      "deal_score": 56.7
+    },
+    {
+      "deal_key": "title:6630c920c40d58d9",
+      "asin": null,
+      "title": "USB-C Charger Block $6 at Amazon",
+      "category": "Tech Accessories",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/usb-c-charger-block-6-99-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/03/USB-C-Charger-Block.jpg",
+      "promo_code": null,
+      "was_price": 9.99,
+      "now_price": 6.0,
+      "discount_pct": 39.9,
+      "published_at": "2026-12-20T01:31:21+00:00",
+      "deal_score": 56.0
+    },
+    {
+      "deal_key": "title:f5b787179500fa66",
+      "asin": null,
+      "title": "Palmer’s 100-Count Dog Wipes $3.45 Shipped at Amazon",
       "category": "Everyday Essentials",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/ogx-body-scrub-6-shipped-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/palmers-100-count-dog-wipes-3-45-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/02/OGX-Body-Scrub.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Palmers-100-Count-Dog-Face-and-Eye-Wipes.jpg",
       "promo_code": null,
-      "was_price": 6.97,
-      "now_price": 4.0,
-      "discount_pct": 42.6,
-      "published_at": "2026-12-19T15:04:50+00:00",
-      "deal_score": 56.8
+      "was_price": 5.76,
+      "now_price": 3.45,
+      "discount_pct": 40.1,
+      "published_at": "2026-12-19T22:00:19+00:00",
+      "deal_score": 54.9
+    },
+    {
+      "deal_key": "title:23a811c9c7fbb615",
+      "asin": null,
+      "title": "Lodge 10.25-Inch Cast Iron Skillet $14.95 at Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/lodge-10-25-inch-cast-iron-skillet-14-95-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Lodge-10.25-Inch-Pre-Seasoned-Cast-Iron-Skillet.jpg",
+      "promo_code": null,
+      "was_price": 24.95,
+      "now_price": 14.95,
+      "discount_pct": 40.1,
+      "published_at": "2026-12-19T20:32:48+00:00",
+      "deal_score": 54.4
     },
     {
       "deal_key": "title:91099850e9fca256",
@@ -720,7 +704,7 @@
       "now_price": 6.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-19T17:00:00+00:00",
-      "deal_score": 55.9
+      "deal_score": 53.1
     },
     {
       "deal_key": "title:76478c4ac9662627",
@@ -736,39 +720,7 @@
       "now_price": 4.0,
       "discount_pct": 31.9,
       "published_at": "2026-12-20T04:31:53+00:00",
-      "deal_score": 55.1
-    },
-    {
-      "deal_key": "title:26f9708d70dea58e",
-      "asin": null,
-      "title": "Vaseline Lip Balm Holiday 5-Pack for $9.89 Shipped at Amazon",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/vaseline-lip-balm-holiday-5-pack-for-9-89-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Vaseline-Lip-Balm-Holiday-5-Pack-Gift-Box.jpg",
-      "promo_code": null,
-      "was_price": 17.99,
-      "now_price": 9.89,
-      "discount_pct": 45.0,
-      "published_at": "2026-12-19T00:46:52+00:00",
-      "deal_score": 54.0
-    },
-    {
-      "deal_key": "title:63a35e76999514d3",
-      "asin": null,
-      "title": "Warners Panty 3pk ONLY $8.40! (Reg $13.50)",
-      "category": "Home & Kitchen",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/warners-womens-panties/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/02/warners-panties-no-dig-150x150.jpg",
-      "promo_code": null,
-      "was_price": 13.5,
-      "now_price": 8.4,
-      "discount_pct": 37.8,
-      "published_at": "2026-12-19T18:31:52+00:00",
-      "deal_score": 51.2
+      "deal_score": 52.3
     },
     {
       "deal_key": "asin:B07GKVBQDG",
@@ -803,6 +755,22 @@
       "deal_score": 51.0
     },
     {
+      "deal_key": "title:63a35e76999514d3",
+      "asin": null,
+      "title": "Warners Panty 3pk ONLY $8.40! (Reg $13.50)",
+      "category": "Home & Kitchen",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/warners-womens-panties/",
+      "canonical_amazon_url": null,
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/02/warners-panties-no-dig-150x150.jpg",
+      "promo_code": null,
+      "was_price": 13.5,
+      "now_price": 8.4,
+      "discount_pct": 37.8,
+      "published_at": "2026-12-19T18:31:52+00:00",
+      "deal_score": 48.3
+    },
+    {
       "deal_key": "title:85f70917e53bdd47",
       "asin": null,
       "title": "Steam Mop Cleaner $29 Shipped at Amazon",
@@ -816,7 +784,7 @@
       "now_price": 29.0,
       "discount_pct": 42.0,
       "published_at": "2026-12-19T15:39:40+00:00",
-      "deal_score": 50.7
+      "deal_score": 47.8
     },
     {
       "deal_key": "title:cede2614329500e0",
@@ -832,7 +800,7 @@
       "now_price": 32.0,
       "discount_pct": 40.7,
       "published_at": "2026-12-19T16:54:05+00:00",
-      "deal_score": 50.3
+      "deal_score": 47.5
     },
     {
       "deal_key": "title:12cf2690b0eb7859",
@@ -848,7 +816,7 @@
       "now_price": 11.99,
       "discount_pct": 29.4,
       "published_at": "2026-12-19T13:34:56+00:00",
-      "deal_score": 48.4
+      "deal_score": 45.6
     },
     {
       "deal_key": "title:164ebb45de7c13fe",
