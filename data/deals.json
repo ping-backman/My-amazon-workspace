@@ -1,23 +1,7 @@
 {
-  "generated_at": "2026-12-23T23:09:32.581835+00:00",
+  "generated_at": "2026-12-24T06:18:29.989981+00:00",
   "count": 52,
   "deals": [
-    {
-      "deal_key": "title:9525eba53e473557",
-      "asin": null,
-      "title": "Charging Cable Multi-Packs from $3.99 on Amazon",
-      "category": "Tech Accessories",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/usb-c-charging-cables/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "XXHLX0RK",
-      "was_price": 14.99,
-      "now_price": 3.99,
-      "discount_pct": 73.4,
-      "published_at": "2026-12-23T17:55:00+00:00",
-      "deal_score": 103.2
-    },
     {
       "deal_key": "title:85cf286201262d61",
       "asin": null,
@@ -31,8 +15,8 @@
       "was_price": 18.0,
       "now_price": 5.0,
       "discount_pct": 72.2,
-      "published_at": "2026-12-23T14:23:00+00:00",
-      "deal_score": 101.3
+      "published_at": "2026-12-24T01:10:00+00:00",
+      "deal_score": 102.5
     },
     {
       "deal_key": "title:8498e77a96918cd9",
@@ -48,7 +32,7 @@
       "now_price": 14.99,
       "discount_pct": 82.4,
       "published_at": "2026-12-23T22:00:00+00:00",
-      "deal_score": 93.6
+      "deal_score": 91.1
     },
     {
       "deal_key": "title:3a383253043262eb",
@@ -64,7 +48,23 @@
       "now_price": 9.99,
       "discount_pct": 79.6,
       "published_at": "2026-12-23T19:40:00+00:00",
-      "deal_score": 92.5
+      "deal_score": 90.0
+    },
+    {
+      "deal_key": "title:9525eba53e473557",
+      "asin": null,
+      "title": "Charging Cable Multi-Packs from $4.49 on Amazon",
+      "category": "Tech Accessories",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/usb-c-charging-cables/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "WFU97LRI",
+      "was_price": 9.99,
+      "now_price": 4.49,
+      "discount_pct": 55.1,
+      "published_at": "2026-12-23T17:55:00+00:00",
+      "deal_score": 89.7
     },
     {
       "deal_key": "title:1bfa5ae4b87a1e0c",
@@ -80,7 +80,7 @@
       "now_price": 23.99,
       "discount_pct": 60.0,
       "published_at": "2026-12-23T18:10:48+00:00",
-      "deal_score": 91.3
+      "deal_score": 88.8
     },
     {
       "deal_key": "title:c6d391335c6b2773",
@@ -96,7 +96,23 @@
       "now_price": 18.99,
       "discount_pct": 84.8,
       "published_at": "2026-12-23T14:12:17+00:00",
-      "deal_score": 90.9
+      "deal_score": 88.4
+    },
+    {
+      "deal_key": "title:c4acf19c104be69a",
+      "asin": null,
+      "title": "Target – Up to 50% Off Toys, Games & More!",
+      "category": "Everyday Essentials",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/target-toy-sale/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Target-Toy-Sale-1-840x630.png",
+      "promo_code": null,
+      "was_price": 35.0,
+      "now_price": 3.0,
+      "discount_pct": 91.4,
+      "published_at": "2026-12-24T01:00:24+00:00",
+      "deal_score": 88.1
     },
     {
       "deal_key": "title:8dbf34a3518edca0",
@@ -112,7 +128,7 @@
       "now_price": 29.99,
       "discount_pct": 57.2,
       "published_at": "2026-12-23T21:40:00+00:00",
-      "deal_score": 88.8
+      "deal_score": 86.3
     },
     {
       "deal_key": "title:cc5fb1f8db426b38",
@@ -128,7 +144,7 @@
       "now_price": 7.98,
       "discount_pct": 60.1,
       "published_at": "2026-12-23T09:30:00+00:00",
-      "deal_score": 88.3
+      "deal_score": 85.8
     },
     {
       "deal_key": "title:412257e5b28b43cd",
@@ -144,7 +160,7 @@
       "now_price": 2.0,
       "discount_pct": 71.4,
       "published_at": "2026-12-23T19:30:16+00:00",
-      "deal_score": 87.6
+      "deal_score": 85.1
     },
     {
       "deal_key": "title:ac801344a60bc53e",
@@ -160,7 +176,7 @@
       "now_price": 15.0,
       "discount_pct": 68.1,
       "published_at": "2026-12-23T21:15:00+00:00",
-      "deal_score": 86.2
+      "deal_score": 83.7
     },
     {
       "deal_key": "title:f4f4dba1678800e8",
@@ -176,7 +192,7 @@
       "now_price": 5.0,
       "discount_pct": 75.0,
       "published_at": "2026-12-23T19:26:09+00:00",
-      "deal_score": 85.7
+      "deal_score": 83.2
     },
     {
       "deal_key": "title:e6d48ebca1ec2916",
@@ -192,39 +208,39 @@
       "now_price": 17.0,
       "discount_pct": 43.3,
       "published_at": "2026-12-23T17:02:54+00:00",
-      "deal_score": 84.8
+      "deal_score": 82.3
     },
     {
-      "deal_key": "title:f63f5fc6b4b52831",
+      "deal_key": "title:265a157426831ce8",
       "asin": null,
-      "title": "GO! Mrs. Meyer’s Clean Day Liquid Hand Soap 3-Pack Just $6 Shipped on Amazon (Reg. $19)",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/mrs-meyers-hand-soap/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 19.0,
-      "now_price": 6.0,
-      "discount_pct": 68.4,
-      "published_at": "2026-12-23T13:06:00+00:00",
-      "deal_score": 83.5
-    },
-    {
-      "deal_key": "title:cc1faa5fc83412b3",
-      "asin": null,
-      "title": "Dark Spot Remover $9.99 at Amazon",
+      "title": "Custom Photo Mug $5 at CVS!",
       "category": "Home & Kitchen",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/dark-spot-remover-9-99-at-amazon/",
+      "source_url": "https://www.freestufffinder.com/cvs-photo-mug/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Devcfu-Dark-Spot-Remover.jpg",
-      "promo_code": "DEAL2612",
-      "was_price": 24.99,
-      "now_price": 9.99,
-      "discount_pct": 60.0,
-      "published_at": "2026-12-22T18:20:55+00:00",
-      "deal_score": 82.9
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/06/A-Person-Holding-a-Custom-Photo-Mug.jpg",
+      "promo_code": null,
+      "was_price": 17.99,
+      "now_price": 5.0,
+      "discount_pct": 72.2,
+      "published_at": "2026-12-23T16:52:08+00:00",
+      "deal_score": 80.6
+    },
+    {
+      "deal_key": "title:65706233c30d89cb",
+      "asin": null,
+      "title": "Mrs. Meyer’s Hand Soap 3-Pack for $6 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/mrs-meyers-hand-soap/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Mrs.-Meyers-Clean-Day-Liquid-Hand-Soap-3-Pack-on-the-Table.jpg",
+      "promo_code": null,
+      "was_price": 19.47,
+      "now_price": 6.0,
+      "discount_pct": 69.2,
+      "published_at": "2026-12-23T14:43:18+00:00",
+      "deal_score": 78.1
     },
     {
       "deal_key": "title:55241416b2f9c712",
@@ -240,7 +256,7 @@
       "now_price": 26.0,
       "discount_pct": 48.0,
       "published_at": "2026-12-23T13:06:59+00:00",
-      "deal_score": 80.3
+      "deal_score": 77.8
     },
     {
       "deal_key": "title:a15ac453aa3aaf51",
@@ -256,7 +272,7 @@
       "now_price": 15.0,
       "discount_pct": 80.0,
       "published_at": "2026-12-22T19:04:21+00:00",
-      "deal_score": 80.2
+      "deal_score": 77.7
     },
     {
       "deal_key": "title:16225e94ffcc14cc",
@@ -272,7 +288,7 @@
       "now_price": 24.0,
       "discount_pct": 60.0,
       "published_at": "2026-12-23T16:52:46+00:00",
-      "deal_score": 79.8
+      "deal_score": 77.3
     },
     {
       "deal_key": "title:c25d3137eda97036",
@@ -288,7 +304,7 @@
       "now_price": 5.0,
       "discount_pct": 75.0,
       "published_at": "2026-12-23T00:20:17+00:00",
-      "deal_score": 79.0
+      "deal_score": 76.5
     },
     {
       "deal_key": "title:256d22e553c1ba74",
@@ -304,23 +320,7 @@
       "now_price": 7.0,
       "discount_pct": 65.0,
       "published_at": "2026-12-23T15:54:33+00:00",
-      "deal_score": 78.5
-    },
-    {
-      "deal_key": "title:cbbd55ce6cb25fb3",
-      "asin": null,
-      "title": "MAREE Self-Heating Eye Masks 16-Pack Just $6 Shipped on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/maree-eye-masks/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "MARHIP2SAVE",
-      "was_price": 9.99,
-      "now_price": 6.0,
-      "discount_pct": 39.9,
-      "published_at": "2026-12-23T04:10:00+00:00",
-      "deal_score": 78.3
+      "deal_score": 76.0
     },
     {
       "deal_key": "title:5f43ff7c1dfd9b39",
@@ -336,7 +336,7 @@
       "now_price": 4.84,
       "discount_pct": 56.0,
       "published_at": "2026-12-23T18:45:00+00:00",
-      "deal_score": 78.1
+      "deal_score": 75.6
     },
     {
       "deal_key": "title:0c876d63a26f175d",
@@ -352,23 +352,23 @@
       "now_price": 3.94,
       "discount_pct": 67.2,
       "published_at": "2026-12-23T20:20:22+00:00",
-      "deal_score": 77.3
+      "deal_score": 74.8
     },
     {
-      "deal_key": "title:5b8ab8bbbd0a1744",
+      "deal_key": "title:1a45a692eebf5c1e",
       "asin": null,
-      "title": "Rachael Ray Cook + Create Nonstick Frying Pan for $15 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Rachael-Ray-Cook-Create-Nonstick-Frying-Pan-for-15-free-shipping-w-Prime/22532994.html?iref=rss-c196",
+      "title": "Up to 55% Off Sony Headphones & Earbuds on Amazon | Easy Gifts from $34 Shipped!",
+      "category": "Tech Accessories",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/sony-headphones/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798042980-product-trimmed.jpg?h=193&w=250",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 33.0,
-      "now_price": 15.0,
-      "discount_pct": 54.5,
-      "published_at": "2026-12-23T16:23:07+00:00",
-      "deal_score": 76.3
+      "was_price": null,
+      "now_price": 34.0,
+      "discount_pct": 55.0,
+      "published_at": "2026-12-24T01:20:00+00:00",
+      "deal_score": 71.3
     },
     {
       "deal_key": "title:b0c19e1160d635e1",
@@ -384,23 +384,7 @@
       "now_price": 3.0,
       "discount_pct": 67.7,
       "published_at": "2026-12-22T20:55:12+00:00",
-      "deal_score": 73.4
-    },
-    {
-      "deal_key": "title:da6ea0dbcd182927",
-      "asin": null,
-      "title": "Ball 64-oz. Wide Mouth Glass Mason Jars 6-Pack for $20 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Ball-64-oz-Wide-Mouth-Glass-Mason-Jars-6-Pack-for-20-free-shipping-w-Prime/22532993.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798042900-519ltdltall.jpg?h=250&w=250",
-      "promo_code": null,
-      "was_price": 39.0,
-      "now_price": 20.0,
-      "discount_pct": 48.7,
-      "published_at": "2026-12-23T16:21:46+00:00",
-      "deal_score": 72.8
+      "deal_score": 70.9
     },
     {
       "deal_key": "title:c8f7ac24fe297741",
@@ -416,7 +400,7 @@
       "now_price": 3.44,
       "discount_pct": 67.8,
       "published_at": "2026-12-22T17:05:16+00:00",
-      "deal_score": 72.2
+      "deal_score": 69.7
     },
     {
       "deal_key": "title:9aed1e678966c96b",
@@ -432,7 +416,39 @@
       "now_price": 11.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-23T19:29:30+00:00",
-      "deal_score": 70.7
+      "deal_score": 68.2
+    },
+    {
+      "deal_key": "asin:B00HSC9F2C",
+      "asin": "B00HSC9F2C",
+      "title": "Clorox Disinfecting Wipes 3-Pack Only $10.43 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/clorox-disinfecting-wipes/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B00HSC9F2C",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B00HSC9F2C.01._SL500_.jpg",
+      "promo_code": null,
+      "was_price": 14.99,
+      "now_price": 10.43,
+      "discount_pct": 30.4,
+      "published_at": "2026-12-24T04:50:00+00:00",
+      "deal_score": 67.7
+    },
+    {
+      "deal_key": "asin:B0H7T3VTP5",
+      "asin": "B0H7T3VTP5",
+      "title": "40% Off Sol de Janeiro Limited-Edition Candles on Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/sol-de-janeiro-candles/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B0H7T3VTP5",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0H7T3VTP5.01._SL500_.jpg",
+      "promo_code": null,
+      "was_price": 48.0,
+      "now_price": 28.8,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-24T03:50:00+00:00",
+      "deal_score": 67.1
     },
     {
       "deal_key": "title:bc94ecf9785c87ec",
@@ -448,7 +464,39 @@
       "now_price": 24.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-23T18:51:10+00:00",
-      "deal_score": 68.5
+      "deal_score": 66.0
+    },
+    {
+      "deal_key": "title:2b4c80017ea06298",
+      "asin": null,
+      "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/scott-toilet-paper/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 16.99,
+      "now_price": 11.0,
+      "discount_pct": 35.3,
+      "published_at": "2026-12-24T01:50:00+00:00",
+      "deal_score": 65.6
+    },
+    {
+      "deal_key": "title:f3ce06d6d389dc12",
+      "asin": null,
+      "title": "Billie Eilish Perfume $28 Shipped at Amazon!",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/billie-eilish-perfume-36-shipped/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/10/Billie-Eilish-Eau-de-Parfum-Spray.jpg",
+      "promo_code": null,
+      "was_price": 62.0,
+      "now_price": 28.0,
+      "discount_pct": 54.8,
+      "published_at": "2026-12-23T17:22:43+00:00",
+      "deal_score": 64.4
     },
     {
       "deal_key": "title:0c04428e0bf9a5ec",
@@ -464,7 +512,7 @@
       "now_price": 29.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-23T21:52:04+00:00",
-      "deal_score": 65.6
+      "deal_score": 63.0
     },
     {
       "deal_key": "title:fcf9c83913172cae",
@@ -480,7 +528,7 @@
       "now_price": 2.84,
       "discount_pct": 52.7,
       "published_at": "2026-12-22T23:36:46+00:00",
-      "deal_score": 65.4
+      "deal_score": 62.9
     },
     {
       "deal_key": "title:585401496b66e9a4",
@@ -496,23 +544,7 @@
       "now_price": 5.0,
       "discount_pct": 33.0,
       "published_at": "2026-12-23T20:35:00+00:00",
-      "deal_score": 64.9
-    },
-    {
-      "deal_key": "title:28b3b36e0635dd43",
-      "asin": null,
-      "title": "Concierge Silk Pillowcase $24 (Reg $55)",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/concierge-silk-pillowcase-24-reg-55/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Concierge-Collection-100-Silk-Pillowcase.jpg",
-      "promo_code": null,
-      "was_price": 55.0,
-      "now_price": 24.0,
-      "discount_pct": 56.4,
-      "published_at": "2026-12-22T15:39:02+00:00",
-      "deal_score": 64.8
+      "deal_score": 62.4
     },
     {
       "deal_key": "title:d67fa1eda3150532",
@@ -528,23 +560,7 @@
       "now_price": 29.0,
       "discount_pct": 60.0,
       "published_at": "2026-12-22T19:38:04+00:00",
-      "deal_score": 62.4
-    },
-    {
-      "deal_key": "title:9ca90c32b172db60",
-      "asin": null,
-      "title": "Degree 2-Pack Men’s Deodorant $3.48 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/degree-mens-deodorant-2-pack-for-3-96-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/04/Degree-Mens-Deodorant-Cool-Rush-on-a-Shelf.jpg",
-      "promo_code": null,
-      "was_price": 6.96,
-      "now_price": 3.48,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-22T18:12:16+00:00",
-      "deal_score": 61.9
+      "deal_score": 59.9
     },
     {
       "deal_key": "title:1816f288d42e0b98",
@@ -560,7 +576,7 @@
       "now_price": 10.0,
       "discount_pct": 37.5,
       "published_at": "2026-12-23T14:10:30+00:00",
-      "deal_score": 61.4
+      "deal_score": 58.9
     },
     {
       "deal_key": "title:a1717e2250b580ae",
@@ -576,7 +592,7 @@
       "now_price": 5.0,
       "discount_pct": 20.0,
       "published_at": "2026-12-23T01:32:21+00:00",
-      "deal_score": 61.4
+      "deal_score": 58.9
     },
     {
       "deal_key": "title:438e68296913a107",
@@ -592,7 +608,7 @@
       "now_price": 12.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-23T20:00:31+00:00",
-      "deal_score": 60.9
+      "deal_score": 58.4
     },
     {
       "deal_key": "title:2f233fef242c5da7",
@@ -608,7 +624,7 @@
       "now_price": 5.99,
       "discount_pct": 40.1,
       "published_at": "2026-12-23T19:55:11+00:00",
-      "deal_score": 60.9
+      "deal_score": 58.4
     },
     {
       "deal_key": "title:4c414e3c676863c7",
@@ -624,7 +640,7 @@
       "now_price": 19.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-22T13:00:00+00:00",
-      "deal_score": 60.0
+      "deal_score": 57.5
     },
     {
       "deal_key": "title:53c694647de78dca",
@@ -640,7 +656,7 @@
       "now_price": 9.6,
       "discount_pct": 20.0,
       "published_at": "2026-12-23T20:10:00+00:00",
-      "deal_score": 57.0
+      "deal_score": 54.5
     },
     {
       "deal_key": "title:5e75342fea9f59cf",
@@ -656,7 +672,7 @@
       "now_price": 5.48,
       "discount_pct": 40.0,
       "published_at": "2026-12-22T20:16:09+00:00",
-      "deal_score": 56.6
+      "deal_score": 54.1
     },
     {
       "deal_key": "asin:B0DZX7X8YB",
@@ -672,7 +688,7 @@
       "now_price": 28.0,
       "discount_pct": 30.0,
       "published_at": "2026-12-23T17:07:57+00:00",
-      "deal_score": 55.9
+      "deal_score": 53.4
     },
     {
       "deal_key": "title:9af52570ed0526de",
@@ -688,7 +704,7 @@
       "now_price": 20.39,
       "discount_pct": 25.0,
       "published_at": "2026-12-23T16:07:47+00:00",
-      "deal_score": 54.5
+      "deal_score": 52.0
     },
     {
       "deal_key": "title:9ed03ec5e847a1e9",
@@ -704,7 +720,7 @@
       "now_price": 13.0,
       "discount_pct": 35.0,
       "published_at": "2026-12-22T19:08:01+00:00",
-      "deal_score": 53.2
+      "deal_score": 50.7
     },
     {
       "deal_key": "title:ce211d687249d379",
@@ -720,7 +736,7 @@
       "now_price": 24.0,
       "discount_pct": 29.4,
       "published_at": "2026-12-22T16:27:29+00:00",
-      "deal_score": 52.9
+      "deal_score": 50.4
     },
     {
       "deal_key": "title:80a7335a43aad2c7",
@@ -736,7 +752,7 @@
       "now_price": 7.83,
       "discount_pct": 34.5,
       "published_at": "2026-12-22T18:48:12+00:00",
-      "deal_score": 52.8
+      "deal_score": 50.3
     },
     {
       "deal_key": "asin:B00ADRH2OM",
@@ -752,7 +768,7 @@
       "now_price": 5.84,
       "discount_pct": 35.0,
       "published_at": "2026-12-22T17:23:44+00:00",
-      "deal_score": 52.6
+      "deal_score": 50.1
     },
     {
       "deal_key": "title:a5f469634094ed2c",
@@ -768,7 +784,7 @@
       "now_price": 6.12,
       "discount_pct": 20.0,
       "published_at": "2026-12-23T15:58:34+00:00",
-      "deal_score": 51.5
+      "deal_score": 49.0
     },
     {
       "deal_key": "title:d0b7f4a59689dfb5",
@@ -784,7 +800,7 @@
       "now_price": 10.49,
       "discount_pct": 30.0,
       "published_at": "2026-12-22T20:11:17+00:00",
-      "deal_score": 50.6
+      "deal_score": 48.1
     },
     {
       "deal_key": "title:83b92fa3cebb6e65",
@@ -800,7 +816,7 @@
       "now_price": 11.98,
       "discount_pct": 25.0,
       "published_at": "2026-12-22T21:36:00+00:00",
-      "deal_score": 48.1
+      "deal_score": 45.6
     },
     {
       "deal_key": "title:81e6ca89e2dd7e6b",
@@ -816,23 +832,7 @@
       "now_price": 5.6,
       "discount_pct": 20.0,
       "published_at": "2026-12-23T04:33:09+00:00",
-      "deal_score": 47.5
-    },
-    {
-      "deal_key": "title:365dabb4fa9e75b7",
-      "asin": null,
-      "title": "Holiday Buckets from $2.39 at Target",
-      "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/holiday-buckets-from-2-39-at-target/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Creo-Group-Holiday-Buckets-on-Shelf.jpg",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 2.39,
-      "discount_pct": 20.0,
-      "published_at": "2026-12-22T18:32:08+00:00",
-      "deal_score": 44.0
+      "deal_score": 45.0
     }
   ]
 }
