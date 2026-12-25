@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T18:52:27.666452+00:00",
-  "count": 54,
+  "generated_at": "2026-12-25T06:18:53.203748+00:00",
+  "count": 52,
   "deals": [
     {
       "deal_key": "title:85cf286201262d61",
@@ -16,23 +16,23 @@
       "now_price": 5.0,
       "discount_pct": 72.2,
       "published_at": "2026-12-24T01:10:00+00:00",
-      "deal_score": 98.1
+      "deal_score": 94.1
     },
     {
-      "deal_key": "title:e959aadddfce1e33",
+      "deal_key": "title:cfe99f062929c3ee",
       "asin": null,
-      "title": "Foldable Solar Charging Panel w/ Type-C & USB Output for $28 + free shipping",
-      "category": "Tech Accessories",
+      "title": "Yankee Candle Cherries on Snow Original Jar Candle for $15 + free shipping w/ $75",
+      "category": "Home & Kitchen",
       "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Foldable-Solar-Charging-Panel-w-Type-C-USB-Output-for-28-free-shipping/22535297.html?iref=rss-c196",
+      "source_url": "https://www.dealnews.com/Yankee-Candle-Cherries-on-Snow-Original-Jar-Candle-for-15-free-shipping-w-75/22536118.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798118439-1797079995-product-trimmed.png?h=247&w=250",
-      "promo_code": "2DEALUS",
-      "was_price": 107.0,
-      "now_price": 28.0,
-      "discount_pct": 73.8,
-      "published_at": "2026-12-24T13:20:47+00:00",
-      "deal_score": 97.3
+      "image_url": "https://d.dlnws.com/64599/1798162639-hmfc0171_2654324_cfc1_us_image_01.avif?h=250&w=250",
+      "promo_code": null,
+      "was_price": 75.0,
+      "now_price": 15.0,
+      "discount_pct": 80.0,
+      "published_at": "2026-12-25T01:37:26+00:00",
+      "deal_score": 92.4
     },
     {
       "deal_key": "title:d48838084ab170f0",
@@ -48,7 +48,7 @@
       "now_price": 11.99,
       "discount_pct": 60.0,
       "published_at": "2026-12-24T14:25:00+00:00",
-      "deal_score": 95.4
+      "deal_score": 91.4
     },
     {
       "deal_key": "title:959ced0e341e5310",
@@ -64,7 +64,7 @@
       "now_price": 3.0,
       "discount_pct": 57.1,
       "published_at": "2026-12-24T16:25:12+00:00",
-      "deal_score": 90.4
+      "deal_score": 86.4
     },
     {
       "deal_key": "title:73e211fe0226220b",
@@ -80,7 +80,7 @@
       "now_price": 14.49,
       "discount_pct": 50.0,
       "published_at": "2026-12-24T16:30:00+00:00",
-      "deal_score": 90.2
+      "deal_score": 86.2
     },
     {
       "deal_key": "title:c05e26f8c31261dd",
@@ -96,23 +96,23 @@
       "now_price": 3.48,
       "discount_pct": 50.1,
       "published_at": "2026-12-24T15:18:00+00:00",
-      "deal_score": 89.8
+      "deal_score": 85.8
     },
     {
-      "deal_key": "title:e9f29de12571a8d4",
+      "deal_key": "title:d235a16ce084e8ea",
       "asin": null,
-      "title": "Solar Motion Sensor Outdoor Lights 2-Pack for $18 + free shipping w/ Prime",
+      "title": "Lowest Price! Royal Luxe Reversible Micromink to Faux-Sherpa Throw Only $11.99 at Macy’s (Reg. $55)",
       "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Solar-Motion-Sensor-Outdoor-Lights-2-Pack-for-18-free-shipping-w-Prime/22535383.html?iref=rss-c196",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/royal-luxe-reversible-micromink-to-faux-sherpa-throw-deal-at-macys/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798122436-draftworks_img_2u1rnhd89fqd9hnecoi.jpeg?h=250&w=250",
-      "promo_code": "CQUXACT2",
-      "was_price": 36.0,
-      "now_price": 18.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-24T14:35:40+00:00",
-      "deal_score": 89.5
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Royal-Luxe-Reversible-Micromink-to-Faux-Sherpa-Tie-Dye-Throw-840x630.png",
+      "promo_code": null,
+      "was_price": 55.0,
+      "now_price": 11.99,
+      "discount_pct": 78.2,
+      "published_at": "2026-12-24T20:11:46+00:00",
+      "deal_score": 85.4
     },
     {
       "deal_key": "title:da12c16986a55426",
@@ -128,7 +128,7 @@
       "now_price": 3.0,
       "discount_pct": 91.4,
       "published_at": "2026-12-24T16:55:24+00:00",
-      "deal_score": 89.3
+      "deal_score": 85.3
     },
     {
       "deal_key": "title:9b55a6e1ac5dc136",
@@ -144,7 +144,7 @@
       "now_price": 5.0,
       "discount_pct": 87.5,
       "published_at": "2026-12-24T15:17:21+00:00",
-      "deal_score": 88.7
+      "deal_score": 84.7
     },
     {
       "deal_key": "title:c4a27ffba4338893",
@@ -160,55 +160,23 @@
       "now_price": 5.3,
       "discount_pct": 72.8,
       "published_at": "2026-12-24T15:02:00+00:00",
-      "deal_score": 88.3
+      "deal_score": 84.3
     },
     {
-      "deal_key": "title:00b341d3869b8724",
-      "asin": null,
-      "title": "S'well 17-oz. Stainless Steel Water Bottle for $10 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Swell-17-oz-Stainless-Steel-Water-Bottle-for-10-free-shipping-w-Prime/22535386.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798123478-product-trimmed.jpg?h=250&w=67",
-      "promo_code": null,
-      "was_price": 35.0,
-      "now_price": 10.0,
-      "discount_pct": 71.4,
-      "published_at": "2026-12-24T14:44:44+00:00",
-      "deal_score": 87.4
-    },
-    {
-      "deal_key": "title:8498e77a96918cd9",
-      "asin": null,
-      "title": "32 Degrees Sherpa Jacket Only $14.99 (Reg. $85)",
-      "category": "Everyday Essentials",
+      "deal_key": "asin:B01F36JBDM",
+      "asin": "B01F36JBDM",
+      "title": "Makeup Brush & Blending Sponge 12-Piece Set Only $5.84 on Amazon",
+      "category": "Beauty",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/32-degrees-jacket/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 85.0,
-      "now_price": 14.99,
-      "discount_pct": 82.4,
-      "published_at": "2026-12-23T22:00:00+00:00",
-      "deal_score": 86.7
-    },
-    {
-      "deal_key": "title:15228948526ec6c7",
-      "asin": null,
-      "title": "Santa Paws' Holiday Haul Pet Sale at Woot: Up to 70% off + free shipping w/ Prime",
-      "category": "Everyday Essentials",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Santa-Paws-Holiday-Haul-Pet-Sale-at-Woot-Up-to-70-off-free-shipping-w-Prime/22535244.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798116050-product-trimmed.jpg?h=250&w=185",
-      "promo_code": null,
-      "was_price": 50.0,
-      "now_price": 15.0,
-      "discount_pct": 70.0,
-      "published_at": "2026-12-24T12:40:58+00:00",
-      "deal_score": 85.8
+      "source_url": "https://hip2save.com/deals/beakey-makeup-brush-set/",
+      "canonical_amazon_url": "https://www.amazon.com/dp/B01F36JBDM",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B01F36JBDM.01._SL500_.jpg",
+      "promo_code": "28ZKKEXV",
+      "was_price": 8.99,
+      "now_price": 5.84,
+      "discount_pct": 35.0,
+      "published_at": "2026-12-24T22:10:00+00:00",
+      "deal_score": 83.2
     },
     {
       "deal_key": "title:be52efbb2031211c",
@@ -224,7 +192,7 @@
       "now_price": 3.3,
       "discount_pct": 72.5,
       "published_at": "2026-12-24T15:44:28+00:00",
-      "deal_score": 84.4
+      "deal_score": 80.4
     },
     {
       "deal_key": "title:1bfa5ae4b87a1e0c",
@@ -240,7 +208,7 @@
       "now_price": 23.99,
       "discount_pct": 60.0,
       "published_at": "2026-12-23T18:10:48+00:00",
-      "deal_score": 84.4
+      "deal_score": 80.4
     },
     {
       "deal_key": "title:cc5fb1f8db426b38",
@@ -256,7 +224,7 @@
       "now_price": 7.98,
       "discount_pct": 60.1,
       "published_at": "2026-12-23T09:30:00+00:00",
-      "deal_score": 81.4
+      "deal_score": 78.1
     },
     {
       "deal_key": "title:0cc77a63a7823a39",
@@ -272,23 +240,7 @@
       "now_price": 1.0,
       "discount_pct": 66.7,
       "published_at": "2026-12-24T15:08:49+00:00",
-      "deal_score": 80.7
-    },
-    {
-      "deal_key": "title:ac801344a60bc53e",
-      "asin": null,
-      "title": "Up to 45% off Native Pet Supplements on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/native-pet/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 46.99,
-      "now_price": 15.0,
-      "discount_pct": 68.1,
-      "published_at": "2026-12-23T21:15:00+00:00",
-      "deal_score": 79.3
+      "deal_score": 76.7
     },
     {
       "deal_key": "title:5179f50987029e2c",
@@ -304,7 +256,7 @@
       "now_price": 2.75,
       "discount_pct": 69.4,
       "published_at": "2026-12-24T17:14:28+00:00",
-      "deal_score": 79.1
+      "deal_score": 75.1
     },
     {
       "deal_key": "title:e6d48ebca1ec2916",
@@ -320,23 +272,7 @@
       "now_price": 17.0,
       "discount_pct": 43.3,
       "published_at": "2026-12-23T17:02:54+00:00",
-      "deal_score": 77.9
-    },
-    {
-      "deal_key": "title:6d8ba6393bec016a",
-      "asin": null,
-      "title": "Blink Outdoor 2K+ Wireless Smart Security Add-on Camera for $31 + free shipping w/ Prime",
-      "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/products/Blink/Blink-Outdoor-2-K-Wireless-Smart-Security-Add-on-Camera/518657.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1786677970-draftworks_img_79qgi4osbs4ifgfggoj.jpeg?h=246&w=250",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 31.0,
-      "discount_pct": 66.0,
-      "published_at": "2026-12-24T13:15:06+00:00",
-      "deal_score": 77.6
+      "deal_score": 73.9
     },
     {
       "deal_key": "title:6c83ffc14f610a8e",
@@ -352,7 +288,7 @@
       "now_price": 5.99,
       "discount_pct": 68.7,
       "published_at": "2026-12-23T23:53:13+00:00",
-      "deal_score": 76.6
+      "deal_score": 72.6
     },
     {
       "deal_key": "title:7ea14ede773a972d",
@@ -368,55 +304,39 @@
       "now_price": 8.99,
       "discount_pct": 70.0,
       "published_at": "2026-12-23T20:41:43+00:00",
-      "deal_score": 76.2
+      "deal_score": 72.2
     },
     {
-      "deal_key": "title:265a157426831ce8",
+      "deal_key": "title:aa4fee3b4798ff4d",
       "asin": null,
-      "title": "Custom Photo Mug $5 at CVS!",
+      "title": "Farberware Bamboo Cutting Board $8.99 at Amazon",
       "category": "Home & Kitchen",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/cvs-photo-mug/",
+      "source_url": "https://www.freestufffinder.com/farberware-bamboo-cutting-board-8-99-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2024/06/A-Person-Holding-a-Custom-Photo-Mug.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Farberware-4-Compartment-Bamboo-Cutting-Board.jpg",
       "promo_code": null,
-      "was_price": 17.99,
-      "now_price": 5.0,
-      "discount_pct": 72.2,
-      "published_at": "2026-12-23T16:52:08+00:00",
-      "deal_score": 76.2
+      "was_price": 19.99,
+      "now_price": 8.99,
+      "discount_pct": 55.0,
+      "published_at": "2026-12-24T15:59:35+00:00",
+      "deal_score": 70.0
     },
     {
-      "deal_key": "title:67ebee1f0cf24df7",
+      "deal_key": "title:ee6e783e2384cea1",
       "asin": null,
-      "title": "Stanley Quencher H2.0 FlowState Insulated Stainless Steel Tumbler for $23 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Stanley-Quencher-H2-0-Flow-State-Insulated-Stainless-Steel-Tumbler-for-23-free-shipping-w-Prime/22535403.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798124265-61-0b6cxl8l.jpg?h=250&w=121",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 23.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-24T14:57:51+00:00",
-      "deal_score": 74.6
-    },
-    {
-      "deal_key": "title:65706233c30d89cb",
-      "asin": null,
-      "title": "Mrs. Meyer’s Hand Soap 3-Pack for $6 Shipped at Amazon",
+      "title": "Degree Deodorant $1.98 Shipped at Amazon",
       "category": "Everyday Essentials",
       "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/mrs-meyers-hand-soap/",
+      "source_url": "https://www.freestufffinder.com/degree-deodorant-1-98-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Mrs.-Meyers-Clean-Day-Liquid-Hand-Soap-3-Pack-on-the-Table.jpg",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/A-Person-Holding-Degree-Original-Antiperspirant-Deodorant.jpg",
       "promo_code": null,
-      "was_price": 19.47,
-      "now_price": 6.0,
-      "discount_pct": 69.2,
-      "published_at": "2026-12-23T14:43:18+00:00",
-      "deal_score": 73.7
+      "was_price": 4.55,
+      "now_price": 1.98,
+      "discount_pct": 56.5,
+      "published_at": "2026-12-24T12:48:00+00:00",
+      "deal_score": 69.8
     },
     {
       "deal_key": "title:55241416b2f9c712",
@@ -432,7 +352,7 @@
       "now_price": 26.0,
       "discount_pct": 48.0,
       "published_at": "2026-12-23T13:06:59+00:00",
-      "deal_score": 73.4
+      "deal_score": 69.4
     },
     {
       "deal_key": "title:63d4637a4a2bd90a",
@@ -448,7 +368,7 @@
       "now_price": 10.0,
       "discount_pct": 59.2,
       "published_at": "2026-12-24T18:02:52+00:00",
-      "deal_score": 73.2
+      "deal_score": 69.2
     },
     {
       "deal_key": "title:16225e94ffcc14cc",
@@ -464,7 +384,7 @@
       "now_price": 24.0,
       "discount_pct": 60.0,
       "published_at": "2026-12-23T16:52:46+00:00",
-      "deal_score": 72.9
+      "deal_score": 68.9
     },
     {
       "deal_key": "title:c6f083fa4bcc864b",
@@ -480,7 +400,7 @@
       "now_price": 12.0,
       "discount_pct": 60.0,
       "published_at": "2026-12-24T14:55:38+00:00",
-      "deal_score": 72.6
+      "deal_score": 68.6
     },
     {
       "deal_key": "title:6f5b7cbec32ab1b3",
@@ -496,7 +416,23 @@
       "now_price": 6.0,
       "discount_pct": 52.9,
       "published_at": "2026-12-24T14:11:54+00:00",
-      "deal_score": 72.1
+      "deal_score": 68.1
+    },
+    {
+      "deal_key": "title:7a9351ab1b9ef36c",
+      "asin": null,
+      "title": "Sir Kensington’s Gochujang Everything Sauce $2.32 Shipped at Amazon",
+      "category": "Tech Accessories",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/sir-kensingtons-gochujang-everything-sauce-2-32-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Sir-Kensingtons-Gochujang-Everything-Sauce.jpg",
+      "promo_code": null,
+      "was_price": 4.96,
+      "now_price": 2.32,
+      "discount_pct": 53.2,
+      "published_at": "2026-12-24T13:41:35+00:00",
+      "deal_score": 68.1
     },
     {
       "deal_key": "title:c8f7ac24fe297741",
@@ -515,6 +451,22 @@
       "deal_score": 67.7
     },
     {
+      "deal_key": "title:0bddeafa864a2817",
+      "asin": null,
+      "title": "National Tree Company Wintry Pine 9-Foot Pre-Lit Flocked Christmas Garland for $30 + free shipping w/ Prime",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/National-Tree-Company-Wintry-Pine-9-Foot-Pre-Lit-Flocked-Christmas-Garland-for-30-free-shipping-w-Prime/22535840.html?iref=rss-c196",
+      "canonical_amazon_url": null,
+      "image_url": "https://d.dlnws.com/64599/1798144466-81mkaqhuh_l.jpg?h=250&w=250",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 30.0,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-24T20:34:34+00:00",
+      "deal_score": 66.6
+    },
+    {
       "deal_key": "title:7240620b1cf36bec",
       "asin": null,
       "title": "Dawn Powerwash 4-Pack Only $11 Shipped on Amazon",
@@ -528,7 +480,7 @@
       "now_price": 11.0,
       "discount_pct": 37.1,
       "published_at": "2026-12-24T15:51:00+00:00",
-      "deal_score": 67.2
+      "deal_score": 63.2
     },
     {
       "deal_key": "title:1a45a692eebf5c1e",
@@ -544,7 +496,39 @@
       "now_price": 34.0,
       "discount_pct": 55.0,
       "published_at": "2026-12-24T01:20:00+00:00",
-      "deal_score": 66.9
+      "deal_score": 62.9
+    },
+    {
+      "deal_key": "title:2f4542832d631b84",
+      "asin": null,
+      "title": "Curtis Stone 2.1-Quart Air Fryer $29 (Reg $62)",
+      "category": "Home & Kitchen",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/curtis-stone-2-1-quart-air-fryer-29-reg-62/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Curtis-Stone-2.1-Quart-Compact-Air-Fryer-on-the-Table.jpg",
+      "promo_code": null,
+      "was_price": 62.0,
+      "now_price": 29.0,
+      "discount_pct": 53.2,
+      "published_at": "2026-12-24T15:24:37+00:00",
+      "deal_score": 62.7
+    },
+    {
+      "deal_key": "title:fd9784b70b0698ec",
+      "asin": null,
+      "title": "Disney Mickey Mouse Crocs from $38.xx on Amazon (Reg. $75+)",
+      "category": "Tech Accessories",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/disney-mickey-mouse-crocs/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Disney-Mickey-Mouse-Crocs-840x630.jpg",
+      "promo_code": null,
+      "was_price": 75.0,
+      "now_price": 38.0,
+      "discount_pct": 49.3,
+      "published_at": "2026-12-24T21:01:42+00:00",
+      "deal_score": 62.3
     },
     {
       "deal_key": "title:492a90d878e30ee4",
@@ -560,7 +544,7 @@
       "now_price": 32.0,
       "discount_pct": 60.0,
       "published_at": "2026-12-24T14:05:00+00:00",
-      "deal_score": 66.3
+      "deal_score": 62.3
     },
     {
       "deal_key": "title:5d0a36a0ad72007a",
@@ -576,7 +560,23 @@
       "now_price": 29.99,
       "discount_pct": 57.2,
       "published_at": "2026-12-24T17:48:38+00:00",
-      "deal_score": 66.0
+      "deal_score": 61.9
+    },
+    {
+      "deal_key": "title:9e16f79fcc2370f1",
+      "asin": null,
+      "title": "First Aid Beauty Body Scrub Trio $10 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/first-aid-beauty-body-scrub-trio-10-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/First-Aid-Beauty-KP-Bump-Eraser-Body-Scrub-3-Pack-on-the-Table.jpg",
+      "promo_code": null,
+      "was_price": 16.8,
+      "now_price": 10.0,
+      "discount_pct": 40.5,
+      "published_at": "2026-12-24T16:40:38+00:00",
+      "deal_score": 61.5
     },
     {
       "deal_key": "title:e957c4164712a078",
@@ -592,7 +592,7 @@
       "now_price": 11.0,
       "discount_pct": 38.9,
       "published_at": "2026-12-24T16:01:24+00:00",
-      "deal_score": 64.3
+      "deal_score": 60.3
     },
     {
       "deal_key": "title:2b4c80017ea06298",
@@ -608,119 +608,7 @@
       "now_price": 11.0,
       "discount_pct": 35.3,
       "published_at": "2026-12-24T01:50:00+00:00",
-      "deal_score": 61.2
-    },
-    {
-      "deal_key": "title:65cf9a4b92f965c8",
-      "asin": null,
-      "title": "Arm & Hammer Toothpaste 6-Pack for $5.99 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/arm-hammer-toothpaste-6-pack-for-5-99-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Arm-Hammer-Complete-Care-Toothpaste-6-Pack.jpg",
-      "promo_code": null,
-      "was_price": 9.99,
-      "now_price": 5.99,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-24T01:35:19+00:00",
-      "deal_score": 60.0
-    },
-    {
-      "deal_key": "title:f3ce06d6d389dc12",
-      "asin": null,
-      "title": "Billie Eilish Perfume $28 Shipped at Amazon!",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/billie-eilish-perfume-36-shipped/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/10/Billie-Eilish-Eau-de-Parfum-Spray.jpg",
-      "promo_code": null,
-      "was_price": 62.0,
-      "now_price": 28.0,
-      "discount_pct": 54.8,
-      "published_at": "2026-12-23T17:22:43+00:00",
-      "deal_score": 60.0
-    },
-    {
-      "deal_key": "title:0df35477584da51b",
-      "asin": null,
-      "title": "Arm & Hammer 100-Count Dog Wipes $4.53 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/arm-hammer-100-count-dog-wipes-4-53-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Arm-Hammer-100-Count-Odor-Control-Dog-Wipes.jpg",
-      "promo_code": null,
-      "was_price": 7.99,
-      "now_price": 4.53,
-      "discount_pct": 43.3,
-      "published_at": "2026-12-23T19:07:26+00:00",
-      "deal_score": 59.7
-    },
-    {
-      "deal_key": "title:485a0e1c5cc6036f",
-      "asin": null,
-      "title": "Clorox Disinfecting Wipes 3-Pack Only $10.43 Shipped on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/clorox-disinfecting-wipes/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 14.99,
-      "now_price": 10.43,
-      "discount_pct": 30.4,
-      "published_at": "2026-12-24T04:50:00+00:00",
-      "deal_score": 59.3
-    },
-    {
-      "deal_key": "title:33bccbf7cb6836f0",
-      "asin": null,
-      "title": "Scrubbing Bubbles 5-Count Drop-Ins $3.68 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/scrubbing-bubbles-5-count-drop-ins-3-68-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Scrubbing-Bubbles-Continuous-Clean-Toilet-Tank-Drop-Ins-5ct.jpg",
-      "promo_code": null,
-      "was_price": 5.99,
-      "now_price": 3.68,
-      "discount_pct": 38.6,
-      "published_at": "2026-12-24T01:02:33+00:00",
-      "deal_score": 58.9
-    },
-    {
-      "deal_key": "title:61d2dc524f66f917",
-      "asin": null,
-      "title": "40% Off Sol de Janeiro Limited-Edition Candles on Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/sol-de-janeiro-candles/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 48.0,
-      "now_price": 28.8,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-24T03:50:00+00:00",
-      "deal_score": 58.7
-    },
-    {
-      "deal_key": "title:0c04428e0bf9a5ec",
-      "asin": null,
-      "title": "Up to 50% off Lululemon Shoes: Restfeel Slides just $29 shipped (Reg. $58!), plus more!",
-      "category": "Home & Kitchen",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/lululemon-slides-deal/",
-      "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/Lululemon-shoes.jpg",
-      "promo_code": null,
-      "was_price": 58.0,
-      "now_price": 29.0,
-      "discount_pct": 50.0,
-      "published_at": "2026-12-23T21:52:04+00:00",
-      "deal_score": 58.7
+      "deal_score": 57.2
     },
     {
       "deal_key": "title:4c414e3c676863c7",
@@ -739,6 +627,86 @@
       "deal_score": 57.0
     },
     {
+      "deal_key": "title:65cf9a4b92f965c8",
+      "asin": null,
+      "title": "Arm & Hammer Toothpaste 6-Pack for $5.99 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/arm-hammer-toothpaste-6-pack-for-5-99-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Arm-Hammer-Complete-Care-Toothpaste-6-Pack.jpg",
+      "promo_code": null,
+      "was_price": 9.99,
+      "now_price": 5.99,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-24T01:35:19+00:00",
+      "deal_score": 55.9
+    },
+    {
+      "deal_key": "title:485a0e1c5cc6036f",
+      "asin": null,
+      "title": "Clorox Disinfecting Wipes 3-Pack Only $10.43 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/clorox-disinfecting-wipes/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 14.99,
+      "now_price": 10.43,
+      "discount_pct": 30.4,
+      "published_at": "2026-12-24T04:50:00+00:00",
+      "deal_score": 55.3
+    },
+    {
+      "deal_key": "title:33bccbf7cb6836f0",
+      "asin": null,
+      "title": "Scrubbing Bubbles 5-Count Drop-Ins $3.68 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/scrubbing-bubbles-5-count-drop-ins-3-68-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Scrubbing-Bubbles-Continuous-Clean-Toilet-Tank-Drop-Ins-5ct.jpg",
+      "promo_code": null,
+      "was_price": 5.99,
+      "now_price": 3.68,
+      "discount_pct": 38.6,
+      "published_at": "2026-12-24T01:02:33+00:00",
+      "deal_score": 54.9
+    },
+    {
+      "deal_key": "title:61d2dc524f66f917",
+      "asin": null,
+      "title": "40% Off Sol de Janeiro Limited-Edition Candles on Amazon",
+      "category": "Home & Kitchen",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/sol-de-janeiro-candles/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 48.0,
+      "now_price": 28.8,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-24T03:50:00+00:00",
+      "deal_score": 54.7
+    },
+    {
+      "deal_key": "title:0c04428e0bf9a5ec",
+      "asin": null,
+      "title": "Up to 50% off Lululemon Shoes: Restfeel Slides just $29 shipped (Reg. $58!), plus more!",
+      "category": "Home & Kitchen",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/lululemon-slides-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/Lululemon-shoes.jpg",
+      "promo_code": null,
+      "was_price": 58.0,
+      "now_price": 29.0,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-23T21:52:04+00:00",
+      "deal_score": 54.6
+    },
+    {
       "deal_key": "title:5e75342fea9f59cf",
       "asin": null,
       "title": "Aveeno Daily Moisturizing Body Lotion only $5.48 shipped!",
@@ -753,22 +721,6 @@
       "discount_pct": 40.0,
       "published_at": "2026-12-22T20:16:09+00:00",
       "deal_score": 51.0
-    },
-    {
-      "deal_key": "title:975908e45c1e1441",
-      "asin": null,
-      "title": "UGREEN’s compact 45W 6-in-1 travel adapter returns to $28 (Reg. $40)",
-      "category": "Tech Accessories",
-      "source_feed": "9to5Toys Tech Deals",
-      "source_url": "https://9to5toys.com/2026/12/23/ugreen-45w-gan-travel-adapter/",
-      "canonical_amazon_url": null,
-      "image_url": "https://9to5toys.com/wp-content/uploads/sites/5/2026/12/UGREEN-45W-GaN-6-Port-Travel-Adapter-b2a1a1.webp?w=1600",
-      "promo_code": null,
-      "was_price": 40.0,
-      "now_price": 28.0,
-      "discount_pct": 30.0,
-      "published_at": "2026-12-23T17:07:57+00:00",
-      "deal_score": 49.0
     },
     {
       "deal_key": "title:ce211d687249d379",
@@ -803,20 +755,20 @@
       "deal_score": 48.0
     },
     {
-      "deal_key": "title:9af52570ed0526de",
+      "deal_key": "title:975908e45c1e1441",
       "asin": null,
-      "title": "*HOT* Amazon Saver Coffee Pods, 100 Count only $20.39 shipped!",
-      "category": "Home & Kitchen",
-      "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/hot-happy-belly-coffee-pods-deal/",
+      "title": "UGREEN’s compact 45W 6-in-1 travel adapter returns to $28 (Reg. $40)",
+      "category": "Tech Accessories",
+      "source_feed": "9to5Toys Tech Deals",
+      "source_url": "https://9to5toys.com/2026/12/23/ugreen-45w-gan-travel-adapter/",
       "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/Amazon-Saver-Dark-Roast-Coffee-Pods-100-CT.jpg",
+      "image_url": "https://9to5toys.com/wp-content/uploads/sites/5/2026/12/UGREEN-45W-GaN-6-Port-Travel-Adapter-b2a1a1.webp?w=1600",
       "promo_code": null,
-      "was_price": null,
-      "now_price": 20.39,
-      "discount_pct": 25.0,
-      "published_at": "2026-12-23T16:07:47+00:00",
-      "deal_score": 47.6
+      "was_price": 40.0,
+      "now_price": 28.0,
+      "discount_pct": 30.0,
+      "published_at": "2026-12-23T17:07:57+00:00",
+      "deal_score": 45.0
     },
     {
       "deal_key": "title:d0b7f4a59689dfb5",
@@ -835,20 +787,20 @@
       "deal_score": 45.0
     },
     {
-      "deal_key": "title:a5f469634094ed2c",
+      "deal_key": "title:9af52570ed0526de",
       "asin": null,
-      "title": "*SUPER HOT* Mrs. Meyer’s Clean Day Liquid Hand Soap 3-Pack just $6.12 shipped!",
-      "category": "Everyday Essentials",
+      "title": "*HOT* Amazon Saver Coffee Pods, 100 Count only $20.39 shipped!",
+      "category": "Home & Kitchen",
       "source_feed": "Money Saving Mom",
-      "source_url": "https://moneysavingmom.com/mrs-meyers-liquid-hand-soap-deal/",
+      "source_url": "https://moneysavingmom.com/hot-happy-belly-coffee-pods-deal/",
       "canonical_amazon_url": null,
-      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/MRS.-MEYERS-CLEAN-DAY-Liquid-Hand-Soap.jpg",
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/Amazon-Saver-Dark-Roast-Coffee-Pods-100-CT.jpg",
       "promo_code": null,
       "was_price": null,
-      "now_price": 6.12,
-      "discount_pct": 20.0,
-      "published_at": "2026-12-23T15:58:34+00:00",
-      "deal_score": 44.6
+      "now_price": 20.39,
+      "discount_pct": 25.0,
+      "published_at": "2026-12-23T16:07:47+00:00",
+      "deal_score": 43.6
     },
     {
       "deal_key": "title:83b92fa3cebb6e65",
@@ -865,6 +817,22 @@
       "discount_pct": 25.0,
       "published_at": "2026-12-22T21:36:00+00:00",
       "deal_score": 42.0
+    },
+    {
+      "deal_key": "title:a5f469634094ed2c",
+      "asin": null,
+      "title": "*SUPER HOT* Mrs. Meyer’s Clean Day Liquid Hand Soap 3-Pack just $6.12 shipped!",
+      "category": "Everyday Essentials",
+      "source_feed": "Money Saving Mom",
+      "source_url": "https://moneysavingmom.com/mrs-meyers-liquid-hand-soap-deal/",
+      "canonical_amazon_url": null,
+      "image_url": "https://moneysavingmom.com/wp-content/uploads/2026/12/MRS.-MEYERS-CLEAN-DAY-Liquid-Hand-Soap.jpg",
+      "promo_code": null,
+      "was_price": null,
+      "now_price": 6.12,
+      "discount_pct": 20.0,
+      "published_at": "2026-12-23T15:58:34+00:00",
+      "deal_score": 40.6
     }
   ]
 }
