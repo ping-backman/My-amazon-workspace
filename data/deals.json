@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-29T20:05:54.591926+00:00",
-  "count": 66,
+  "generated_at": "2026-12-30T06:43:14.408895+00:00",
+  "count": 54,
   "deals": [
     {
-      "deal_key": "asin:B0GWMTDW74",
-      "asin": "B0GWMTDW74",
+      "deal_key": "title:0cc91e149e5c4274",
+      "asin": null,
       "title": "Expandable Silverware Drawer Organizer Just $3.60 Shipped for Amazon Prime Members",
       "category": "Home & Kitchen",
       "source_feed": "Hip2Save",
       "source_url": "https://hip2save.com/deals/silverware-drawer-organizer/",
-      "canonical_amazon_url": "https://www.amazon.com/dp/B0GWMTDW74",
-      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0GWMTDW74.01._SL500_.jpg",
+      "canonical_amazon_url": null,
+      "image_url": null,
       "promo_code": "GOQMWI7D",
       "was_price": 9.99,
       "now_price": 3.6,
       "discount_pct": 64.0,
       "published_at": "2026-12-29T19:50:50+00:00",
-      "deal_score": 103.3
+      "deal_score": 95.6
     },
     {
-      "deal_key": "asin:B0HGGSVBVJ",
-      "asin": "B0HGGSVBVJ",
-      "title": "GO! Maybelline Sky High Mascara Just $2 on Amazon (Reg. $14)",
-      "category": "Beauty",
+      "deal_key": "title:d48838084ab170f0",
+      "asin": null,
+      "title": "This Book Opens Into a Lamp & It’s Only $11.99 on Amazon",
+      "category": "Home & Kitchen",
       "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/maybelline-sky-high-mascara/",
-      "canonical_amazon_url": "https://www.amazon.com/dp/B0HGGSVBVJ",
-      "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0HGGSVBVJ.01._SL500_.jpg",
-      "promo_code": null,
-      "was_price": 14.0,
-      "now_price": 2.0,
-      "discount_pct": 85.7,
-      "published_at": "2026-12-29T19:20:00+00:00",
-      "deal_score": 97.7
+      "source_url": "https://hip2save.com/deals/amazon-book-lamp/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": "D05RGGU6",
+      "was_price": 29.99,
+      "now_price": 11.99,
+      "discount_pct": 60.0,
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "deal_score": 94.3
     },
     {
       "deal_key": "title:12d53d88adecdc93",
@@ -48,7 +48,23 @@
       "now_price": 7.0,
       "discount_pct": 65.0,
       "published_at": "2026-12-29T17:23:59+00:00",
-      "deal_score": 95.1
+      "deal_score": 91.3
+    },
+    {
+      "deal_key": "title:e2e4df47b3ff7e55",
+      "asin": null,
+      "title": "GO! Maybelline Sky High Mascara Just $2 on Amazon (Reg. $14)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/maybelline-sky-high-mascara/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 14.0,
+      "now_price": 2.0,
+      "discount_pct": 85.7,
+      "published_at": "2026-12-29T19:20:00+00:00",
+      "deal_score": 90.0
     },
     {
       "deal_key": "title:8098a0879c920048",
@@ -64,7 +80,39 @@
       "now_price": 5.41,
       "discount_pct": 57.6,
       "published_at": "2026-12-29T14:49:00+00:00",
-      "deal_score": 93.7
+      "deal_score": 90.0
+    },
+    {
+      "deal_key": "title:f64b25faee0d9d3e",
+      "asin": null,
+      "title": "GO! OLLY Bright Body Scrub Only $2.xx on Amazon (Reg $10)",
+      "category": "Everyday Essentials",
+      "source_feed": "The Freebie Guy",
+      "source_url": "https://thefreebieguy.com/olly-body-scrub/",
+      "canonical_amazon_url": null,
+      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/OLLY-Bright-Body-Scrub--840x630.jpg",
+      "promo_code": null,
+      "was_price": 10.0,
+      "now_price": 2.0,
+      "discount_pct": 80.0,
+      "published_at": "2026-12-29T22:40:06+00:00",
+      "deal_score": 87.2
+    },
+    {
+      "deal_key": "title:5ff36d78f6a59d96",
+      "asin": null,
+      "title": "Stackable Savings on Charmin Toilet Paper on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/charmin-toilet-paper/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 50.0,
+      "now_price": 15.0,
+      "discount_pct": 70.0,
+      "published_at": "2026-12-30T03:30:00+00:00",
+      "deal_score": 86.9
     },
     {
       "deal_key": "title:80bbf77be39b1fe7",
@@ -80,55 +128,23 @@
       "now_price": 2.0,
       "discount_pct": 85.7,
       "published_at": "2026-12-29T18:49:23+00:00",
-      "deal_score": 89.6
+      "deal_score": 85.8
     },
     {
-      "deal_key": "title:5307eee59fb091ce",
+      "deal_key": "title:962a38a7484f83da",
       "asin": null,
-      "title": "Softsoap Liquid Hand Soap Refill Only $3.xx on Amazon!",
+      "title": "4 Scott 36 Triple Rolls Toilet Paper $10.42 Each Shipped at Amazon",
       "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/softsoap-moisturizing-liquid-hand-soap-refill/",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/scott-36-triple-rolls-toilet-paper-11-shipped-at-amazon/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/soft-soap-refill-840x630.png",
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2025/12/Scott-ComfortPlus-36-Double-Rolls-Toilet-Paper.jpg",
       "promo_code": null,
-      "was_price": 35.0,
-      "now_price": 3.0,
-      "discount_pct": 91.4,
-      "published_at": "2026-12-29T14:23:21+00:00",
-      "deal_score": 88.0
-    },
-    {
-      "deal_key": "title:1f2c1ccb3f05d449",
-      "asin": null,
-      "title": "Charging Cable 4-Pack Only $4.49 on Amazon",
-      "category": "Tech Accessories",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/usb-c-charging-cables/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "WFU97LRI",
-      "was_price": 9.99,
-      "now_price": 4.49,
-      "discount_pct": 55.1,
-      "published_at": "2026-12-29T02:30:00+00:00",
-      "deal_score": 87.9
-    },
-    {
-      "deal_key": "title:5ff36d78f6a59d96",
-      "asin": null,
-      "title": "Stackable Savings on Charmin Toilet Paper on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/charmin-toilet-paper/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 50.0,
-      "now_price": 15.0,
-      "discount_pct": 70.0,
-      "published_at": "2026-12-29T17:52:00+00:00",
-      "deal_score": 87.2
+      "was_price": 57.16,
+      "now_price": 10.42,
+      "discount_pct": 81.8,
+      "published_at": "2026-12-29T16:17:10+00:00",
+      "deal_score": 85.0
     },
     {
       "deal_key": "title:38ac736998e22c7c",
@@ -143,8 +159,8 @@
       "was_price": 45.0,
       "now_price": 14.99,
       "discount_pct": 66.7,
-      "published_at": "2026-12-29T16:09:58+00:00",
-      "deal_score": 84.6
+      "published_at": "2026-12-30T02:20:00+00:00",
+      "deal_score": 84.5
     },
     {
       "deal_key": "title:e959aadddfce1e33",
@@ -163,6 +179,22 @@
       "deal_score": 84.3
     },
     {
+      "deal_key": "title:a94b876b39559262",
+      "asin": null,
+      "title": "Maybelline Sky High Mascara $2 at Amazon",
+      "category": "Beauty",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/maybelline-sky-high-mascara-2-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Maybelline-Lash-Sensational-Sky-High-Mascara.jpg",
+      "promo_code": null,
+      "was_price": 13.99,
+      "now_price": 2.0,
+      "discount_pct": 85.7,
+      "published_at": "2026-12-29T14:02:42+00:00",
+      "deal_score": 84.2
+    },
+    {
       "deal_key": "title:839a9fe605829b15",
       "asin": null,
       "title": "GO! Michael Kors Outlet Up to 88% Off | $31 Wristlets, $47 Crossbody & More",
@@ -176,23 +208,7 @@
       "now_price": 31.0,
       "discount_pct": 88.8,
       "published_at": "2026-12-29T17:57:01+00:00",
-      "deal_score": 83.3
-    },
-    {
-      "deal_key": "title:004da53520ec7fec",
-      "asin": null,
-      "title": "Mitchum Men’s Antiperspirant Deodorant Gel 4ct Only $5.xx on Amazon (Reg $18)",
-      "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/mitchum-mens-deodorant/",
-      "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/mitchum-840x630.png",
-      "promo_code": null,
-      "was_price": 18.0,
-      "now_price": 5.0,
-      "discount_pct": 72.2,
-      "published_at": "2026-12-29T14:03:35+00:00",
-      "deal_score": 83.2
+      "deal_score": 79.5
     },
     {
       "deal_key": "title:a50c34c751aa84b5",
@@ -208,23 +224,7 @@
       "now_price": 7.99,
       "discount_pct": 68.0,
       "published_at": "2026-12-29T17:11:56+00:00",
-      "deal_score": 81.8
-    },
-    {
-      "deal_key": "title:cfb0d3c062563327",
-      "asin": null,
-      "title": "Victoria’s Secret Semi-Annual Sale – Panties from $2.99 & Bras from $11.99!",
-      "category": "Home & Kitchen",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/victorias-secret-semi-annual-sale-starts-today/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2021/01/victoria-secret-shopper-bags-150x150.jpg",
-      "promo_code": null,
-      "was_price": 11.99,
-      "now_price": 2.99,
-      "discount_pct": 75.1,
-      "published_at": "2026-12-29T16:21:17+00:00",
-      "deal_score": 81.8
+      "deal_score": 78.1
     },
     {
       "deal_key": "title:2b5406f10b5750e8",
@@ -240,7 +240,7 @@
       "now_price": 6.0,
       "discount_pct": 60.0,
       "published_at": "2026-12-29T18:54:00+00:00",
-      "deal_score": 81.6
+      "deal_score": 77.9
     },
     {
       "deal_key": "title:de3c78bb86a9913b",
@@ -256,23 +256,23 @@
       "now_price": 39.0,
       "discount_pct": 78.3,
       "published_at": "2026-12-29T15:49:40+00:00",
-      "deal_score": 81.5
+      "deal_score": 77.8
     },
     {
-      "deal_key": "title:ac801344a60bc53e",
+      "deal_key": "title:808e105622a2a0cb",
       "asin": null,
-      "title": "Up to 45% off Native Pet Supplements on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/native-pet/",
+      "title": "OXO Good Grips Thermocouple Digital Food Thermometer for $40 + free shipping w/ Prime",
+      "category": "Home & Kitchen",
+      "source_feed": "DealNews Amazon",
+      "source_url": "https://www.dealnews.com/OXO-Good-Grips-Thermocouple-Digital-Food-Thermometer-for-40-free-shipping-w-Prime/22549008.html?iref=rss-c196",
       "canonical_amazon_url": null,
-      "image_url": null,
+      "image_url": "https://d.dlnws.com/64599/1798576200-38887d01-c02f-40ce-8e98-05c891163ef0.jpeg?h=188&w=250",
       "promo_code": null,
-      "was_price": 46.99,
-      "now_price": 15.0,
-      "discount_pct": 68.1,
-      "published_at": "2026-12-29T02:00:00+00:00",
-      "deal_score": 80.5
+      "was_price": 121.0,
+      "now_price": 40.0,
+      "discount_pct": 66.9,
+      "published_at": "2026-12-29T20:30:07+00:00",
+      "deal_score": 76.6
     },
     {
       "deal_key": "title:0bf9bc119c240c10",
@@ -288,23 +288,23 @@
       "now_price": 3.0,
       "discount_pct": 76.9,
       "published_at": "2026-12-28T20:19:36+00:00",
-      "deal_score": 79.8
+      "deal_score": 76.1
     },
     {
-      "deal_key": "title:e950ec092ced7965",
+      "deal_key": "title:f1219a6a319c026b",
       "asin": null,
-      "title": "WORKPRO 12V Cordless Drill & 177-Piece Home Tool Set w/ Battery & Charger for $33 + free shipping w/ $35",
-      "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/WORKPRO-12-V-Cordless-Drill-177-Piece-Home-Tool-Set-w-Battery-Charger-for-33-free-shipping-w-35/22548665.html?iref=rss-c196",
+      "title": "Physician’s Choice Collagen Peptides Only $10 Shipped on Amazon (Reg. $20)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/physicians-choice-collagen/",
       "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798561722-workpro-12v-cordless-drill-power-tool-set-for-home-177-pieces-combo-kit-with-14-inch-storage-bag-and.avif?h=250&w=250",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 99.0,
-      "now_price": 33.0,
-      "discount_pct": 66.7,
-      "published_at": "2026-12-29T16:28:49+00:00",
-      "deal_score": 78.8
+      "was_price": 20.0,
+      "now_price": 10.0,
+      "discount_pct": 50.0,
+      "published_at": "2026-12-30T03:10:00+00:00",
+      "deal_score": 74.8
     },
     {
       "deal_key": "title:2807ae15af21bd7e",
@@ -320,39 +320,23 @@
       "now_price": 3.0,
       "discount_pct": 70.0,
       "published_at": "2026-12-29T04:34:09+00:00",
-      "deal_score": 78.6
+      "deal_score": 74.8
     },
     {
-      "deal_key": "title:c25d3137eda97036",
+      "deal_key": "title:eeb6ae6a0e62f1ff",
       "asin": null,
-      "title": "Kitsch Full-Sized Hair Perfume $5 (Reg $20)",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/kitsch-hair-perfume-5-reg-20/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Kitsch-Full-Sized-Hair-Perfumes.jpg",
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 5.0,
-      "discount_pct": 75.0,
-      "published_at": "2026-12-28T17:59:11+00:00",
-      "deal_score": 77.9
-    },
-    {
-      "deal_key": "title:b54e76222f372497",
-      "asin": null,
-      "title": "Cascade Free & Clear 47-Count Pods Just $8.xx on Amazon (Reg. $20)",
+      "title": "EXTRA 25% Off Zappos Shoes + Free Shipping = Name-Brand Styles from $22.50 Shipped",
       "category": "Home & Kitchen",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/cascade-amazon/",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/zappos-shoes/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Cascade-Free-and-Clear-Dishwasher-Pods-840x630.png",
-      "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 8.0,
-      "discount_pct": 60.0,
-      "published_at": "2026-12-29T14:02:16+00:00",
-      "deal_score": 75.9
+      "image_url": null,
+      "promo_code": "TAKE25",
+      "was_price": null,
+      "now_price": 22.5,
+      "discount_pct": 25.0,
+      "published_at": "2026-12-29T22:20:00+00:00",
+      "deal_score": 73.1
     },
     {
       "deal_key": "title:aa07c6d13a8aa198",
@@ -368,7 +352,23 @@
       "now_price": 5.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-29T18:25:07+00:00",
-      "deal_score": 75.4
+      "deal_score": 71.7
+    },
+    {
+      "deal_key": "title:f8351d9987d987c0",
+      "asin": null,
+      "title": "Vaseline Pro VitaB3 Serum Burst Lotion Just $3.79 Shipped on Amazon (Reg. $7)",
+      "category": "Beauty",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/vaseline-lotion/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 7.0,
+      "now_price": 3.79,
+      "discount_pct": 45.9,
+      "published_at": "2026-12-30T01:10:00+00:00",
+      "deal_score": 71.6
     },
     {
       "deal_key": "title:210578f334de42ea",
@@ -384,71 +384,7 @@
       "now_price": 25.0,
       "discount_pct": 56.1,
       "published_at": "2026-12-29T17:59:56+00:00",
-      "deal_score": 74.9
-    },
-    {
-      "deal_key": "title:48cf62e6f889effc",
-      "asin": null,
-      "title": "Mrs. Meyer’s Hand Soap from $2.35 each! (Reg $6.50)",
-      "category": "Everyday Essentials",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/mrs-meyers-hand-soap/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2025/12/mrs-meyers-hand-soap-150x150.jpg",
-      "promo_code": null,
-      "was_price": 6.5,
-      "now_price": 2.35,
-      "discount_pct": 63.8,
-      "published_at": "2026-12-29T15:25:35+00:00",
-      "deal_score": 74.6
-    },
-    {
-      "deal_key": "title:d287882b1e14f3fe",
-      "asin": null,
-      "title": "Hearth & Harbor Extra Deep Pocket Microfiber 6-Piece Sheet Set for $17 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Hearth-Harbor-Extra-Deep-Pocket-Microfiber-6-Piece-Sheet-Set-for-17-free-shipping-w-Prime/22548769.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798565837-61jk6lukwbl.jpg?h=250&w=250",
-      "promo_code": null,
-      "was_price": 33.0,
-      "now_price": 17.0,
-      "discount_pct": 48.5,
-      "published_at": "2026-12-29T17:37:24+00:00",
-      "deal_score": 74.2
-    },
-    {
-      "deal_key": "title:eeb6ae6a0e62f1ff",
-      "asin": null,
-      "title": "EXTRA 25% Off Zappos Shoes + Free Shipping = Name-Brand Styles from $22.50 Shipped",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/zappos-shoes/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": "TAKE25",
-      "was_price": null,
-      "now_price": 22.5,
-      "discount_pct": 25.0,
-      "published_at": "2026-12-29T14:57:00+00:00",
-      "deal_score": 74.2
-    },
-    {
-      "deal_key": "title:d11d70acbaf373d8",
-      "asin": null,
-      "title": "Women’s Floral Perfume Spray $8.99 (Reg $28) at Amazon",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/womens-floral-perfume-spray-8-99-reg-28-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/11/Gihen-Womens-Floral-Scent-Perfume-Spray-on-the-Table.jpg",
-      "promo_code": null,
-      "was_price": 28.0,
-      "now_price": 8.99,
-      "discount_pct": 67.9,
-      "published_at": "2026-12-28T18:33:08+00:00",
-      "deal_score": 73.8
+      "deal_score": 71.2
     },
     {
       "deal_key": "title:bfe7ee3fd3185f0a",
@@ -464,23 +400,7 @@
       "now_price": 14.99,
       "discount_pct": 66.7,
       "published_at": "2026-12-28T19:27:02+00:00",
-      "deal_score": 73.4
-    },
-    {
-      "deal_key": "title:c6f083fa4bcc864b",
-      "asin": null,
-      "title": "Folding Book Lamp Under $12! (Reg $30)",
-      "category": "Home & Kitchen",
-      "source_feed": "Passionate Penny Pincher",
-      "source_url": "https://passionatepennypincher.com/book-lamp/",
-      "canonical_amazon_url": null,
-      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/08/book-lamp.mp4",
-      "promo_code": null,
-      "was_price": 30.0,
-      "now_price": 12.0,
-      "discount_pct": 60.0,
-      "published_at": "2026-12-29T15:17:38+00:00",
-      "deal_score": 72.3
+      "deal_score": 69.7
     },
     {
       "deal_key": "title:6c7402aa6fb8c9d6",
@@ -496,39 +416,7 @@
       "now_price": 18.0,
       "discount_pct": 64.0,
       "published_at": "2026-12-28T19:53:26+00:00",
-      "deal_score": 71.9
-    },
-    {
-      "deal_key": "title:1e993fe190760384",
-      "asin": null,
-      "title": "Muddy Mat Super Water Absorbent Microfiber Chenille Indoor Door Mat for $11 + free shipping w/ Prime",
-      "category": "Tech Accessories",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Muddy-Mat-Super-Water-Absorbent-Microfiber-Chenille-Indoor-Door-Mat-for-11-free-shipping-w-Prime/22548616.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798559757-91if3s-5rvl.jpg?h=250&w=250",
-      "promo_code": null,
-      "was_price": null,
-      "now_price": 11.0,
-      "discount_pct": 45.0,
-      "published_at": "2026-12-29T15:56:23+00:00",
-      "deal_score": 71.5
-    },
-    {
-      "deal_key": "title:231ddcb6656ed955",
-      "asin": null,
-      "title": "Dawn EZ-Squeeze Dish Soap Bottle Just $2.69 Shipped on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/dawn-ez-squeeze/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 4.94,
-      "now_price": 2.69,
-      "discount_pct": 45.5,
-      "published_at": "2026-12-29T13:52:00+00:00",
-      "deal_score": 71.1
+      "deal_score": 68.2
     },
     {
       "deal_key": "title:4c414e3c676863c7",
@@ -544,7 +432,7 @@
       "now_price": 19.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-29T16:49:58+00:00",
-      "deal_score": 70.9
+      "deal_score": 67.1
     },
     {
       "deal_key": "title:68517123e99ffb10",
@@ -560,55 +448,23 @@
       "now_price": 1.75,
       "discount_pct": 55.1,
       "published_at": "2026-12-29T18:29:08+00:00",
-      "deal_score": 70.5
+      "deal_score": 66.8
     },
     {
-      "deal_key": "title:93ac27d85e778317",
+      "deal_key": "title:b0695614d7ed0210",
       "asin": null,
-      "title": "Tzumi Cordless Handheld Vacuum $19 at Macy’s (Reg $50)",
-      "category": "Tech Accessories",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/tzumi-cordless-handheld-vacuum-19-reg-50-at-macys/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2023/11/Hand-Holding-Tzumi-Ion-Vac-Cordless-Handheld-Vacuum-Cleaner-in-Green-Color.jpg",
-      "promo_code": null,
-      "was_price": 50.0,
-      "now_price": 19.0,
-      "discount_pct": 62.0,
-      "published_at": "2026-12-28T16:16:09+00:00",
-      "deal_score": 69.5
-    },
-    {
-      "deal_key": "title:ef47bb213daa782a",
-      "asin": null,
-      "title": "Dawn Dish Spray $1.29 at Walgreens!",
+      "title": "The Viral 3-Tier Medicine Organizer Everyone Loves Is Only $21.58 on Amazon",
       "category": "Home & Kitchen",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/dawn-dish-spray-1-29-at-walgreens/",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/medicine-organizer/",
       "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Dawn-Powerwash-Dish-Spray-in-Fresh-Pine.jpg",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 3.29,
-      "now_price": 1.29,
-      "discount_pct": 60.8,
-      "published_at": "2026-12-28T18:07:30+00:00",
-      "deal_score": 69.4
-    },
-    {
-      "deal_key": "title:8b13ccad8708b57e",
-      "asin": null,
-      "title": "Soalmost Vintage Washable Round Area Rug w/ Non-Slip Backing for $22 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Soalmost-Vintage-Washable-Round-Area-Rug-w-Non-Slip-Backing-for-22-free-shipping-w-Prime/22548709.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798563497-91ngg3fkl1l.jpg?h=250&w=250",
-      "promo_code": null,
-      "was_price": 37.0,
-      "now_price": 22.0,
-      "discount_pct": 40.5,
-      "published_at": "2026-12-29T16:58:24+00:00",
-      "deal_score": 69.2
+      "was_price": 33.99,
+      "now_price": 21.58,
+      "discount_pct": 36.5,
+      "published_at": "2026-12-30T01:30:00+00:00",
+      "deal_score": 66.1
     },
     {
       "deal_key": "title:acabd9f91af09314",
@@ -624,7 +480,7 @@
       "now_price": 5.0,
       "discount_pct": 52.3,
       "published_at": "2026-12-29T05:51:58+00:00",
-      "deal_score": 68.4
+      "deal_score": 64.7
     },
     {
       "deal_key": "title:7cbc1126d08d00b7",
@@ -640,23 +496,23 @@
       "now_price": 15.73,
       "discount_pct": 39.5,
       "published_at": "2026-12-29T15:48:23+00:00",
-      "deal_score": 68.2
+      "deal_score": 64.5
     },
     {
-      "deal_key": "title:3820027d0c5dd449",
+      "deal_key": "title:485a0e1c5cc6036f",
       "asin": null,
-      "title": "Large Laundry Basket 2-Pack Only $11.xx on Amazon (Reg. $20)",
+      "title": "Clorox Disinfecting Wipes 3-Pack Only $10.43 Shipped on Amazon",
       "category": "Everyday Essentials",
-      "source_feed": "The Freebie Guy",
-      "source_url": "https://thefreebieguy.com/large-laundry-basket-2-pack-deal-on-amazon/",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/clorox-disinfecting-wipes/",
       "canonical_amazon_url": null,
-      "image_url": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/HomeHacks-Large-Laundry-Baskets-840x630.png",
+      "image_url": null,
       "promo_code": null,
-      "was_price": 20.0,
-      "now_price": 11.0,
-      "discount_pct": 45.0,
-      "published_at": "2026-12-29T14:30:40+00:00",
-      "deal_score": 67.0
+      "was_price": 14.99,
+      "now_price": 10.43,
+      "discount_pct": 30.4,
+      "published_at": "2026-12-30T03:50:00+00:00",
+      "deal_score": 63.2
     },
     {
       "deal_key": "title:2b8ec8ed6b24c1c1",
@@ -672,23 +528,7 @@
       "now_price": 16.99,
       "discount_pct": 54.1,
       "published_at": "2026-12-28T21:47:31+00:00",
-      "deal_score": 66.7
-    },
-    {
-      "deal_key": "title:7ce78222e83acb07",
-      "asin": null,
-      "title": "Hearth & Harbor Wrapping Paper Storage Container w/ Interior Pockets for $15 + free shipping w/ Prime",
-      "category": "Home & Kitchen",
-      "source_feed": "DealNews Amazon",
-      "source_url": "https://www.dealnews.com/Hearth-Harbor-Wrapping-Paper-Storage-Container-w-Interior-Pockets-for-15-free-shipping-w-Prime/22548768.html?iref=rss-c196",
-      "canonical_amazon_url": null,
-      "image_url": "https://d.dlnws.com/64599/1798565721-91ypovko71l.jpg?h=250&w=250",
-      "promo_code": null,
-      "was_price": 23.0,
-      "now_price": 15.0,
-      "discount_pct": 34.8,
-      "published_at": "2026-12-29T17:35:28+00:00",
-      "deal_score": 66.0
+      "deal_score": 62.9
     },
     {
       "deal_key": "title:8fc8369f3a3d4064",
@@ -704,7 +544,7 @@
       "now_price": 9.99,
       "discount_pct": 47.0,
       "published_at": "2026-12-29T18:38:23+00:00",
-      "deal_score": 65.7
+      "deal_score": 62.0
     },
     {
       "deal_key": "title:e64189aeb2379073",
@@ -720,7 +560,7 @@
       "now_price": 9.99,
       "discount_pct": 50.0,
       "published_at": "2026-12-29T01:54:01+00:00",
-      "deal_score": 65.6
+      "deal_score": 61.9
     },
     {
       "deal_key": "title:25b260d6278570b1",
@@ -736,7 +576,7 @@
       "now_price": 6.79,
       "discount_pct": 50.0,
       "published_at": "2026-12-29T01:24:25+00:00",
-      "deal_score": 65.5
+      "deal_score": 61.7
     },
     {
       "deal_key": "title:c9e4ef2183b58a18",
@@ -752,23 +592,7 @@
       "now_price": 4.0,
       "discount_pct": 33.0,
       "published_at": "2026-12-29T18:42:39+00:00",
-      "deal_score": 65.3
-    },
-    {
-      "deal_key": "title:b0695614d7ed0210",
-      "asin": null,
-      "title": "The Viral 3-Tier Medicine Organizer Everyone Loves Is Only $21.58 on Amazon",
-      "category": "Home & Kitchen",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/medicine-organizer/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 33.99,
-      "now_price": 21.58,
-      "discount_pct": 36.5,
-      "published_at": "2026-12-29T12:08:00+00:00",
-      "deal_score": 65.1
+      "deal_score": 61.6
     },
     {
       "deal_key": "title:cac6936713569f6e",
@@ -784,7 +608,7 @@
       "now_price": 10.0,
       "discount_pct": 49.9,
       "published_at": "2026-12-28T22:09:46+00:00",
-      "deal_score": 64.3
+      "deal_score": 60.5
     },
     {
       "deal_key": "title:a11baee1b7c18868",
@@ -800,7 +624,7 @@
       "now_price": 36.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-29T19:40:36+00:00",
-      "deal_score": 63.9
+      "deal_score": 60.1
     },
     {
       "deal_key": "title:d062b521f362607c",
@@ -816,7 +640,55 @@
       "now_price": 16.0,
       "discount_pct": 46.7,
       "published_at": "2026-12-28T14:14:44+00:00",
-      "deal_score": 63.6
+      "deal_score": 59.9
+    },
+    {
+      "deal_key": "title:641713e51f2ed960",
+      "asin": null,
+      "title": "Snack Pack Pudding 12-Packs Only $2.98 Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/snack-pack-pudding/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 3.97,
+      "now_price": 2.98,
+      "discount_pct": 24.9,
+      "published_at": "2026-12-30T02:50:00+00:00",
+      "deal_score": 59.6
+    },
+    {
+      "deal_key": "title:d7924be3104563fe",
+      "asin": null,
+      "title": "Cinnamon Dental Floss Just 95¢ Shipped on Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Hip2Save",
+      "source_url": "https://hip2save.com/deals/gurunanda-dental-floss/",
+      "canonical_amazon_url": null,
+      "image_url": null,
+      "promo_code": null,
+      "was_price": 1.35,
+      "now_price": 1.0,
+      "discount_pct": 25.9,
+      "published_at": "2026-12-30T00:30:00+00:00",
+      "deal_score": 59.4
+    },
+    {
+      "deal_key": "title:36e07c4286756af0",
+      "asin": null,
+      "title": "Kitsch Scrunchie Set with Perfume UNDER $15! (Reg. $25)",
+      "category": "Beauty",
+      "source_feed": "Passionate Penny Pincher",
+      "source_url": "https://passionatepennypincher.com/super-popular-scrunchies/",
+      "canonical_amazon_url": null,
+      "image_url": "https://passionatepennypincher.com/wp-content/uploads/2026/12/Kitsch-The-Grinch-x-Cindy-Lou-Hair-Perfume-For-Women-Satin-Scrunchies-Set2-150x150.jpg",
+      "promo_code": null,
+      "was_price": 25.0,
+      "now_price": 15.0,
+      "discount_pct": 40.0,
+      "published_at": "2026-12-29T20:27:42+00:00",
+      "deal_score": 58.4
     },
     {
       "deal_key": "title:9018ea941d487b66",
@@ -832,7 +704,23 @@
       "now_price": 33.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-29T14:47:07+00:00",
-      "deal_score": 62.1
+      "deal_score": 58.4
+    },
+    {
+      "deal_key": "title:9cfeb9a326697c68",
+      "asin": null,
+      "title": "Dawn EZ-Squeeze Dish Soap $2.69 Shipped at Amazon",
+      "category": "Everyday Essentials",
+      "source_feed": "Free Stuff Finder",
+      "source_url": "https://www.freestufffinder.com/dawn-ez-squeeze-dish-soap-2-77-shipped-at-amazon/",
+      "canonical_amazon_url": null,
+      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/03/Dawn-EZ-Squeeze-Dish-Soap.jpg",
+      "promo_code": null,
+      "was_price": 4.94,
+      "now_price": 2.69,
+      "discount_pct": 45.5,
+      "published_at": "2026-12-28T23:37:35+00:00",
+      "deal_score": 58.4
     },
     {
       "deal_key": "title:4f8a4a5ab65dcce5",
@@ -848,23 +736,7 @@
       "now_price": 6.58,
       "discount_pct": 26.8,
       "published_at": "2026-12-29T18:16:53+00:00",
-      "deal_score": 61.4
-    },
-    {
-      "deal_key": "title:2b4c80017ea06298",
-      "asin": null,
-      "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/scott-toilet-paper/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 16.99,
-      "now_price": 11.0,
-      "discount_pct": 35.3,
-      "published_at": "2026-12-29T01:50:00+00:00",
-      "deal_score": 60.8
+      "deal_score": 57.7
     },
     {
       "deal_key": "title:3aa97dfe1d9ead50",
@@ -880,7 +752,7 @@
       "now_price": 11.98,
       "discount_pct": 40.1,
       "published_at": "2026-12-28T21:58:06+00:00",
-      "deal_score": 58.3
+      "deal_score": 54.6
     },
     {
       "deal_key": "title:e7cdddf3c82e7276",
@@ -896,7 +768,7 @@
       "now_price": 12.0,
       "discount_pct": 40.0,
       "published_at": "2026-12-28T20:52:08+00:00",
-      "deal_score": 57.9
+      "deal_score": 54.2
     },
     {
       "deal_key": "title:d3b11ff2e3eb6e25",
@@ -912,7 +784,7 @@
       "now_price": 39.99,
       "discount_pct": 42.9,
       "published_at": "2026-12-29T18:47:50+00:00",
-      "deal_score": 57.3
+      "deal_score": 53.6
     },
     {
       "deal_key": "title:44d35a112a4aed3f",
@@ -928,7 +800,7 @@
       "now_price": 29.0,
       "discount_pct": 50.0,
       "published_at": "2026-12-28T15:36:25+00:00",
-      "deal_score": 56.0
+      "deal_score": 52.3
     },
     {
       "deal_key": "title:120f3c25f2a2e46b",
@@ -944,39 +816,7 @@
       "now_price": 19.0,
       "discount_pct": 34.5,
       "published_at": "2026-12-28T21:48:27+00:00",
-      "deal_score": 54.9
-    },
-    {
-      "deal_key": "title:dd352040b28b733d",
-      "asin": null,
-      "title": "$48 Worth of P&G Household Essentials Just $13.97 After CVS Rewards",
-      "category": "Everyday Essentials",
-      "source_feed": "Hip2Save",
-      "source_url": "https://hip2save.com/deals/cvs-household-essentials/",
-      "canonical_amazon_url": null,
-      "image_url": null,
-      "promo_code": null,
-      "was_price": 17.79,
-      "now_price": 13.97,
-      "discount_pct": 21.5,
-      "published_at": "2026-12-29T02:10:00+00:00",
-      "deal_score": 52.6
-    },
-    {
-      "deal_key": "title:65cf9a4b92f965c8",
-      "asin": null,
-      "title": "Arm & Hammer Toothpaste 6-Pack for $5.99 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/arm-hammer-toothpaste-6-pack-for-5-99-shipped-at-amazon/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/12/Arm-Hammer-Complete-Care-Toothpaste-6-Pack.jpg",
-      "promo_code": null,
-      "was_price": 9.99,
-      "now_price": 5.99,
-      "discount_pct": 40.0,
-      "published_at": "2026-12-28T05:51:11+00:00",
-      "deal_score": 52.6
+      "deal_score": 51.2
     },
     {
       "deal_key": "title:83b92fa3cebb6e65",
@@ -992,7 +832,7 @@
       "now_price": 10.18,
       "discount_pct": 30.0,
       "published_at": "2026-12-28T21:44:32+00:00",
-      "deal_score": 52.2
+      "deal_score": 48.5
     },
     {
       "deal_key": "title:5f8b70b8cd73ca73",
@@ -1008,23 +848,7 @@
       "now_price": 2.98,
       "discount_pct": 24.9,
       "published_at": "2026-12-28T21:03:49+00:00",
-      "deal_score": 48.9
-    },
-    {
-      "deal_key": "title:f2b0f7476f99435d",
-      "asin": null,
-      "title": "Mrs. Meyer’s Dish Soap 3-Pack for $11 Shipped at Amazon",
-      "category": "Everyday Essentials",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/mrs-meyers-dish-soap-3-pack/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2026/11/Mrs.-Meyers-Clean-Day-Liquid-Dish-Soap-3-Pack.jpg",
-      "promo_code": null,
-      "was_price": 15.84,
-      "now_price": 11.0,
-      "discount_pct": 30.6,
-      "published_at": "2026-12-28T03:30:04+00:00",
-      "deal_score": 46.2
+      "deal_score": 45.2
     },
     {
       "deal_key": "title:664a637d11a6c185",
@@ -1040,23 +864,7 @@
       "now_price": 6.82,
       "discount_pct": 20.0,
       "published_at": "2026-12-28T21:38:00+00:00",
-      "deal_score": 46.1
-    },
-    {
-      "deal_key": "title:0ecd63cf2c9a37d2",
-      "asin": null,
-      "title": "Estee Lauder Foundation $39 Shipped (Reg $52) at Macy’s",
-      "category": "Beauty",
-      "source_feed": "Free Stuff Finder",
-      "source_url": "https://www.freestufffinder.com/estee-lauder-foundation-28-reg-55-at-macys/",
-      "canonical_amazon_url": null,
-      "image_url": "https://www.freestufffinder.com/wp-content/uploads/2025/12/Estee-Lauder-Double-Wear-Stay-In-Place-Foundation.jpg",
-      "promo_code": null,
-      "was_price": 52.0,
-      "now_price": 39.0,
-      "discount_pct": 25.0,
-      "published_at": "2026-12-28T17:27:18+00:00",
-      "deal_score": 41.7
+      "deal_score": 42.4
     }
   ]
 }
